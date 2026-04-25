@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Frequent Staff Meetings",
+      "description": "Steven Kean's emails reveal a culture of frequent staff meetings at Enron, indicating a structured approach to communication and decision-making. The mention of specific meeting locations and attendees shows a level of organization that might surprise those unfamiliar with corporate practices.",
+      "why_interesting": "It's fascinating to see how organized and systematic corporate communication was, especially in a company that would later face significant scrutiny.",
+      "historical_context": "This was during a time when Enron was still viewed as a highly successful corporation, before its eventual downfall.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<23821218.1075848071903.JavaMail.evans@thyme>",
+          "date": "Mon, 3 Nov 1997 00:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Ed Segner's Staff meeting, in 50M Dining Room",
+          "relevant_excerpt": "Ed Segner's Staff meeting, in 50M Dining Room",
+          "relevance": "This email highlights the structured nature of meetings within the company."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Travel Coordination for Conferences",
+      "description": "The emails contain detailed travel arrangements for attending the Enron Management Conference, showcasing the level of planning and coordination involved in corporate travel.",
+      "why_interesting": "The meticulous nature of travel planning reflects the corporate culture of the time, which may seem excessive by today's standards of remote work and virtual meetings.",
+      "historical_context": "This was before the rise of digital communication tools that have since transformed business travel.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<10809154.1075848071948.JavaMail.evans@thyme>",
+          "date": "Wed, 5 Nov 1997 03:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Enron Management Conference - Hyatt Hill Country Resort, San Antonio",
+          "relevant_excerpt": "Need to be there by noon to attend Ashok's staff meeting. Your Continental flight leaves at 9:45.",
+          "relevance": "This email illustrates the detailed travel logistics that were part of corporate culture."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "Casual Communication Style",
+      "description": "The emails exhibit a casual and informal communication style among executives, which contrasts with the formal image typically associated with corporate environments.",
+      "why_interesting": "This casual tone might surprise those who expect corporate communication to be strictly formal, highlighting a more relaxed culture at Enron.",
+      "historical_context": "This reflects a time when corporate culture was beginning to shift towards more informal interactions.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<25289748.1075848071925.JavaMail.evans@thyme>",
+          "date": "Tue, 4 Nov 1997 01:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "EES Staff Meeting, in 791",
+          "relevant_excerpt": "houston Bryson? 3-6424 -- Peggy Menchaca",
+          "relevance": "The informal mention of names and phone numbers indicates a casual approach to communication."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Repeated Conference Mentions",
+      "description": "The repeated references to the Enron Management Conference in multiple emails suggest its importance within the company and the high level of engagement from executives.",
+      "why_interesting": "This indicates a strong commitment to leadership development and strategic planning, which may be surprising given the company's later issues.",
+      "historical_context": "These conferences were likely seen as critical for networking and strategic alignment among top executives.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<10484627.1075846142464.JavaMail.evans@thyme>",
+          "date": "Wed, 5 Nov 1997 03:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Enron Management Conference - Hyatt Hill Country Resort, San Antonio",
+          "relevant_excerpt": "Need to be there by noon to attend Ashok's staff meeting.",
+          "relevance": "This shows the emphasis placed on these conferences and their scheduling."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W45",
+  "num_emails": 8
+}

@@ -1,0 +1,899 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Enron's Global Ambitions in Brazil",
+      "description": "Sara Shackleton organized a meeting to discuss financial trading in Brazil, indicating Enron's proactive approach to expanding its international operations.",
+      "why_interesting": "This shows Enron's early recognition of the potential in emerging markets, which is a significant aspect of global business strategy today.",
+      "historical_context": "This was during a time when many companies were still hesitant to invest heavily in Brazil due to economic instability.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "11755080.1075844531233.JavaMail.evans@thyme",
+          "date": "Mon, 8 Nov 1999 01:07:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Re: Financial Trading in Brazil",
+          "relevant_excerpt": "We have scheduled a meeting with Antonio Felix and Marcelo on Tuesday, November 30 at 9 am (Brazil time) in Sao Paulo.",
+          "relevance": "This email highlights Enron's strategic planning for financial trading in Brazil, showcasing their ambition."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Rockets Tickets in the Office",
+      "description": "Mark Taylor casually offered tickets to a Houston Rockets game, reflecting a culture of camaraderie and leisure among employees.",
+      "why_interesting": "This illustrates a fun, informal side of corporate life, where employees engage in leisure activities together, fostering team spirit.",
+      "historical_context": "In the late 1990s, the NBA was gaining popularity, and such social events were common in corporate settings to build relationships.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "31581600.1075860062687.JavaMail.evans@thyme",
+          "date": "Mon, 8 Nov 1999 03:05:00 -0800 (PST)",
+          "from": "mark.taylor@enron.com",
+          "subject": "Rockets",
+          "relevant_excerpt": "I have 4 tickets to the Thursday, November 18 Rockets vs. Sacramento Kings game (7:30 start).",
+          "relevance": "This email shows the lighthearted nature of office interactions and the importance of social activities in corporate culture."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "irony or humor",
+      "title": "Funding Requests for Personal Programs",
+      "description": "Monica Jordan humorously navigated the complexities of corporate funding for a personal program, suggesting a 50% funding request instead of full.",
+      "why_interesting": "This reflects the often humorous and awkward negotiations employees face when trying to secure funding for personal initiatives within a corporate structure.",
+      "historical_context": "Such funding requests are common in corporate environments, highlighting the balance between personal aspirations and company policies.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "5677472.1075845042481.JavaMail.evans@thyme",
+          "date": "Mon, 8 Nov 1999 03:45:00 -0800 (PST)",
+          "from": "mark.haedicke@enron.com",
+          "subject": "follow up from our meeting 11/05/99",
+          "relevant_excerpt": "Instead of asking Cliff for full funding perhaps it would be 'better received' to suggest 50% funding?",
+          "relevance": "This email captures the humorous side of corporate funding discussions and the lengths employees go to secure support."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "innovation",
+      "title": "Early Adoption of Financial Trading Strategies",
+      "description": "Sara Shackleton's email indicates Enron's foresight in identifying specific financial products for immediate trading in Brazil.",
+      "why_interesting": "This demonstrates Enron's innovative approach to trading and investment strategies, which would later become a hallmark of their business model.",
+      "historical_context": "In the late 1990s, financial trading was becoming increasingly sophisticated, and Enron was at the forefront of this evolution.",
+      "excitement_level": 9,
+      "references": [
+        {
+          "email_id": "18940312.1075844329802.JavaMail.evans@thyme",
+          "date": "Mon, 8 Nov 1999 01:07:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Re: Financial Trading in Brazil",
+          "relevant_excerpt": "We are attempting to identify specific financial products for immediate trading.",
+          "relevance": "This email highlights Enron's proactive approach to financial innovation and market responsiveness."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Faxed Registration Forms Accepted",
+      "description": "An internal discussion confirms that faxed registration and password applications are legally acceptable for EnronOnline, eliminating the need for original signed copies. This reflects a practical approach to streamline processes in a rapidly evolving digital landscape.",
+      "why_interesting": "It's fascinating to see how companies navigated legal frameworks to adapt to new technologies, especially in the late 90s when digital communication was becoming more prevalent.",
+      "historical_context": "This was during a time when fax machines were still widely used, and the transition to digital processes was just beginning to take hold.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "33214144.1075859896845.JavaMail.evans@thyme",
+          "date": "Tue, 9 Nov 1999 00:09:00 -0800 (PST)",
+          "from": "lara.fields@enron.com",
+          "subject": "Faxed Reg Forms and PA's",
+          "relevant_excerpt": "According to European law, faxed copies of these forms are allowed. It is to Justin's knowledge that Mark Taylor in the Houston legal department approved this process.",
+          "relevance": "This email shows the company's adaptation to legal requirements while embracing new technology."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Controversial Legal Opinions",
+      "description": "An email discusses a draft legal opinion for a counterparty, highlighting a disagreement over whether certain legal assurances should apply to both parties. This reflects the complexities and negotiations involved in legal agreements.",
+      "why_interesting": "The internal debate over legal language showcases the intricacies of corporate law and the importance of precise wording in contracts, which can have significant implications.",
+      "historical_context": "Legal negotiations like this are common in corporate environments, but the specific details reveal the cautious nature of business dealings at Enron.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "26166361.1075860062755.JavaMail.evans@thyme",
+          "date": "Mon, 8 Nov 1999 06:26:00 -0800 (PST)",
+          "from": "mark.taylor@enron.com",
+          "subject": "Form of ECT Legal Opinion",
+          "relevant_excerpt": "One sticking point has been SWD's demand that the opinion given under paragraph 4 ('No authorizations, consents, etc.....') should also apply to SWD; this would seem unacceptable to me.",
+          "relevance": "This email illustrates the challenges faced in legal negotiations and the importance of protecting corporate interests."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "RFP Parameters for Electrical Commodity",
+      "description": "William Gang discusses preferred parameters for a Request for Proposal (RFP) regarding electrical commodities, indicating strategic planning for procurement.",
+      "why_interesting": "This reflects the proactive measures companies take to ensure they receive competitive bids, showcasing the strategic side of energy procurement.",
+      "historical_context": "As the energy market was evolving, understanding procurement strategies was crucial for companies like Enron to remain competitive.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "19597825.1075842935129.JavaMail.evans@thyme",
+          "date": "Mon, 8 Nov 1999 05:52:00 -0800 (PST)",
+          "from": "william.gang@enron.com",
+          "subject": "Electrica Commodity for Edwards AFB",
+          "relevant_excerpt": "attached are the parameters that we would prefer to see in an RFP for the electrical commodity in California.",
+          "relevance": "This email highlights the strategic planning involved in energy procurement, which is critical for competitive bidding."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "culture",
+      "title": "Internal Email Humor",
+      "description": "Rick Hopkinson expresses a humorous tone about his scheduling conflict, indicating a light-hearted office culture despite the serious nature of their work.",
+      "why_interesting": "The casual tone in professional emails provides insight into the workplace culture at Enron, showing that humor was part of their communication.",
+      "historical_context": "In the late 90s, corporate cultures were often more formal, making this casual exchange stand out.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "10022101.1075859896756.JavaMail.evans@thyme",
+          "date": "Mon, 8 Nov 1999 06:13:00 -0800 (PST)",
+          "from": "rick.hopkinson@enron.com",
+          "subject": "Re: Financial Trading in Brazil",
+          "relevant_excerpt": "I have a conflict that day, but would like to participate. I will try to break-free to call in.",
+          "relevance": "This email shows the balance of professionalism and humor in workplace communications."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Legal Review for Australia",
+      "description": "David Minns requests General Terms and Conditions (GTC) for financial power trades in the UK as part of the legal review for Enron Online's introduction to Australia.",
+      "why_interesting": "This illustrates the global expansion strategy of Enron and the legal considerations that come with entering new markets.",
+      "historical_context": "During this time, many companies were looking to expand internationally, and legal frameworks were crucial for successful entry.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "2209166.1075859896596.JavaMail.evans@thyme",
+          "date": "Mon, 8 Nov 1999 07:21:00 -0800 (PST)",
+          "from": "david.minns@enron.com",
+          "subject": "Online Trading Contracts",
+          "relevant_excerpt": "Would you be able to send me a set of the GTC for financial power trades in the UK.",
+          "relevance": "This email highlights the legal groundwork necessary for Enron's international expansion."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Confident Legal Strategies",
+      "description": "Richard Sanders expresses a bold legal strategy regarding a motion to stay, suggesting a clear plan to defeat the opponent's motion while winning their own. This confidence in legal maneuvering reflects a high-stakes environment.",
+      "why_interesting": "It's fascinating to see such assertive legal tactics being discussed internally, showcasing the competitive nature of corporate law and the high-pressure decisions that can significantly impact business outcomes.",
+      "historical_context": "This email highlights the aggressive legal strategies that were common in the late 1990s, a time when corporate litigation was becoming increasingly complex.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "30112680.1075860575155.JavaMail.evans@thyme",
+          "date": "Tue, 9 Nov 1999 00:14:00 -0800 (PST)",
+          "from": "richard.sanders@enron.com",
+          "subject": "Re: Motion for Stay",
+          "relevant_excerpt": "My thoughts are: defeat his motion to stay, win our motion to stay.",
+          "relevance": "This excerpt shows the strategic mindset of the sender, emphasizing the competitive nature of legal battles."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "personal",
+      "title": "Vacation Planning Amidst Corporate Chaos",
+      "description": "Sara Shackleton is seen requesting vacation time during a busy end-of-year period, indicating a personal side to the high-pressure corporate environment.",
+      "why_interesting": "This highlights the human aspect of corporate life, where employees still seek work-life balance despite the demands of their roles, making it relatable to anyone who has navigated similar situations.",
+      "historical_context": "The late 1990s were a time of intense corporate culture, yet employees still sought personal time, reflecting a universal struggle.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "33026276.1075844531417.JavaMail.evans@thyme",
+          "date": "Tue, 9 Nov 1999 03:15:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Vacation Time",
+          "relevant_excerpt": "I would like to schedule the last week of 1999, Dec. 27 - Dec. 30, as vacation.",
+          "relevance": "This request shows the personal side of employees amidst the corporate hustle."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Internal Communication on Legal Matters",
+      "description": "Sara Shackleton discusses the protocol for signing a calculation notice letter, indicating a structured approach to legal documentation and compliance.",
+      "why_interesting": "This reveals the meticulous nature of legal practices within corporations, emphasizing the importance of proper procedures in maintaining compliance and mitigating risk.",
+      "historical_context": "During this period, corporate governance and compliance were becoming increasingly important, reflecting a shift in business practices.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "13404912.1075844531349.JavaMail.evans@thyme",
+          "date": "Tue, 9 Nov 1999 02:21:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Southern Mineral Corporation (\"Southern\")",
+          "relevant_excerpt": "Is there a protocol for a non-lawyer to sign the calculation notice letter?",
+          "relevance": "This excerpt highlights the importance of legal protocols in corporate communications."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "technology",
+      "title": "Report on Over-the-Counter Derivatives",
+      "description": "Allison Navin shares a report on over-the-counter derivatives released by the Treasury Department, indicating the company's engagement with regulatory developments.",
+      "why_interesting": "This shows how closely Enron monitored regulatory changes, which is crucial for understanding the financial landscape and the company's operational strategies.",
+      "historical_context": "The late 1990s saw significant changes in financial regulations, making this communication relevant to understanding the evolving market.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "11420081.1075859896914.JavaMail.evans@thyme",
+          "date": "Tue, 9 Nov 1999 02:53:00 -0800 (PST)",
+          "from": "allison.navin@enron.com",
+          "subject": "Report on over-the-counter derviatives",
+          "relevant_excerpt": "Attached is the report on over-the-counter derivatives released by the Treasury Department this morning.",
+          "relevance": "This indicates the company's proactive approach to regulatory changes affecting their business."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Legal Team's Coordination",
+      "description": "Sara Shackleton is actively coordinating with colleagues regarding counterparty agreements, showing the collaborative nature of legal work.",
+      "why_interesting": "This highlights the teamwork and communication required in legal practices, making it relatable to anyone who has worked in a collaborative environment.",
+      "historical_context": "The late 1990s were marked by increasing complexity in legal agreements, necessitating strong collaboration among legal teams.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "11913033.1075844531371.JavaMail.evans@thyme",
+          "date": "Tue, 9 Nov 1999 02:34:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "updated Counterparty list",
+          "relevant_excerpt": "I am continuing to update your list based upon legal/credit meetings and requests for master agreements.",
+          "relevance": "This shows the ongoing effort to manage legal agreements effectively."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Insider Trading Precautions",
+      "description": "Enron was proactive in addressing insider trading risks by implementing a Restricted List procedure to prevent employees from trading on sensitive information. This reflects a serious commitment to ethical practices in a high-stakes environment.",
+      "why_interesting": "It's fascinating to see a major corporation taking such steps to prevent insider trading, especially in an industry where information can significantly impact stock prices.",
+      "historical_context": "This was during a time when corporate governance and ethical practices were increasingly scrutinized, especially leading up to the early 2000s financial scandals.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "<16336977.1075859896823.JavaMail.evans@thyme>",
+          "date": "Tue, 9 Nov 1999 05:26:00 -0800 (PST)",
+          "from": "paul.simons@enron.com",
+          "subject": "Restricted List",
+          "relevant_excerpt": "As you know, insider dealing... is a criminal offence in the UK.",
+          "relevance": "This email discusses the implementation of a Restricted List to prevent insider trading, highlighting the company's awareness of legal and ethical responsibilities."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "innovation",
+      "title": "Early Adoption of Online Weather Contracts",
+      "description": "Enron was revising its online weather General Terms and Conditions (GTCs), indicating their innovative approach to integrating weather derivatives into their trading strategies.",
+      "why_interesting": "This shows Enron's forward-thinking nature in utilizing weather data for financial products, which is now a common practice in risk management.",
+      "historical_context": "Weather derivatives were a relatively new concept at the time, and Enron's involvement in this market was pioneering.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<24124753.1075847162827.JavaMail.evans@thyme>",
+          "date": "Wed, 10 Nov 1999 00:47:00 -0800 (PST)",
+          "from": "tana.jones@enron.com",
+          "subject": "Revised Online Weather GTC's",
+          "relevant_excerpt": "Attached are the revised drafts of the weather GTC's.",
+          "relevance": "This email indicates Enron's active engagement in developing innovative financial products related to weather, showcasing their pioneering spirit."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "Study Group on Macroeconomics",
+      "description": "An email from Jacqueline Kelly organized a study group for macroeconomics, demonstrating a culture of collaboration and continuous learning among employees.",
+      "why_interesting": "It's refreshing to see professionals in a high-pressure environment prioritizing education and teamwork, which is often overlooked in corporate settings.",
+      "historical_context": "This reflects a time when many professionals were pursuing further education, particularly in business and economics, amidst a rapidly changing financial landscape.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<17940447.1075843086476.JavaMail.evans@thyme>",
+          "date": "Tue, 9 Nov 1999 13:49:00 -0800 (PST)",
+          "from": "jkelly@fairisaac.com",
+          "subject": "tonight",
+          "relevant_excerpt": "We have you guys signed up for coming to the study group tonight.",
+          "relevance": "This email highlights the initiative taken by employees to enhance their knowledge and skills, fostering a supportive learning environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "NDF Booking Strategy",
+      "description": "Enron was strategizing on how to book Non-Deliverable Forwards (NDFs) in South America, showcasing their complex financial operations and adaptability to regional markets.",
+      "why_interesting": "The intricacies of international finance and the strategic decisions made by companies like Enron are often hidden from public view, making this insight particularly intriguing.",
+      "historical_context": "This was during a period of increasing globalization in finance, and Enron's operations in South America were part of their broader strategy.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<8637533.1075844330083.JavaMail.evans@thyme>",
+          "date": "Tue, 9 Nov 1999 23:30:00 -0800 (PST)",
+          "from": "lynn.aven@enron.com",
+          "subject": "Re: US entity for booking NDF's in Southern Cone",
+          "relevant_excerpt": "Sounds like the NDF's will be booked to Enron South America LLC beginning November 15, 1999.",
+          "relevance": "This email discusses the strategic decision regarding the booking of financial instruments, reflecting Enron's operational complexity."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "personal",
+      "title": "Scuba Diving vs. Football Tickets",
+      "description": "An employee, Gerald Nemec, had to miss a football game because he signed up for a scuba diving class, which he regretted. He humorously offered to sell his tickets to a friend’s family, showcasing a relatable conflict between personal commitments and social events.",
+      "why_interesting": "This situation is amusing and relatable, highlighting the everyday dilemmas people face when balancing hobbies and social obligations.",
+      "historical_context": "This email reflects a casual workplace culture where personal lives intersect with professional ones, a common theme in corporate environments.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "1661961.1075842671755.JavaMail.evans@thyme",
+          "date": "Wed, 10 Nov 1999 03:17:00 -0800 (PST)",
+          "from": "gerald.nemec@enron.com",
+          "subject": "Re:",
+          "relevant_excerpt": "I won't be able to come in for the game this weekend. I am taking a scuba diving class and I have open water dives on both Saturday and Sunday.",
+          "relevance": "Gerald's humorous conflict between his scuba diving class and attending a football game illustrates a light-hearted personal dilemma."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "New Scheduling Deadlines by TVA",
+      "description": "An email discusses the Tennessee Valley Authority (TVA) implementing new scheduling deadlines for energy trading, which reflects the evolving nature of energy market regulations and operational efficiency.",
+      "why_interesting": "This shows how regulatory changes can significantly impact operational practices in the energy sector, a critical aspect of business in the industry.",
+      "historical_context": "This was during a time when energy markets were undergoing substantial changes, making operational adjustments crucial for companies like Enron.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "18156447.1075846144018.JavaMail.evans@thyme",
+          "date": "Wed, 10 Nov 1999 01:23:00 -0800 (PST)",
+          "from": "christi.nicolay@enron.com",
+          "subject": "TVA/Enron",
+          "relevant_excerpt": "TVA said it was increasing the scheduling deadlines for within day multiple hour schedules to 90 minutes ahead for everyone.",
+          "relevance": "This email highlights important operational changes that reflect the dynamic nature of the energy market."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Booking NDFs in Southern Cone",
+      "description": "Sara Shackleton discusses the need to establish a master agreement for booking Non-Deliverable Forwards (NDFs) in South America, indicating Enron's proactive approach to international finance.",
+      "why_interesting": "This reflects the innovative financial strategies Enron was employing to navigate international markets, showcasing their forward-thinking approach.",
+      "historical_context": "At this time, financial instruments like NDFs were becoming increasingly important in international trade, especially in emerging markets.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "4139824.1075844531485.JavaMail.evans@thyme",
+          "date": "Wed, 10 Nov 1999 04:20:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Re: US entity for booking NDF's in Southern Cone",
+          "relevant_excerpt": "We'll have to put a master in place.",
+          "relevance": "This indicates the complexity and strategic planning involved in Enron's financial operations in South America."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "culture",
+      "title": "Federal Issues Meeting",
+      "description": "An email from Bernadette Hawkins outlines the federal issues to be addressed in an upcoming meeting, emphasizing the importance of regulatory compliance in the energy sector.",
+      "why_interesting": "This highlights the intricate relationship between business operations and government regulations, a critical aspect of corporate governance.",
+      "historical_context": "During this period, energy companies were increasingly scrutinized by regulators, making such meetings essential for compliance.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "14659019.1075842935281.JavaMail.evans@thyme",
+          "date": "Wed, 10 Nov 1999 08:04:00 -0800 (PST)",
+          "from": "bernadette.hawkins@enron.com",
+          "subject": "For the meeting 11/18-19/99",
+          "relevant_excerpt": "The attached documents set forth the federal issues we are seeking to address in the coming year.",
+          "relevance": "This shows the proactive stance of Enron in addressing regulatory challenges, reflecting the corporate culture of compliance."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Arbitration Disputes",
+      "description": "Richard Sanders discusses ongoing arbitration disputes with Sitler's attorney, highlighting the complexities of legal agreements in business.",
+      "why_interesting": "This illustrates the often-overlooked legal battles that companies face, which can significantly impact business operations.",
+      "historical_context": "Legal disputes were common in the corporate world, especially in the energy sector, where contracts and agreements are crucial.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "22580588.1075860575267.JavaMail.evans@thyme",
+          "date": "Wed, 10 Nov 1999 07:36:00 -0800 (PST)",
+          "from": "richard.sanders@enron.com",
+          "subject": "Re: IMPORTANT INFO ABOUT CGAS",
+          "relevant_excerpt": "We are going around and around with Sitler's attorney about the appointment of arbitrators.",
+          "relevance": "This email sheds light on the legal complexities that can arise in business agreements, a critical aspect of corporate operations."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Performance Feedback Process",
+      "description": "Enron's performance management system required employees to provide feedback on their peers, emphasizing the importance of collaboration and accountability. This systematic approach to performance evaluation was quite progressive for its time.",
+      "why_interesting": "This structured feedback process highlights a corporate culture focused on continuous improvement and employee engagement, which is often lacking in many organizations today.",
+      "historical_context": "In the late 1990s, many companies were still using traditional annual reviews, while Enron was implementing a more dynamic feedback system.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "18028317.1075863629847.JavaMail.evans@thyme",
+          "date": "Wed, 10 Nov 1999 21:17:00 -0800 (PST)",
+          "from": "perfmgmt@ect.enron.com",
+          "subject": "1999 Year End Performance Feedback",
+          "relevant_excerpt": "You have been selected to participate in the 1999 Year End Performance Feedback process by providing meaningful feedback on specific employee(s) that have been identified for you.",
+          "relevance": "This email illustrates Enron's commitment to a structured performance feedback process."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "innovation",
+      "title": "Streaming Media Ambitions",
+      "description": "Enron Communications was making strides in the content delivery market, aiming to compete with established companies like Akamai Technologies by focusing on streaming media.",
+      "why_interesting": "This ambition to innovate in the streaming media space shows that Enron was ahead of its time, recognizing the potential of digital content delivery long before it became mainstream.",
+      "historical_context": "In the late 1990s, streaming media was just beginning to gain traction, and Enron's efforts indicate foresight in recognizing its importance.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "31484223.1075843083570.JavaMail.evans@thyme",
+          "date": "Thu, 11 Nov 1999 01:33:00 -0800 (PST)",
+          "from": "scott.bolton@enron.com",
+          "subject": "Info Update -- 2 stories",
+          "relevant_excerpt": "Enron Communications is making a bid to blend together its assets as a national carrier to beat back the start-ups and make some major waves in the content delivery business.",
+          "relevance": "This excerpt highlights Enron's strategic focus on streaming media, showcasing their innovative mindset."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "humor",
+      "title": "Vending Machine Regrets",
+      "description": "An employee humorously reflected on a poor food choice from a vending machine, sharing a light-hearted moment amidst corporate communications.",
+      "why_interesting": "This email captures a relatable and humorous moment that many can identify with, showcasing the lighter side of office life.",
+      "historical_context": "In a corporate environment often focused on serious business, this exchange adds a human touch to the daily grind.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "2716570.1075842671844.JavaMail.evans@thyme",
+          "date": "Thu, 11 Nov 1999 03:30:00 -0800 (PST)",
+          "from": "gerald.nemec@enron.com",
+          "subject": "Re: TIP OF THE DAY...",
+          "relevant_excerpt": "Ah yes! A mini 2 year old cheese burger. Why should that cause problems?",
+          "relevance": "This humorous response highlights the everyday challenges and funny moments employees face."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "culture",
+      "title": "Environmental Compliance Preparedness",
+      "description": "Larry Campbell's proactive approach to preparing for an environmental inspection demonstrates a strong commitment to compliance and environmental responsibility.",
+      "why_interesting": "This email reflects a corporate culture that prioritizes environmental standards, which is increasingly relevant in today's business practices.",
+      "historical_context": "In the late 1990s, environmental regulations were becoming more stringent, and companies were starting to take compliance seriously.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "7512568.1075851918479.JavaMail.evans@thyme",
+          "date": "Thu, 11 Nov 1999 00:17:00 -0800 (PST)",
+          "from": "larry.campbell@enron.com",
+          "subject": "Re: TNRCC Inspection, NNG Kermit C/S",
+          "relevant_excerpt": "I just received a call from the TNRCC concerning an air quality inspection to be conducted at the above referenced facility on November 30, 1999.",
+          "relevance": "This email shows the diligence and preparedness of Enron employees in handling environmental compliance."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Confusion Over Call Times",
+      "description": "An email exchange reveals confusion about the timing of a conference call, highlighting the challenges of coordinating across time zones.",
+      "why_interesting": "It's relatable to anyone who has struggled with scheduling across different time zones, making it a humorous glimpse into the everyday challenges of corporate communication.",
+      "historical_context": "This reflects the growing need for clear communication as companies expanded globally in the late 1990s.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "33386853.1075844531599.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 00:43:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Re: call",
+          "relevant_excerpt": "I can't remember if your call is at 9 or 10 Houston time. Please let me know.",
+          "relevance": "This email illustrates the confusion over scheduling, a common issue in corporate settings."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "innovation",
+      "title": "Proposed Database for Contract Management",
+      "description": "A suggestion for a database to streamline contract administration shows early thinking about digital solutions in business.",
+      "why_interesting": "This idea predates many modern contract management systems and highlights foresight in operational efficiency.",
+      "historical_context": "At the time, many companies were still heavily reliant on manual processes for contract management.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "26268965.1075844536417.JavaMail.evans@thyme",
+          "date": "Thu, 11 Nov 1999 14:41:00 -0800 (PST)",
+          "from": "beverict@kochind.com",
+          "subject": "EEI Proforma Agreement",
+          "relevant_excerpt": "My idea was to have a database on your web site where individual parties could fill in the required information...",
+          "relevance": "This email discusses a forward-thinking approach to contract management that aligns with today's digital solutions."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "Midterm Exam Humor",
+      "description": "A professor's email about a take-home midterm includes a humorous take on the grading process.",
+      "why_interesting": "The casual tone and relatable nature of exam stress resonate with students and educators alike.",
+      "historical_context": "This reflects the educational culture of the late 90s, where take-home exams were becoming more common.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "29210515.1075843090959.JavaMail.evans@thyme",
+          "date": "Thu, 11 Nov 1999 15:17:00 -0800 (PST)",
+          "from": "levine@haas.berkeley.edu",
+          "subject": "Midterm process & past questions",
+          "relevant_excerpt": "The grade you receive depends solely on the quality of your explanation.",
+          "relevance": "This email humorously emphasizes the subjective nature of grading, a common concern among students."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Rescheduling Meetings Across Time Zones",
+      "description": "An email reveals the complexities of scheduling international meetings, showcasing the global nature of business.",
+      "why_interesting": "It highlights the logistical challenges faced by companies operating in multiple countries, a situation many can relate to.",
+      "historical_context": "As businesses expanded globally, the need for effective communication across time zones became increasingly important.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "2072558.1075844531622.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 00:59:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Re: Meeting on Tuesday, November 30",
+          "relevant_excerpt": "We have rescheduled the meeting with Tozzini for 2 pm (Sao Paulo) which is 10 am in Houston.",
+          "relevance": "This email illustrates the challenges of coordinating meetings across different time zones."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Legal Opinion Blackline",
+      "description": "An email about a blackline of a legal opinion shows the meticulous nature of legal work in corporate settings.",
+      "why_interesting": "It reflects the importance of detail and accuracy in legal documentation, a crucial aspect of corporate governance.",
+      "historical_context": "During this time, legal compliance was becoming increasingly complex for corporations.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "6757280.1075847162872.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 02:30:00 -0800 (PST)",
+          "from": "tana.jones@enron.com",
+          "subject": "Blackline of Legal Opinion",
+          "relevant_excerpt": "Per the request of Lorna, attached is a blackline of that legal opinion.",
+          "relevance": "This email highlights the detailed nature of legal work and the importance of thorough documentation."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Legal Opinions on Demand",
+      "description": "Tana Jones demonstrates the importance of legal documentation in corporate operations by sending a blackline of a legal opinion at the request of a colleague. This highlights how legal clarity is crucial in business dealings.",
+      "why_interesting": "This reflects the meticulous nature of corporate law and the emphasis on documentation, which is often overlooked in casual discussions about business.",
+      "historical_context": "In the late 1990s, companies were increasingly aware of legal implications due to rising regulatory scrutiny.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "15535565.1075846921762.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 02:30:00 -0800 (PST)",
+          "from": "tana.jones@enron.com",
+          "subject": "Blackline of Legal Opinion",
+          "relevant_excerpt": "Per the request of Lorna, attached is a blackline of that legal opinion.",
+          "relevance": "This email shows the proactive approach taken by employees to ensure legal compliance."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "The Quest for the Latest Agreement",
+      "description": "Tana Jones expresses her discomfort with not having the latest version of the Electronic Trading Agreement, showcasing the importance of up-to-date documentation in fast-paced business environments.",
+      "why_interesting": "This reflects the high stakes involved in trading agreements and the pressure on employees to maintain accurate records.",
+      "historical_context": "The late 1990s was a pivotal time for electronic trading, with rapid advancements in technology and trading practices.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "21415265.1075847162894.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 02:49:00 -0800 (PST)",
+          "from": "tana.jones@enron.com",
+          "subject": "ETA",
+          "relevant_excerpt": "I'm not comfortable that what I have is the latest.",
+          "relevance": "This highlights the anxiety and responsibility employees felt regarding accurate documentation."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Modifying the Master Swap Agreement Database",
+      "description": "Tana Jones proposes significant changes to the Master Swap Agreement Database to accommodate online trading, indicating a shift towards digital solutions in corporate practices.",
+      "why_interesting": "This shows early adoption of technology that would later become standard in corporate environments, reflecting a forward-thinking approach.",
+      "historical_context": "As online trading began to emerge, companies had to adapt their systems to keep pace with technological advancements.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "21534258.1075847162917.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 03:21:00 -0800 (PST)",
+          "from": "tana.jones@enron.com",
+          "subject": "Changes to our Master Swap Areement Database",
+          "relevant_excerpt": "we need to make some modifications to our Master Swap Agreement Database.",
+          "relevance": "This email reflects a proactive approach to integrating technology into business processes."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Non-Binding Letters",
+      "description": "Gerald Nemec sends a non-binding letter of intent regarding ThunderCreek, illustrating the nuances of legal agreements in business.",
+      "why_interesting": "This highlights how companies often navigate complex legal landscapes, balancing formalities with practical business needs.",
+      "historical_context": "The late 1990s saw many companies engaging in mergers and acquisitions, making such letters common.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "2093146.1075842671889.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 04:04:00 -0800 (PST)",
+          "from": "gerald.nemec@enron.com",
+          "subject": "ThunderCreek LOI",
+          "relevant_excerpt": "the letter is now non-binding.",
+          "relevance": "This email emphasizes the importance of clarity in legal documents."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "culture",
+      "title": "Weather Updates for Business Meetings",
+      "description": "Ginger Dernehl provides detailed weather updates for an upcoming meeting in Colorado Springs, showcasing the importance of logistics in corporate planning.",
+      "why_interesting": "This reflects the level of care and attention given to creating a comfortable environment for business discussions.",
+      "historical_context": "In the late 1990s, corporate retreats and off-site meetings were common for team building and strategy sessions.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "16904408.1075842935812.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 04:47:00 -0800 (PST)",
+          "from": "ginger.dernehl@enron.com",
+          "subject": "Colorado Springs Meeting",
+          "relevant_excerpt": "I will keep everyone posted on the weather.",
+          "relevance": "This email highlights the importance of comfort and preparation in corporate meetings."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Legal Opinions on Argentine Law",
+      "description": "Emails reveal that the team was actively seeking legal confirmation on provisions related to Argentine law, indicating a high level of diligence in ensuring compliance with local regulations.",
+      "why_interesting": "It's fascinating to see how companies like Enron were navigating complex international laws and regulations, especially in emerging markets like Argentina.",
+      "historical_context": "This reflects the growing importance of legal frameworks in international business during the late 1990s.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "19933491.1075844448054.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 05:50:00 -0800 (PST)",
+          "from": "brent.hendry@enron.com",
+          "subject": "Re: EDEN Confirmation",
+          "relevant_excerpt": "We received word from Pablo Gayol who works with Patricia that the two provisions are not a problem under Argentine law...",
+          "relevance": "This shows the proactive approach taken by Enron to ensure that their agreements were legally sound."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Casual Friday Conversations",
+      "description": "Sara Shackleton's light-hearted email about a colleague's minor issue with legal opinions shows a relaxed office culture amidst serious business dealings.",
+      "why_interesting": "It highlights the human side of corporate life, where even legal discussions can have a humorous undertone.",
+      "historical_context": "This reflects a more relaxed corporate culture that was emerging in the late 90s, contrasting with the more formal environments of previous decades.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "20445509.1075844531714.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 05:51:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "What a day!",
+          "relevant_excerpt": "John's only issue was 'inhouse' vs 'outside' counsel legal opinion. And he apologized profusely.",
+          "relevance": "This snippet shows a humorous and casual interaction among colleagues."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Drafting Legal Documents on the Fly",
+      "description": "The emails reflect a fast-paced environment where legal documents were being drafted and revised in real-time to meet urgent business needs.",
+      "why_interesting": "It illustrates the dynamic nature of corporate law and the need for quick decision-making in business.",
+      "historical_context": "This was a time when companies were rapidly expanding into new markets, requiring agile legal frameworks.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "31899875.1075844531760.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 08:09:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Empresas Draft",
+          "relevant_excerpt": "We are sending this out in draft form until Scott Neal has confirmed the terms of the deal with EDEN.",
+          "relevance": "This shows the urgency and collaborative nature of drafting legal documents."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "innovation",
+      "title": "Early Adoption of Email Communication",
+      "description": "The use of email for legal and business communications in the late 90s showcases the transition to digital communication in corporate environments.",
+      "why_interesting": "It's interesting to see how quickly companies adapted to new technologies like email for critical business functions.",
+      "historical_context": "This was a pivotal time when email was becoming the standard for business communication, replacing traditional memos and letters.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "1345847.1075859897102.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 10:46:00 -0800 (PST)",
+          "from": "xzhang@haas.berkeley.edu",
+          "subject": "optional exercise problems",
+          "relevant_excerpt": "For those of you who would like to do some optional exercise problems on marketable securities...",
+          "relevance": "This reflects the academic use of email for communication, indicating its growing importance in professional settings."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Internal Communication on Trading Strategies",
+      "description": "The emails reveal strategic discussions around trading in international markets, particularly in Argentina.",
+      "why_interesting": "This highlights the complexities and considerations involved in international trading strategies.",
+      "historical_context": "During the late 90s, many companies were exploring international markets, making this insight particularly relevant.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "1345847.1075859897102.JavaMail.evans@thyme",
+          "date": "Fri, 12 Nov 1999 08:09:00 -0800 (PST)",
+          "from": "francisco.leite@enron.com",
+          "subject": "Colombia",
+          "relevant_excerpt": "I am working with one of your lawyers to get the appropriate authorizations to engage in trading activities in Colombia.",
+          "relevance": "This shows the proactive approach to navigating international trading regulations."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Finalizing a Trading Agreement",
+      "description": "Elizabeth Sager sent out the final version of the ERCOT Trading Agreement, highlighting the collaborative nature of the work involved. This email showcases the intricate processes behind trading agreements in the energy sector.",
+      "why_interesting": "It reveals the complexity and teamwork required in the energy trading industry, which is often overlooked by the general public.",
+      "historical_context": "ERCOT (Electric Reliability Council of Texas) plays a crucial role in managing the electric grid in Texas, making such agreements vital for energy trading.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<14428817.1075859548518.JavaMail.evans@thyme>",
+          "date": "Sun, 14 Nov 1999 03:46:00 -0800 (PST)",
+          "from": "elizabeth.sager@enron.com",
+          "subject": "ERCOT Agreement",
+          "relevant_excerpt": "Final version for your files of the ERCOT Trading Agreement.",
+          "relevance": "This email indicates the importance of formal agreements in energy trading."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Preparing for a High-Profile Speech",
+      "description": "Terence Thorn discusses preparations for Ken Lay's speech at the WTO, emphasizing the importance of globalization in energy markets. The meticulous planning involved shows the high stakes of public speaking in the corporate world.",
+      "why_interesting": "The level of detail and urgency in preparing for a speech reflects the high-pressure environment of corporate leadership, which can be surprising to those outside the industry.",
+      "historical_context": "This was during a time when globalization was becoming a significant topic in business, particularly in energy sectors.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<5890954.1075848073397.JavaMail.evans@thyme>",
+          "date": "Sun, 14 Nov 1999 08:24:00 -0800 (PST)",
+          "from": "terence.thorn@enron.com",
+          "subject": "Lay WTO Speech",
+          "relevant_excerpt": "Rob has provided everyone a new set of slides for Ken's speech. They want Ken to speak for 20 minutes.",
+          "relevance": "This email illustrates the preparation and significance of corporate speeches in shaping public perception."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Globalization and Energy",
+      "description": "Terence Thorn's email outlines themes for Ken Lay's speech, linking energy developments to globalization. This insight into strategic thinking demonstrates how interconnected global markets were becoming.",
+      "why_interesting": "The foresight in recognizing the importance of globalization in energy markets is impressive and relevant even today.",
+      "historical_context": "This was a pivotal time when globalization was rapidly changing business landscapes, particularly in energy.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<5890954.1075848073397.JavaMail.evans@thyme>",
+          "date": "Sun, 14 Nov 1999 08:24:00 -0800 (PST)",
+          "from": "terence.thorn@enron.com",
+          "subject": "Lay WTO Speech",
+          "relevant_excerpt": "We need to put energy developments in the context of globalization.",
+          "relevance": "This statement highlights the strategic approach to energy discussions at a global level."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Negotiating at the WTO",
+      "description": "Terence Thorn mentions attending a four-day meeting in Seattle for negotiations, showcasing the lengths executives go to for international discussions.",
+      "why_interesting": "The commitment to face-to-face negotiations in different cities underscores the importance of personal relationships in business.",
+      "historical_context": "This was a time when international trade negotiations were crucial for companies like Enron, which relied heavily on global markets.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<5890954.1075848073397.JavaMail.evans@thyme>",
+          "date": "Sun, 14 Nov 1999 08:24:00 -0800 (PST)",
+          "from": "terence.thorn@enron.com",
+          "subject": "Lay WTO Speech",
+          "relevant_excerpt": "I wll be speaking myself twice and be at the Seattle meeting for about four days negotiating on the side.",
+          "relevance": "This email illustrates the dedication required for high-stakes negotiations."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "irony or humor",
+      "title": "Misspellings in High-Stakes Emails",
+      "description": "Terence Thorn's emails contain a humorous misspelling of 'will' as 'wll,' which adds a touch of humanity to the otherwise serious business communication.",
+      "why_interesting": "It's amusing to see that even high-level executives make typos, making them more relatable.",
+      "historical_context": "In the fast-paced corporate world, such small errors can be overlooked but still provide a glimpse into the everyday realities of business communication.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "<5890954.1075848073397.JavaMail.evans@thyme>",
+          "date": "Sun, 14 Nov 1999 08:24:00 -0800 (PST)",
+          "from": "terence.thorn@enron.com",
+          "subject": "Lay WTO Speech",
+          "relevant_excerpt": "I wll be speaking myself twice and be at the Seattle meeting for about four days negotiating on the side.",
+          "relevance": "This typo adds a humorous touch to the otherwise formal nature of the email."
+        }
+      ]
+    }
+  ],
+  "week_id": "1999-W45",
+  "num_emails": 230
+}

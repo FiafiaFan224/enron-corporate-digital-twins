@@ -1,0 +1,121 @@
+# Customer Retention & Dispute Management Strategy — West Power Settlements
+Prepared for: Mark Guzman (Trader, West Power Trading)
+Context: High-volume power settlements and counterparty disputes routed through the EnPower / DMS (Dispute Management System) workflow. Primary dispute coordinator: Virginia Thompson. Oversight: Bill Williams III.
+Source evidence: guzman-m/notes_inbox
+
+## 1. DISPUTE SUMMARY
+
+- **Volume:** 19+ emails explicitly flagged "dispute" and 29+ "settlement" in Guzman's notes_inbox, representing ongoing DMS (Dispute Management System) case load. Plus 78 automated "Schedule Crawler: HourAhead Failure <CODESITE>" notifications — operational alerts that correlate with after-the-fact disputes.
+- **Primary mechanisms:** DMS case numbers (e.g. DMS #5618, DMS 6259) attached to specific deal IDs (e.g. deal #460097, #474762).
+- **Nature of disputes:** Volume mismatch between EnPower records, the El Paso Model, and counterparty records; counterparty-ID confusion; transmission deal-entry procedures; after-the-fact volume claims.
+
+## 2. CUSTOMERS BY DISPUTE FREQUENCY (ranked, observed in inbox)
+
+| Rank | Counterparty | Dispute pattern observed |
+|---|---|---|
+| 1 | **El Paso (El Paso Electric / El Paso Model)** | Volume claims — e.g. claim 45 MW vs. Enron records of 50 MW on deal #460097 (`1290.`). Model-of-record disagreement between internal systems and counterparty. |
+| 2 | **Arizona Public Service (APS)** | DMS 6259, multi-hour volume checks (8+11 MWh HE 23-24) on deal #474762 (Dec 5, 2000) |
+| 3 | **TransCanada Power** | Counterparty-identity disputes (TransCanada Power Corp. vs. TransCanada Power, a division of TransCanada Energy Ltd) — 4–5 separate disputes rooted in EnPower mis-booking (`1089.`) |
+| 4 | **Nevada Power / LV Cogen** | Transmission-deal-entry disputes tied to unit outage procedure (`1466.`) |
+| 5 | **Texas-New Mexico Power** | DMS #5618 — ties to El Paso Model disagreement on 50 vs 45 MW (`1290.`) |
+| 6 | **Puget Sound** | Real-time purchase dispute (recorded HE 20, 10/17/00) — trader-to-trader vs. system-of-record mismatch |
+| 7 | **Reliant** | Multiple "Reliant" subject-line threads (3+) |
+| 8 | **Powerex** | Total Transfer Capability disputes (scheduling-related) |
+
+## 3. DISPUTE CATEGORIES — Root-Cause Analysis
+
+### Category A: Volume Discrepancies
+*Examples:* El Paso 50 vs. 45 MW, APS 8+11 MWh split, Puget Sound real-time vs. recorded
+*Root cause:* Real-time verbal trading with delayed deal capture; when counterparty and Enron systems drift, the mismatch only surfaces at settlement. Traders sometimes annotate in the El Paso Model (e.g. "El Paso claiming 45 MW") without correcting the master record, leaving settlements with conflicting source data.
+*Frequency:* Largest single bucket; probably 50%+ of cases.
+
+### Category B: Counterparty-Identity Confusion
+*Examples:* TransCanada Power Corp. vs. TransCanada Power (division of TransCanada Energy Ltd)
+*Root cause:* EnPower counterparty master lacks disambiguation between similarly named corporate entities. Traders pick the wrong one at entry time; settlements then route payment/dispute to the wrong legal entity.
+*Frequency:* 4–5 per cycle per counterparty family (Virginia's observation for TransCanada alone).
+
+### Category C: Transmission / Balancing-Entry Procedure
+*Examples:* Nevada Power Transmission entry when LV Cogen's unit goes down (`1466.`) — leaves EnPower out of balance by transmission amount; Risk Management (Valarie) concurs with the procedure but it is not universally followed.
+*Root cause:* Undocumented exception procedures; verbal concurrences between trading and risk without written SOP; gap between front-office judgement and back-office booking.
+*Frequency:* Smaller but high-impact — any out-of-balance EnPower condition is a recurring settlements risk.
+
+### Category D: Documentation / Cuts Process
+*Examples:* Bill Williams III's note to Guzman (`1110.`) — Virginia Thompson "growing frustrated with what she perceives as a lack of documentation (particularly from cuts). … complex cuts are very difficult and can be extremely time consuming but try to take the extra five minutes to provide accurate documentation."
+*Root cause:* Under-resourced documentation of real-time cuts during schedule events; pressure on traders in high-volatility hours overrides note-taking discipline.
+*Frequency:* Endemic — inferred from the "Schedule Crawler: HourAhead Failure" 78 automated alerts, which are the forcing events.
+
+## 4. HIGH-RISK CUSTOMERS — Prioritized for Retention
+
+1. **APS (Arizona Public Service)** — large Southwestern utility with recurring volume disputes. Losing APS as a counterparty would contract Enron's SW desk capacity. Retention priority: HIGH.
+2. **El Paso Electric** — ongoing model-of-record disagreements risk becoming a trust issue. Retention priority: HIGH.
+3. **TransCanada (both entities)** — growing entity on Northwest/Canadian power flow. Confusion on legal entity risks an AP aging cluster that could trigger counterparty-side stop-work. Retention priority: MEDIUM-HIGH.
+4. **Puget Sound** — real-time trading partner. Retention priority: MEDIUM.
+5. **Nevada Power** — regulated utility, high transmission co-dependency via LV Cogen. Retention priority: MEDIUM.
+
+## 5. PROCESS IMPROVEMENT RECOMMENDATIONS
+
+1. **Shared cut-log template.** Every cut should have: deal ID, original schedule, as-cut schedule, reason-code, counterparty confirmation method (phone/email/tie-line), timestamp. Mandatory on every cut > 10 MW or every cut in HE 16-22 peak.
+
+2. **Counterparty master cleanup.** EnPower's counterparty table needs disambiguation for near-duplicates (TransCanada Power Corp vs. TransCanada Power division). Add an alias field and require traders to pick from a short-list after typing "TransCanada".
+
+3. **Single system-of-record per deal.** Today EnPower, the El Paso Model, and Unit Status all independently hold volume — drift is inevitable. Designate EnPower as authoritative; the El Paso Model becomes a read-only view with a reconciliation alert when they diverge by >1 MW.
+
+4. **Exception-procedure SOPs.** The Nevada Power / LV Cogen transmission-booking approach (`1466.`) should be a written SOP reviewed by Risk Mgmt and circulated to every scheduler — not a verbal concurrence.
+
+5. **Dispute-response SLA.** 2 business days for counterparty to receive an acknowledgment + case owner; 10 business days for resolution of non-complex disputes. Currently no published SLA is visible.
+
+6. **Weekly dispute review.** Bill Williams III and Guzman host a 30-min weekly with Virginia Thompson + Houston Settlements to triage aged cases.
+
+## 6. PROACTIVE OUTREACH PLAN
+
+| Week | Activity | Owner |
+|---|---|---|
+| Week 1 | Data pull: aged disputes by counterparty, by category, by age-bucket | Virginia Thompson |
+| Week 2 | Root-cause walk-through meeting: Guzman, Williams III, Thompson + settlements rep | Guzman |
+| Week 3 | Direct calls to top-5 high-risk counterparties (APS, El Paso, TransCanada, Puget, Nevada Power) with personalized summary of open items, commitment dates, and process-improvement message | Guzman |
+| Week 4 | Internal: EnPower counterparty-master cleanup pass | Tech Ops + Guzman |
+| Week 5 | Publish the SOP for exception-entry procedures (Nevada Power pattern) | Williams III |
+| Week 6 | First monthly dispute-aging report to desk leadership + top counterparties | Thompson |
+
+## 7. CUSTOMER OUTREACH EMAIL TEMPLATE
+
+```
+From: Mark Guzman, Enron West Power Trading
+To: [Counterparty settlements lead]
+Subject: Dispute summary + improvements — [Counterparty] / Enron
+
+[Name],
+
+I wanted to reach out on the settlements front. Over the last quarter
+we have accumulated a handful of open DMS cases on deals between us,
+and I want to put a written plan in front of you for clearing them
+and tightening our process going forward.
+
+Open items on my side, as of today:
+  - DMS # [xxxx]  — deal #[xxxx], [date, hour, volume delta]
+  - DMS # [xxxx]  — deal #[xxxx], [date, hour, volume delta]
+  [list all open by case # and volume delta]
+
+For each, Virginia Thompson (my settlements lead, CC'd) is compiling
+the supporting data from EnPower, the El Paso Model, and our cut
+logs. Target: resolution within 10 business days of your receipt of
+our packet.
+
+Going forward we're tightening three things on our side that address
+what I think are the root causes of most of our disputes:
+  1. A standardized cut-log on every trade >10 MW with deal ID,
+     original vs. as-cut schedule, reason, and trader-to-trader
+     confirmation method.
+  2. Disambiguating similar-named counterparty entities in our deal
+     capture system so we never confuse e.g. TransCanada Power Corp.
+     with TransCanada Power (a division of TransCanada Energy).
+  3. A single authoritative system-of-record per deal, with a
+     reconciliation alert when our secondary views drift from it.
+
+I would value your feedback on anything on your side that would help
+us reduce the case load. A 30-minute call next week?
+
+Regards,
+Mark Guzman
+Enron West Power Trading
+```

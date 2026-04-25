@@ -1,0 +1,128 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_filing_001",
+      "project_name": "FERC Meeting Coordination",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bill Butler",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        },
+        {
+          "name": "Jeff Skilling",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mr. Lay",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Coordination for the FERC meeting scheduled to start at 10:00 a.m., with discussions on attendance and logistics.",
+      "progress_status": "active",
+      "key_activities": [
+        "Meeting coordination",
+        "Attendance confirmation"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "22493198.1075848070410.JavaMail.evans@thyme",
+        "16585797.1075846140905.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_meeting_002",
+      "project_name": "Meeting with Commissioner Ebert",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for the meeting with Commissioner Ebert in Biloxi, including travel logistics.",
+      "progress_status": "active",
+      "key_activities": [
+        "Travel planning",
+        "Meeting preparation"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "10416848.1075848070388.JavaMail.evans@thyme",
+        "23111958.1075846140883.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_internal_meeting_003",
+      "project_name": "Ashok's All-Day Staff Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Participation in Ashok's all-day staff meeting, discussing PGE information for Boise.",
+      "progress_status": "active",
+      "key_activities": [
+        "Staff meeting participation",
+        "Information sharing"
+      ],
+      "confidence": 0.6,
+      "evidence_email_ids": [
+        "25974509.1075848070365.JavaMail.evans@thyme",
+        "31096173.1075846140861.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_client_engagement_004",
+      "project_name": "Engagement with PGE",
+      "project_domain": "business_outreach",
+      "project_nature": "other",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Engagement with Joe Hirko from PGE regarding registration and former CEC commissioner.",
+      "progress_status": "active",
+      "key_activities": [
+        "Client meeting",
+        "Information exchange"
+      ],
+      "confidence": 0.5,
+      "evidence_email_ids": [
+        "18960392.1075848070432.JavaMail.evans@thyme",
+        "20832350.1075846140928.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W26",
+  "num_emails": 10
+}

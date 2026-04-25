@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Meetings with High-Profile Executives",
+      "description": "Emails from Steven Kean indicate regular meetings with top executives like Mr. Lay and Mr. Skilling, showcasing the hierarchical structure and decision-making processes at Enron.",
+      "why_interesting": "It's fascinating to see how corporate leaders interacted and made decisions, especially in a company that would later become infamous for its collapse.",
+      "historical_context": "These meetings occurred during a time when Enron was still considered a powerhouse in the energy sector, just before its eventual downfall.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "23021873.1075848070908.JavaMail.evans@thyme",
+          "date": "Tue, 5 Aug 1997 05:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Meeting with Bill Hogan, Mr. Lay, and Mr. Skilling, Irwin Stelzer",
+          "relevant_excerpt": "Meeting with Bill Hogan, Mr. Lay, and Mr. Skilling, Irwin Stelzer and Richard Tabors will sit in as well, in 50M03",
+          "relevance": "This email highlights the involvement of key executives in meetings, indicating the importance of these discussions."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Lunch Served During Meetings",
+      "description": "The mention of lunch being served during high-profile meetings reflects a corporate culture that values comfort and hospitality.",
+      "why_interesting": "It's amusing to think about how even serious business discussions were accompanied by meals, showing a blend of professionalism and casualness.",
+      "historical_context": "This practice is common in corporate environments, but in the context of Enron, it adds a layer of irony given the company's later reputation.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "12547226.1075846141403.JavaMail.evans@thyme",
+          "date": "Tue, 5 Aug 1997 05:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Meeting with Bill Hogan, Mr. Lay, and Mr. Skilling, Irwin Stelzer",
+          "relevant_excerpt": "(Connie Burns in Bill Hogan's office 617-495-1318) Lunch will be served.",
+          "relevance": "This snippet humorously illustrates the corporate culture of Enron, where even serious meetings included catering."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "technology",
+      "title": "Early Use of Conference Calls",
+      "description": "The use of conference calls for meetings indicates an early adoption of technology to facilitate communication among executives.",
+      "why_interesting": "This reflects how companies were beginning to leverage technology for efficiency, a practice that is now standard in business.",
+      "historical_context": "In the late 1990s, conference calls were becoming more common, but Enron's proactive use of them shows their forward-thinking approach.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "17005183.1075848070887.JavaMail.evans@thyme",
+          "date": "Tue, 5 Aug 1997 00:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "External Affairs Meeting in 50M03, conference bridge 853-3233",
+          "relevant_excerpt": "External Affairs Meeting in 50M03, conference bridge 853-3233 passcode 3000, you are the host",
+          "relevance": "This email shows the organized use of conference calls, highlighting the integration of technology in corporate meetings."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "RFP for Fuel Oil",
+      "description": "An email mentions an RFP (Request for Proposal) for fuel oil, indicating the company's involvement in energy procurement and management.",
+      "why_interesting": "This illustrates the operational side of Enron and its engagement with suppliers, which is crucial for understanding its business model.",
+      "historical_context": "The energy sector was highly competitive, and such procurement strategies were vital for maintaining market position.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "12474015.1075848070931.JavaMail.evans@thyme",
+          "date": "Wed, 6 Aug 1997 02:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "FYI - California Conference Call, 800-749-9927, ask for Maureen",
+          "relevant_excerpt": "Russell Saunders (Polaroid) RFP for fuel oil and no.6 (617) 386-7301",
+          "relevance": "This email highlights the procurement process and the company's operational focus on fuel oil."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W32",
+  "num_emails": 12
+}

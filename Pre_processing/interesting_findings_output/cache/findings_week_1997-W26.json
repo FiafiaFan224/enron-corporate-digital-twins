@@ -1,0 +1,101 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Company Plane for Quick Trips",
+      "description": "The use of a company plane for short trips, such as flying to Washington DC for meetings, highlights the corporate culture of convenience and accessibility within Enron. It reflects a level of privilege and operational efficiency that was common in large corporations.",
+      "why_interesting": "This practice showcases how companies like Enron prioritized quick access to key locations, which might seem extravagant today. It also raises questions about corporate travel ethics and expenses.",
+      "historical_context": "In the late 1990s, corporate travel was often seen as a necessary expense for maintaining business relationships, but the lavishness of using company planes was not universally accepted.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "17192504.1075848070321.JavaMail.evans@thyme",
+          "date": "Mon, 23 Jun 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "In Washington DC with Mr. Lay",
+          "relevant_excerpt": "Fly up and back on company plane",
+          "relevance": "This email indicates the casualness with which corporate travel was handled, emphasizing the ease of access to high-level meetings."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "All-Day Staff Meetings",
+      "description": "The mention of an all-day staff meeting organized by Ashok suggests a culture of thoroughness and collaboration at Enron. It indicates a structured approach to management and decision-making.",
+      "why_interesting": "The commitment to holding all-day meetings reflects a serious investment in team dynamics and strategic planning, which can be surprising to those who view corporate meetings as often unproductive.",
+      "historical_context": "During the 1990s, many companies were exploring new management styles, and all-day meetings were part of a trend towards more inclusive decision-making processes.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "25974509.1075848070365.JavaMail.evans@thyme",
+          "date": "Wed, 25 Jun 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Ashok's all-day staff meeting today.",
+          "relevant_excerpt": "Ashok's all-day staff meeting today.",
+          "relevance": "This email highlights the importance placed on team meetings, suggesting a culture of collaboration."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Meetings with Commissioners",
+      "description": "The emails reference meetings with regulatory commissioners, indicating Enron's proactive approach to engaging with regulatory bodies and influencing policy.",
+      "why_interesting": "This shows the level of involvement and strategy Enron had in shaping energy regulations, which is crucial for understanding their business operations.",
+      "historical_context": "In the late 1990s, energy companies were increasingly involved in regulatory discussions as deregulation began to reshape the industry.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "10416848.1075848070388.JavaMail.evans@thyme",
+          "date": "Wed, 25 Jun 1997 05:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Meet with Commissioner Ebert in Biloxi",
+          "relevant_excerpt": "Fly to DC from Biloxi",
+          "relevance": "This email indicates the strategic nature of their meetings with officials, emphasizing the importance of regulatory relationships."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "FERC Meeting Attendance",
+      "description": "The decision not to reserve a company plane for a meeting because key executives were not attending shows a pragmatic approach to resource allocation at Enron.",
+      "why_interesting": "This highlights the operational decision-making process within the company, reflecting a focus on cost-effectiveness and prioritization of resources.",
+      "historical_context": "In the corporate world, especially in the 1990s, the presence of top executives at meetings was often seen as essential, making this decision noteworthy.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "22493198.1075848070410.JavaMail.evans@thyme",
+          "date": "Thu, 26 Jun 1997 02:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "FERC, meeting starts at 10:00 a.m.",
+          "relevant_excerpt": "Jeff Skilling and Mr. Lay are not going, so company plane is not reserved.",
+          "relevance": "This email reveals the strategic thinking behind travel decisions, emphasizing efficiency."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Engagement with Local Officials",
+      "description": "The emails indicate a strong focus on local regulatory engagement, as seen with the mention of Joe Hirko and other local officials.",
+      "why_interesting": "This reflects Enron's strategy of maintaining close ties with local regulatory bodies, which is essential for navigating the complex energy landscape.",
+      "historical_context": "During this period, energy companies were increasingly recognizing the importance of local regulations in their operations.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "18960392.1075848070432.JavaMail.evans@thyme",
+          "date": "Fri, 27 Jun 1997 01:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Joe Hirko, PGE in your office",
+          "relevant_excerpt": "Rick Shapiro Portland registration in cal Former CEC commissioner -- Bob Mussiter",
+          "relevance": "This email highlights the importance of local engagement and the strategic relationships Enron maintained."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W26",
+  "num_emails": 10
+}

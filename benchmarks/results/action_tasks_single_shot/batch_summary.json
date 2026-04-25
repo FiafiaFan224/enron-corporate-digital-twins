@@ -1,0 +1,140 @@
+{
+  "config": {
+    "agent_model": "gpt-4o-mini",
+    "evaluator_model": "gpt-4o",
+    "mode": "single_shot"
+  },
+  "execution_time": "51.6 min",
+  "results": [
+    {
+      "task_id": 11,
+      "task_name": "Executive Budget Analysis & Recommendation",
+      "status": "success",
+      "score": 65,
+      "deliverable_length": 3063,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 120469,
+      "elapsed_time": 195.7762062549591,
+      "error": null
+    },
+    {
+      "task_id": 12,
+      "task_name": "Division-Wide Meeting Coordination",
+      "status": "success",
+      "score": 78,
+      "deliverable_length": 2189,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 128346,
+      "elapsed_time": 173.71013712882996,
+      "error": null
+    },
+    {
+      "task_id": 13,
+      "task_name": "Audit Preparation Plan",
+      "status": "success",
+      "score": 72,
+      "deliverable_length": 2711,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 132934,
+      "elapsed_time": 355.9832570552826,
+      "error": null
+    },
+    {
+      "task_id": 14,
+      "task_name": "Bankruptcy Crisis Response Plan",
+      "status": "success",
+      "score": 65,
+      "deliverable_length": 3586,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 112817,
+      "elapsed_time": 159.72970700263977,
+      "error": null
+    },
+    {
+      "task_id": 15,
+      "task_name": "Contract Compliance Audit",
+      "status": "success",
+      "score": 45,
+      "deliverable_length": 3054,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 123403,
+      "elapsed_time": 155.44771218299866,
+      "error": null
+    },
+    {
+      "task_id": 16,
+      "task_name": "Customer Retention Strategy",
+      "status": "success",
+      "score": 55,
+      "deliverable_length": 3259,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 133407,
+      "elapsed_time": 157.0422601699829,
+      "error": null
+    },
+    {
+      "task_id": 17,
+      "task_name": "Succession Planning Analysis",
+      "status": "success",
+      "score": 72,
+      "deliverable_length": 3964,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 190275,
+      "elapsed_time": 1047.54478597641,
+      "error": null
+    },
+    {
+      "task_id": 18,
+      "task_name": "Expense Anomaly Detection & Investigation",
+      "status": "success",
+      "score": 70,
+      "deliverable_length": 3022,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 114117,
+      "elapsed_time": 153.90622210502625,
+      "error": null
+    },
+    {
+      "task_id": 19,
+      "task_name": "Crisis Communication Plan",
+      "status": "success",
+      "score": 85,
+      "deliverable_length": 4336,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 128366,
+      "elapsed_time": 245.42184925079346,
+      "error": null
+    },
+    {
+      "task_id": 20,
+      "task_name": "Strategic Partnership Proposal",
+      "status": "success",
+      "score": 85,
+      "deliverable_length": 4897,
+      "tool_calls": 60,
+      "iterations": 60,
+      "tokens": 140209,
+      "elapsed_time": 402.9715430736542,
+      "error": null
+    }
+  ],
+  "statistics": {
+    "total_tasks": 10,
+    "successful": 10,
+    "scored": 10,
+    "average_score": 69.2,
+    "max_score": 85,
+    "min_score": 45,
+    "avg_tool_calls": 60.0,
+    "avg_time_min": 5.0792228003342945
+  }
+}

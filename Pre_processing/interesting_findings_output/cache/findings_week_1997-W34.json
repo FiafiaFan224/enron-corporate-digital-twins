@@ -1,0 +1,101 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Frequent Meetings with Senators",
+      "description": "The emails reveal a pattern of regular meetings with political figures, such as Senator Gorton, indicating the company's proactive engagement in political lobbying.",
+      "why_interesting": "This highlights the intersection of business and politics, showing how corporations like Enron were actively involved in shaping policy, which is a fascinating aspect of corporate influence.",
+      "historical_context": "During the late 1990s, corporate lobbying was becoming increasingly prominent, setting the stage for future controversies surrounding corporate influence in politics.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "4069197.1075848071024.JavaMail.evans@thyme",
+          "date": "Mon, 18 Aug 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Ed Segner's Staff meeting, in 50M Dining Room",
+          "relevant_excerpt": "Reminder Craig Gannett meeting with Senator Gorton",
+          "relevance": "This excerpt shows the company's direct engagement with a senator, highlighting their political connections."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "innovation",
+      "title": "California Conference Call Setup",
+      "description": "The emails mention a conference call setup for a California meeting, showcasing early adoption of telecommunication technology for business purposes.",
+      "why_interesting": "This reflects how companies were beginning to leverage technology for remote communication, which is now a standard practice in business.",
+      "historical_context": "In the late 1990s, teleconferencing was becoming more common, paving the way for today's virtual meetings and remote work culture.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "8367260.1075848071070.JavaMail.evans@thyme",
+          "date": "Wed, 20 Aug 1997 02:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "FYI - California Conference Call, 800-749-9927, ask for Maureen",
+          "relevant_excerpt": "California Conference Call, 800-749-9927, ask for Maureen",
+          "relevance": "This excerpt illustrates the use of conference calls for business discussions, an early sign of remote collaboration."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Weekly Retail Meetings",
+      "description": "The emails indicate regular weekly retail meetings, emphasizing the structured approach to business operations within Enron.",
+      "why_interesting": "This structured approach to meetings reflects a corporate culture focused on organization and accountability, which is crucial for large companies.",
+      "historical_context": "Regular meetings are a staple in corporate culture, but the frequency and organization can reveal much about a company's internal dynamics.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "1915686.1075848071093.JavaMail.evans@thyme",
+          "date": "Thu, 21 Aug 1997 01:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Weekly Retail Meeting, EB 27C1",
+          "relevant_excerpt": "Weekly Retail Meeting, EB 27C1",
+          "relevance": "This excerpt shows the regularity of meetings, indicating a disciplined corporate structure."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "personal",
+      "title": "Casual References to Colleagues",
+      "description": "The emails include casual mentions of colleagues and their contact information, showcasing a personal touch in corporate communication.",
+      "why_interesting": "These personal touches in emails reflect a more human side of corporate life, where relationships and networking are key.",
+      "historical_context": "In the late 1990s, corporate culture was beginning to shift towards valuing personal relationships alongside professional ones.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "18243257.1075848071115.JavaMail.evans@thyme",
+          "date": "Fri, 22 Aug 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Joe & Bill",
+          "relevant_excerpt": "Linda Breathitt, Jordan Mintz 3-7897, Allegretti",
+          "relevance": "This excerpt shows the informal sharing of contact information, indicating a collegial atmosphere."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Lunch Break Meetings",
+      "description": "The emails mention lunch break meetings, indicating a blend of work and casual interactions within the company.",
+      "why_interesting": "This reflects a corporate culture that values informal gatherings, which can foster better relationships and communication among employees.",
+      "historical_context": "The late 1990s saw a growing trend of informal corporate culture, where work-life balance was becoming more important.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "27587175.1075848071136.JavaMail.evans@thyme",
+          "date": "Fri, 22 Aug 1997 04:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Lunch Break - You are speaking in 50M Dining Room.",
+          "relevant_excerpt": "Per Mary Clark x37325",
+          "relevance": "This excerpt indicates that even during lunch breaks, work discussions were taking place, blending personal and professional time."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W34",
+  "num_emails": 12
+}

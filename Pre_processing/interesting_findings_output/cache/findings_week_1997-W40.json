@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Cancelled Meetings Due to Uncertainty",
+      "description": "An internal email reveals that meetings were being postponed indefinitely, indicating a culture of caution and uncertainty within the company. This reflects a significant moment in the company's operational dynamics.",
+      "why_interesting": "It's fascinating to see how companies navigate uncertainty, especially in high-stakes environments like Enron. This email hints at the underlying tensions and pressures faced by employees.",
+      "historical_context": "This was during a time when Enron was beginning to face scrutiny, foreshadowing the eventual collapse.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "11925164.1075848071740.JavaMail.evans@thyme",
+          "date": "Wed, 1 Oct 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "In Washington DC - fly in from Chicago this morning.  I told",
+          "relevant_excerpt": "9/25 - Cy knows to hold off on scheduling more meetings until further notice.",
+          "relevance": "This excerpt shows the hesitance to proceed with meetings, reflecting the uncertainty within the company."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Weekly Retail Meeting Insights",
+      "description": "Emails discussing a Weekly Retail Meeting provide a glimpse into the operational structure and key personnel involved in decision-making at Enron.",
+      "why_interesting": "Understanding the dynamics of internal meetings can reveal how companies strategize and prioritize their business operations.",
+      "historical_context": "This reflects the structured approach Enron had towards its retail operations before its eventual downfall.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "5619347.1075848071763.JavaMail.evans@thyme",
+          "date": "Thu, 2 Oct 1997 01:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Weekly Retail Meeting, EB 27C1",
+          "relevant_excerpt": "John Anderson PTC/NERC Brad Petzold Power Nav -- John Henry (202) 466-0547",
+          "relevance": "This shows the key players involved in the retail sector, highlighting the importance of these meetings."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "personal",
+      "title": "Cancellations and Rescheduling",
+      "description": "An email about a cancelled meeting due to a personal call reveals the human side of corporate life, where personal matters can impact business schedules.",
+      "why_interesting": "It’s relatable and shows that even in high-stakes environments, personal matters can disrupt professional plans.",
+      "historical_context": "This reflects the everyday realities of corporate life, even in a company like Enron.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "22195000.1075848071785.JavaMail.evans@thyme",
+          "date": "Fri, 3 Oct 1997 00:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Duchesne - Melissa called and cancelled.",
+          "relevant_excerpt": "Duchesne - Melissa called and cancelled.",
+          "relevance": "This snippet highlights the personal nature of business interactions and cancellations."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Project Management and Communication",
+      "description": "Emails discussing project meetings and cancellations reflect a structured approach to project management within Enron.",
+      "why_interesting": "The meticulous nature of project management at Enron reveals how seriously they took their operations, even amidst growing challenges.",
+      "historical_context": "This was a time when Enron was still operationally sound, showcasing their commitment to project management.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "5958950.1075848071674.JavaMail.evans@thyme",
+          "date": "Mon, 29 Sep 1997 04:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Meet with Skilling in his office.  Project",
+          "relevant_excerpt": "Balboa and PGE filing - Cancelled for the time being - per Vanessa Bob - They'll call us when he gets back",
+          "relevance": "This shows the ongoing communication about project statuses and the importance placed on updates."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W40",
+  "num_emails": 14
+}

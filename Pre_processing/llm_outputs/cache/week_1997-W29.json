@@ -1,0 +1,102 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_event_staff_meeting",
+      "project_name": "Lou Pai's Staff Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning for Lou Pai's staff meeting involving the ELCON commercial practices group.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Organizing staff meeting",
+        "Coordinating with ELCON group"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "24201790.1075848070568.JavaMail.evans@thyme",
+        "21439951.1075846141063.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_dc_breakfast",
+      "project_name": "Breakfast Meeting in Washington DC",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jim Bayless",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Breakfast meeting with Jim Bayless and subsequent interviews in Washington DC.",
+      "progress_status": "active",
+      "key_activities": [
+        "Breakfast meeting",
+        "Conducting interviews"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "12668681.1075848070591.JavaMail.evans@thyme",
+        "225557.1075846141085.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_epri_meeting",
+      "project_name": "Meeting with EPRI Representatives",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bob Iveson",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Karl Stahlkopf",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Confirmed meeting with Bob Iveson and Karl Stahlkopf from EPRI.",
+      "progress_status": "active",
+      "key_activities": [
+        "Meeting confirmation",
+        "Coordination with EPRI"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "19659292.1075848070613.JavaMail.evans@thyme",
+        "32851934.1075846141108.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W29",
+  "num_emails": 6
+}

@@ -1,0 +1,65 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_meeting_staff",
+      "project_name": "Staff Meetings Coordination",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gordon Weil",
+          "email_address": "gordon.weil@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Allen",
+          "email_address": "joe.allen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dave Marquart",
+          "email_address": "dave.marquart@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Richard Tabors",
+          "email_address": "richard.tabors@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Coordination of multiple staff meetings for Ed Segner and Lou Pai, including weekly retail meetings and department conference calls.",
+      "progress_status": "active",
+      "key_activities": [
+        "Organizing staff meetings for Ed Segner and Lou Pai",
+        "Conducting weekly retail meetings",
+        "Setting up department conference calls"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "21144408.1075848070748.JavaMail.evans@thyme",
+        "21373339.1075846141247.JavaMail.evans@thyme",
+        "32641045.1075848070770.JavaMail.evans@thyme",
+        "21516543.1075846141269.JavaMail.evans@thyme",
+        "23425659.1075863649740.JavaMail.evans@thyme",
+        "25731056.1075863635077.JavaMail.evans@thyme",
+        "16648983.1075848070793.JavaMail.evans@thyme",
+        "12437310.1075846141292.JavaMail.evans@thyme",
+        "9055003.1075848070816.JavaMail.evans@thyme",
+        "23323106.1075846141314.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W31",
+  "num_emails": 10
+}

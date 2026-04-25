@@ -1,0 +1,991 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_deal_centana_duke",
+      "project_name": "Duke/Centana Transaction",
+      "project_domain": "finance",
+      "project_nature": "deal",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Greg Swedinsky",
+          "email_address": "greg.swedinsky@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Completion of money wires for the Duke/Centana transaction, with proceeds received and escrow arrangements being finalized.",
+      "progress_status": "active",
+      "key_activities": [
+        "Finalizing money wires",
+        "Preparing cash request forms",
+        "Organizing transaction documentation"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "28097110.1075841396623.JavaMail.evans@thyme",
+        "31929726.1075841396574.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_tenaska_iv",
+      "project_name": "Tenaska IV Power Plant Supply Management",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick Hill",
+          "email_address": "rick.hill@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Chuck Ward",
+          "email_address": "chuck.ward@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Managing supply for the Tenaska IV power plant, with relevant files organized for transition.",
+      "progress_status": "active",
+      "key_activities": [
+        "Organizing project files",
+        "Coordinating supply management efforts"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "28097110.1075841396623.JavaMail.evans@thyme",
+        "31929726.1075841396574.JavaMail.evans@thyme",
+        "17313306.1075841396280.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_cornerstone",
+      "project_name": "Cornerstone Propane Payment Issues",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Louis DiCarlo",
+          "email_address": "louis.dicarlo@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Eric Boyt",
+          "email_address": "eric.boyt@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Addressing payment issues with Cornerstone Propane, including outstanding invoices and compliance with ISDA terms.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing outstanding invoices",
+        "Coordinating with legal on compliance issues"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "18365049.1075840519202.JavaMail.evans@thyme",
+        "29764264.1075840489477.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_deal_duke_centana",
+      "project_name": "Duke/Centana Transaction",
+      "project_domain": "finance",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Greg Swedinsky",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Completion of money wires for the Duke/Centana transaction.",
+      "progress_status": "active",
+      "key_activities": [
+        "Money wires completed",
+        "Funds sent to escrow"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "17313306.1075841396280.JavaMail.evans@thyme",
+        "10642113.1075841396234.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_glo",
+      "project_name": "General Land Office Contract Management",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Management of contract with the General Land Office.",
+      "progress_status": "active",
+      "key_activities": [
+        "Maintained contract documentation",
+        "Reviewed internal dealsheet"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "17313306.1075841396280.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_floor_meeting",
+      "project_name": "Floor Meeting Coordination",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Julie Kearney",
+          "email_address": "julie.kearney@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Robert Anderson",
+          "email_address": "robert.anderson@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Jody Blackburn",
+          "email_address": "jody.blackburn@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Coordination of a floor meeting notice.",
+      "progress_status": "active",
+      "key_activities": [
+        "Sent out meeting notice",
+        "Coordinated attendees"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "24972912.1075840481739.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_clear_sky",
+      "project_name": "Clear Sky Operations",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rabi Sahoo",
+          "email_address": "rabi.sahoo@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Received SCADA data for Indian Mesa 2 (Clear Sky) for specified periods.",
+      "progress_status": "active",
+      "key_activities": [
+        "Data collection for Clear Sky operations",
+        "Review of SCADA data"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "2400968.1075840467714.JavaMail.evans@thyme",
+        "23729109.1075840452601.JavaMail.evans@thyme",
+        "4583661.1075840442588.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_monfort_scada",
+      "project_name": "Monfort SCADA Operations",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rabi Sahoo",
+          "email_address": "rabi.sahoo@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "March data for Monfort SCADA operations is available on the Zoom network.",
+      "progress_status": "active",
+      "key_activities": [
+        "Data collection for Monfort SCADA",
+        "Review of SCADA data"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "24359459.1075840467666.JavaMail.evans@thyme",
+        "15236505.1075840519083.JavaMail.evans@thyme",
+        "11447974.1075840442635.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_business_outreach_timesheets",
+      "project_name": "Timesheet Management",
+      "project_domain": "business_outreach",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rhonda",
+          "email_address": "timesheets@iconconsultants.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Clarification of timesheet hours and state tax question.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review of timesheet hours",
+        "Addressing state tax inquiries"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "7296586.1075840481592.JavaMail.evans@thyme",
+        "31421900.1075840486818.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_deal_el_paso_gas",
+      "project_name": "El Paso Gas Deal",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lynda Laferla",
+          "email_address": "lynda.laferla@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Madeline Jordan",
+          "email_address": "madeline.jordan@elpaso.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Stephanie Wade",
+          "email_address": "stephanie.wade@elpaso.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Negotiation and scheduling of gas delivery from El Paso starting April 4th.",
+      "progress_status": "active",
+      "key_activities": [
+        "Confirmed gas delivery schedule with El Paso",
+        "Discussed contract details and volumes"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "26703032.1075840519036.JavaMail.evans@thyme",
+        "6362080.1075840518966.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_compliance_wholesale_business_plan",
+      "project_name": "Wholesale Business Plan Review",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Brenda Herod",
+          "email_address": "f..herod@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Meeting scheduled to discuss updates and strategies for the Wholesale Business Plan.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Scheduled meeting for April 2nd",
+        "Reviewed updates to the business plan"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "25816320.1075840503786.JavaMail.evans@thyme",
+        "8520531.1075841363039.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_availability_computation",
+      "project_name": "1.5 Availability Computation Guidance",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark V Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Marion Horna",
+          "email_address": "marion.horna@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Guidance on the computation of 1.5 Availability was discussed, addressing concerns about categorization of curtailments.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting guidance memo",
+        "Reviewing contract clauses",
+        "Clarifying categorization of curtailments"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "3598962.1075840467620.JavaMail.evans@thyme",
+        "389693.1075840452696.JavaMail.evans@thyme",
+        "10999737.1075840442682.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_lone_star_activity",
+      "project_name": "Lone Star Activity Management",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sabra Dinari",
+          "email_address": "l..dinari@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Katherine Kelly",
+          "email_address": "l..kelly@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Management of Lone Star gas sales and accounting issues, including coordination with TXU and addressing billing concerns.",
+      "progress_status": "active",
+      "key_activities": [
+        "Discussing gas sales to TXU",
+        "Addressing accounting discrepancies",
+        "Coordinating with accounting for billing"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "14264518.1075840518664.JavaMail.evans@thyme",
+        "22082006.1075840481433.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_mcv_activity",
+      "project_name": "MCV Swing Gas Activity Management",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kevin Brady",
+          "email_address": "kevin.brady@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ed McMichael",
+          "email_address": "ed.mcmichael@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Paul Gregory",
+          "email_address": "paul.gregory@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Management of MCV swing gas activity on Trunkline, including verification of gas volumes and communication with MCV.",
+      "progress_status": "active",
+      "key_activities": [
+        "Verifying gas volumes with MCV",
+        "Communicating with team members about swing gas activity"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "30900595.1075840518687.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_tech_scada_time_sync",
+      "project_name": "SCADA Daylight Savings Time Configuration",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Ronald Brzezinski",
+          "email_address": "ronald.brzezinski@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dave Sweet",
+          "email_address": "dave.sweet@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mike Abbott",
+          "email_address": "mike.abbott@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jimmy Chandler",
+          "email_address": "jimmy.chandler@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for Daylight Savings Time adjustments in SCADA systems to ensure accurate time synchronization.",
+      "progress_status": "active",
+      "key_activities": [
+        "Configuring Plant and Park PCs for Daylight Savings Time",
+        "Ensuring time synchronization program is running"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "26522442.1075840467527.JavaMail.evans@thyme",
+        "31769376.1075840452745.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_data_analysis_clear_sky",
+      "project_name": "Clear Sky Wind Data Analysis",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ward Marshall",
+          "email_address": "wcmarshall@aep.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bo Thisted",
+          "email_address": "bo.thisted@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "George Griese",
+          "email_address": "george.griese@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dave Schulgen",
+          "email_address": "dave.schulgen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kevin Cousineau",
+          "email_address": "kevin.cousineau@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of wind data and curtailment information from Clear Sky for January 2002.",
+      "progress_status": "active",
+      "key_activities": [
+        "Data collection from met stations",
+        "Extrapolation of wind speeds",
+        "Calculation of kWh values and net loss"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "19848640.1075840442806.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_team_introduction_ponderosa",
+      "project_name": "Ponderosa Pines Energy Team Introduction",
+      "project_domain": "business_outreach",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Troy Denetsosie",
+          "email_address": "troy.denetsosie@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mike Mazowita",
+          "email_address": "mike.mazowita@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sabra Dinari",
+          "email_address": "l..dinari@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Introduction of new team members for the Ponderosa Pines Energy project.",
+      "progress_status": "active",
+      "key_activities": [
+        "Sending team introduction emails",
+        "Sharing project-related information"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "9585774.1075840518578.JavaMail.evans@thyme",
+        "21166994.1075840518554.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_system_outage_notification",
+      "project_name": "System Outage Notification",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "ISC Systems Notification",
+          "email_address": "notification.isc@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Notification of a system outage affecting development and production systems.",
+      "progress_status": "active",
+      "key_activities": [
+        "Informing users about the outage",
+        "Providing contact information for support"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "8038902.1075840481383.JavaMail.evans@thyme",
+        "31526658.1075840481165.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_it_asset_sales",
+      "project_name": "I.T. Asset Sales Compliance",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Rob Walls Jr.",
+          "email_address": "jr..legal@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Compliance directive regarding the sale or disposal of IT assets due to ongoing investigations.",
+      "progress_status": "active",
+      "key_activities": [
+        "Communicating compliance requirements",
+        "Providing contact information for inquiries"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11153746.1075840506992.JavaMail.evans@thyme",
+        "775423.1075841387527.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_happy_hour",
+      "project_name": "Dan's Happy Hour",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tamara Carter",
+          "email_address": "tcarter@sequentenergy.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning for a happy hour event on April 18th.",
+      "progress_status": "active",
+      "key_activities": [
+        "Organizing the happy hour",
+        "Inviting team members"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "5272169.1075840518435.JavaMail.evans@thyme",
+        "27660698.1075840503740.JavaMail.evans@thyme",
+        "12114807.1075840518412.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_cleburne_lone_star",
+      "project_name": "Cleburne / Lone Star Pipeline Operations",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kathy Kelly",
+          "email_address": "kathy.kelly@enron.com",
+          "role": "backup",
+          "confidence": 1.0
+        },
+        {
+          "name": "Troy Denetsosie",
+          "email_address": "troy.denetsosie@enron.com",
+          "role": "backup",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sabra Dinari",
+          "email_address": "sabra.dinari@enron.com",
+          "role": "scheduler",
+          "confidence": 1.0
+        },
+        {
+          "name": "Garrick Hill",
+          "email_address": "garrick.hill@enron.com",
+          "role": "legal/financial advisor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Theresa Vos",
+          "email_address": "theresa.vos@enron.com",
+          "role": "billing",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Managing gas supply and scheduling for the Cleburne / Lone Star Pipeline.",
+      "progress_status": "active",
+      "key_activities": [
+        "Coordinating gas supply",
+        "Scheduling operations"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "9224346.1075840518388.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_tech_oati_webcares",
+      "project_name": "OATI webCARES System Access",
+      "project_domain": "technology",
+      "project_nature": "build",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Darren Cavanaugh",
+          "email_address": "darren.cavanaugh@enron.com",
+          "role": "backup",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Establishing access to the OATI webCARES System for managing Digital Certificates.",
+      "progress_status": "active",
+      "key_activities": [
+        "Verifying identity",
+        "Setting up access"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "17634882.1075840481116.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_caiso_dls",
+      "project_name": "CAISO Daylight Savings Time Transition",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Sarnowski",
+          "email_address": "julie.sarnowski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Virginia Thompson",
+          "email_address": "virginia.thompson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Murray O'Neil",
+          "email_address": "murray.p.oneil@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Neal Symms",
+          "email_address": "neal.symms@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for the transition to Daylight Savings Time, including scheduling procedures and communication with market participants.",
+      "progress_status": "active",
+      "key_activities": [
+        "Distributing scheduling procedures to market participants",
+        "Coordinating with IT for potential issues",
+        "Ensuring compliance with CAISO requirements"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "32325025.1075840486725.JavaMail.evans@thyme",
+        "15576274.1075840486702.JavaMail.evans@thyme",
+        "20493652.1075840480801.JavaMail.evans@thyme",
+        "19386804.1075840480774.JavaMail.evans@thyme",
+        "27228817.1075840480750.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_e_tag",
+      "project_name": "E-Tag Implementation",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Murray O'Neil",
+          "email_address": "murray.p.oneil@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Cara Freeland",
+          "email_address": "cara.freeland@ubswenergy.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Darren Cavanaugh",
+          "email_address": "darren.dkc.cavanaugh@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for the implementation of E-tag 1.7, including a dress rehearsal and addressing vendor readiness.",
+      "progress_status": "active",
+      "key_activities": [
+        "Conducting a dress rehearsal for E-tag 1.7",
+        "Communicating with vendors about readiness",
+        "Preparing instructions for the new e-tag system"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "578237.1075840480824.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "2002-W14",
+  "num_emails": 223
+}

@@ -1,0 +1,37 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_other_001",
+      "project_name": "eBay Transaction Dispute",
+      "project_domain": "other",
+      "project_nature": "other",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Laurin Hayes",
+          "email_address": "laurinh@prodigy.net",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Phillip M. Love",
+          "email_address": "m..love@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Dispute regarding an eBay transaction where the sender believes eBay made an error and is communicating with them to resolve the issue.",
+      "progress_status": "active",
+      "key_activities": [
+        "Communicating with eBay",
+        "Resolving transaction dispute"
+      ],
+      "confidence": 0.5,
+      "evidence_email_ids": [
+        "14627016.1075841078430.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W01",
+  "num_emails": 1
+}

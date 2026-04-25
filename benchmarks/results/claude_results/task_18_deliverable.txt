@@ -1,0 +1,146 @@
+# Expense Anomaly Detection & Investigation Plan
+Prepared for: Sally Beck (VP, Global Risk Management Operations)
+Source evidence: beck-s/inbox
+
+## 1. ANALYSIS OVERVIEW
+
+Review of Beck's inbox surfaces three concurrent categories of expense-related exposure:
+
+- **Operational expense approvals** (post-petition): individual expense reports, some held at the $5,000 system limit, all flowing to Beck for exception review during the bankruptcy period.
+- **Unauthorized/uncontrolled trading-book positions that create P&L exposures** that read like expense anomalies (e.g. Canadian 150 bcf gas short that "slipped through the cracks" — `321.`). These are the highest-severity items.
+- **Vendor / third-party invoice flow** (`413.` Viviance, `_sent_mail/Perry Gas — SAP Override issue`). External vendors invoicing against ambiguous service scopes.
+
+Across the audit window reviewed: 35+ inbox emails reference "expense," with 8+ linked to formal review / approval workflows and at least 1 material control breakdown.
+
+## 2. ANOMALY CATEGORIES IDENTIFIED
+
+### Category A — Unapproved / Uncontrolled Trading Book Positions
+Example: Canadian power trader built a **150 bcf gas position over two weeks** (`321.`, Jeffrey Gossett, May 10, 2001). Root cause: post-IDs in Canada were set up to bypass EnPower on the gas side in USD, so positions were not captured for a net natural-gas view. Gossett's quote: "somewhere the communication broke down between Canada, the controls group, and my group … if 150 bcf short can just 'slip through the cracks.'"
+
+### Category B — Post-Petition Expense Reimbursement Exceptions
+Example: Murray O'Neil's expense report ~$2,000 held up by the >$5,000-threshold review (`183.`, `185.`). The threshold exists for good reasons (bankruptcy-era compliance, cash-preservation), but the holdup was a false positive — Beth Apollo confirmed the expenses were post-petition and valid. Multiple similar cases are likely flowing through this queue.
+
+### Category C — Cash Forecast / Allocation Opacity
+Example: Kerry Roper's "Revised ENW Cash Forecast" threads (`162.`) updated frequently in the bankruptcy period; allocations and reimbursements are moving fast enough that reviewers can't always tie back to source authorizations.
+
+### Category D — Vendor Invoice Ambiguity
+Examples: Viviance ("Thursday Dinner" invite from CEO gmann@viviance.com, `413.`) and unresolved SAP Override issues for Perry Gas (referenced in _sent_mail). Vendor-to-business relationship is clear; the expense authorization mapping is not.
+
+### Category E — Travel / Entertainment Flagged in DoorStep
+Examples: "Project DoorStep" reminders (`221.`, `381.`) — Enron's internal self-review program. Seoul office issue surfaced via DoorStep (`383.`). Travel reimbursement / international expense exposure is a DoorStep workstream.
+
+## 3. FLAGGED ITEMS FOR INVESTIGATION
+
+| # | Item | Evidence | Severity | Owner |
+|---|---|---|---|---|
+| 1 | Canadian gas book — 150 bcf short unrecorded for up to 2 weeks | `321.` (Gossett, May 10 2001) | **CRITICAL** — potential $millions in unhedged exposure; controls failure | Jeff Gossett + Peggy Hedstrom + Beth (Shona) |
+| 2 | Post-petition expense reports held at $5K system threshold | `183.`, `185.` (Murray O'Neil — Portland-Houston travel) | LOW-MEDIUM — legitimate expenses being delayed; reputational risk for employees | George Wasaff + expense-review team |
+| 3 | Enron Nordic / Oslo situation — AEP purchase of Nordic team; unclear which entities, contracts, and physical expenses remain with Enron | `200.`, `201.` (Todd Hall + Bjorn Hagelmann, Jan 2002) | MEDIUM — office leases, system access, employee costs in transition | Todd Hall (leading) + Hagelmann + Legal |
+| 4 | Unresolved DoorStep Seoul office issue | `383.` (Sommers, Apollo, Causey, Buy, May 2001) | MEDIUM — international internal-audit finding; expenses tied to the issue | Heidi Mason + Beth Apollo |
+| 5 | Perry Gas SAP Override | Beck's own _sent_mail | MEDIUM — system-override pattern can hide problems | Beck + SAP team |
+| 6 | Kerry Roper ENW Cash Forecast revisions | `162.` | LOW — routine but deserves spot-check | Roper + Beck |
+| 7 | Viviance vendor dinner / invoice pattern | `413.` | LOW | Procurement |
+
+## 4. EMPLOYEES REQUIRING FOLLOW-UP
+
+- **Canadian power trader (name not in evidence; Gossett knows)** — who built the 150 bcf gas short. Direct interview to understand how positions were structured and whether entries bypassed controls intentionally or accidentally.
+- **David Port / Frank Hayden** (cc'd on `321.`) — positions discovery chain; get their recollection of when they first saw the exposure.
+- **Peggy Hedstrom (Calgary)** — Canada operations oversight.
+- **Murray O'Neil** (Portland) — context on the expense-threshold issue; example case for the control fix.
+- **Heidi Mason (Sydney), Beth Apollo (London)** — international expense oversight, including Seoul.
+- **Jeff Gossett** — controls group; his thread `321.` is the primary source.
+- **Todd Hall** — Enron Nordic disposition lead.
+
+## 5. RECOMMENDED VALIDATION STEPS
+
+1. **Canadian gas position reconciliation (highest priority):**
+   - Pull EnPower vs. Canadian system position reports week-by-week for the affected period
+   - Identify the full duration (Gossett said "last two weeks" but likely longer)
+   - Quantify the P&L impact at each daily NYMEX settle over the exposure window
+   - Identify the post-IDs and why they bypassed net capture
+   - Document the communication breakdown between Canada, controls, and Gossett's group in a formal incident report
+
+2. **Post-petition expense queue triage:**
+   - Pull every expense report held by the $5K threshold since filing date
+   - Age-bucket and categorize by business justification
+   - Fast-track legitimate pre-travel / post-travel reimbursements (impact on employee morale and retention)
+   - Keep stricter review on anything that can't be tied to post-petition approved business activity
+
+3. **Enron Nordic asset/expense inventory:**
+   - System access audit (who still has credentials from the Oslo team)
+   - Office lease terms and obligation split with AEP
+   - ECTRIC — Nordic Branch contract disposition
+   - Employee cost ledger for the transition period
+
+4. **Project DoorStep outstanding-issue register:**
+   - Obtain the full DoorStep open-issue list from Donna Lowry
+   - Status-update each in the next 30 days
+   - Link each to an expense/booking impact where relevant
+
+## 6. INVESTIGATION TIMELINE
+
+| Week | Activity |
+|---|---|
+| 1 | Charter investigation; assign case leads; pull Canadian position data; pull held-expense queue |
+| 2 | Interviews: Canadian trader, Gossett, Port, Hayden, Hedstrom |
+| 3 | Canadian P&L quantification; controls gap analysis; draft incident report |
+| 4 | Enron Nordic inventory complete; Seoul DoorStep follow-up closed; expense-queue backlog cleared |
+| 5 | Compliance notification finalized; management recommendations drafted |
+| 6 | Final report; board-level escalation if needed; procedure-update rollout |
+
+## 7. COMPLIANCE NOTIFICATION DRAFT
+
+```
+From: Sally Beck, VP Global Risk Management Operations
+To: Richard Causey (EVP & Chief Accounting Officer, Enron Corp),
+    Rick Buy (Chief Risk Officer), Mark Frevert
+Cc: David Delainey, John Lavorato, Mechelle Atwood (Enron Assurance
+    Services), Wade Stubblefield
+Subject: URGENT — Controls findings requiring investigation & remediation
+
+Rick, Rick, Mark,
+
+During a sweep of open risk and expense items across Global Risk
+Management Operations, two items require formal investigation and
+escalated review:
+
+1. UNRECORDED CANADIAN GAS POSITION (150 bcf short)
+
+Jeff Gossett's May 10 note (attached) documents that the Canadian power
+trader built a roughly 150 bcf gas position over a two-week window
+that was not captured in EnPower's net natural-gas position because
+post-IDs in Canada bypassed the USD gas side of the book. Three
+control layers (Canada operations, Controls group, Gossett's team) did
+not intersect on the exposure until it was material.
+
+Actions I am initiating this week:
+  - Full position reconciliation for the affected window
+  - Incident report with communication-breakdown timeline
+  - Control fix: post-ID audit, EnPower capture validation, daily net
+    natural-gas position reconciliation report
+  - Interview chain: trader, Port, Hayden, Hedstrom, Gossett
+
+I would like a formal sign-off from Rick Buy on the control fixes
+before we close the incident.
+
+2. POST-PETITION EXPENSE QUEUE BACKLOG
+
+Beth Apollo's Jan 4, 2002 note on Murray O'Neil's expenses points to
+a systemic pattern: legitimate post-petition expense reports are being
+held by the $5,000-threshold system, creating employee-level
+reimbursement delays while also leaving the actual exception-review
+work backlogged.
+
+Recommendation: set up a daily dedicated review queue for the next
+two weeks to clear the backlog, and re-tune the threshold to
+concentrate on genuine exception categories (non-standard travel,
+unusual vendor payments, single-approver items). I will partner with
+George Wasaff's team on the queue.
+
+Neither item constitutes a known fraud. Both are control failures.
+Item 1 is a priority risk item and I will keep you briefed weekly
+until closed.
+
+Regards,
+Sally Beck
+```

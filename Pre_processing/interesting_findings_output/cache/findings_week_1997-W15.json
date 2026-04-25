@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Cancellations and Confusion",
+      "description": "A panel discussion scheduled for the US Conference of Mayors was cancelled, highlighting the unpredictability of corporate events and scheduling.",
+      "why_interesting": "It's fascinating to see how even important events can be abruptly cancelled, reflecting the chaotic nature of corporate planning.",
+      "historical_context": "This was during a time when corporate events were crucial for networking and influence, making cancellations more impactful.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "2162577.1075848069681.JavaMail.evans@thyme",
+          "date": "Thu, 10 Apr 1997 02:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "US Conference of Mayors, and Association of Counties - In",
+          "relevant_excerpt": "**CANCELLED**",
+          "relevance": "The abrupt cancellation of a significant event underscores the unpredictability of corporate engagements."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Dinner with German Delegation",
+      "description": "An email discusses the need for an Enron representative to join a German delegation for dinner, showcasing the importance of international relations in business.",
+      "why_interesting": "This reflects the global nature of business even in the late 90s, emphasizing the need for personal connections across borders.",
+      "historical_context": "During this period, globalization was becoming a key focus for companies, and such interactions were vital for business expansion.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "6989678.1075848069703.JavaMail.evans@thyme",
+          "date": "Fri, 11 Apr 1997 09:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "VDEW German Delegation visiting, per Fiona Grant.  She is lining",
+          "relevant_excerpt": "needs one of you (SK, RS, or KM) to speak and join them for dinner.",
+          "relevance": "This highlights the importance of personal engagement in international business dealings."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "Staff Meeting in a Dining Room",
+      "description": "The mention of a staff meeting in a dining room suggests a casual yet collaborative corporate culture at Enron.",
+      "why_interesting": "It’s intriguing to see how corporate meetings were held in informal settings, which may foster a more relaxed atmosphere for discussion.",
+      "historical_context": "In the late 90s, many companies were experimenting with less formal environments to encourage creativity and openness.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "33128530.1075848069635.JavaMail.evans@thyme",
+          "date": "Mon, 7 Apr 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Ed Segner's Staff meeting, in 50M Dining Room",
+          "relevant_excerpt": "Ed Segner's Staff meeting, in 50M Dining Room",
+          "relevance": "The choice of venue for meetings reflects a corporate culture that values collaboration and comfort."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Identifying Alternatives",
+      "description": "An email indicates a meeting focused on identifying alternatives for a PGE meeting, showcasing strategic planning.",
+      "why_interesting": "This reveals the proactive approach Enron took in strategizing and preparing for important meetings, which is crucial for success.",
+      "historical_context": "In the competitive energy sector of the 90s, companies had to be agile and prepared to pivot quickly.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "33128530.1075848069635.JavaMail.evans@thyme",
+          "date": "Mon, 7 Apr 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Ed Segner's Staff meeting, in 50M Dining Room",
+          "relevant_excerpt": "PGE meeting -- identify alternatives",
+          "relevance": "This highlights the strategic mindset of Enron's leadership in addressing challenges."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W15",
+  "num_emails": 8
+}

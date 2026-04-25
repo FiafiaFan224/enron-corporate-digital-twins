@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "personal",
+      "title": "Maggie's Birthday Party Plans",
+      "description": "An internal email reveals that Steven Kean was involved in planning a birthday party for a colleague named Maggie. This shows a personal side of corporate life where employees celebrate each other's milestones.",
+      "why_interesting": "It's fascinating to see the human side of corporate culture, where personal celebrations are acknowledged amidst the business hustle.",
+      "historical_context": "In the late 1990s, corporate culture was often more formal, making such personal touches noteworthy.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "10757466.1075848070477.JavaMail.evans@thyme",
+          "date": "Tue, 1 Jul 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Lou Pai's staff meeting, 25C3.",
+          "relevant_excerpt": "Maggie's Birthday party tonight",
+          "relevance": "This email highlights a personal celebration within the corporate environment, showcasing a more relatable aspect of office life."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Frequent Meeting Rescheduling",
+      "description": "Emails indicate a pattern of rescheduling meetings, including moving a meeting with Hebert. This reflects the dynamic nature of corporate scheduling and the challenges of coordinating across teams.",
+      "why_interesting": "The constant need to adjust schedules illustrates the complexities of corporate communication and project management.",
+      "historical_context": "In the 1990s, email was becoming a primary communication tool, changing how meetings were organized and rescheduled.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "14014198.1075848070521.JavaMail.evans@thyme",
+          "date": "Wed, 2 Jul 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Out of the office",
+          "relevant_excerpt": "Move Hebert meeting from 15th",
+          "relevance": "This email demonstrates the fluidity of corporate schedules and the need for flexibility in business practices."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Communication with External Parties",
+      "description": "Kean's emails reveal communication with external parties such as Betsy Diamond, indicating the importance of external relationships in business dealings.",
+      "why_interesting": "This highlights the interconnectedness of corporate operations and the reliance on external contacts for successful project management.",
+      "historical_context": "The late 1990s saw a rise in corporate partnerships and collaborations, making external communication crucial.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "9452055.1075848070499.JavaMail.evans@thyme",
+          "date": "Tue, 1 Jul 1997 06:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Hold for Mike Day/Wright and Talisman, 49c5",
+          "relevant_excerpt": "Betsy Diamond in Mike Day's office 415-781-0701 is making their arrangements",
+          "relevance": "This email underscores the importance of maintaining relationships with external stakeholders in corporate strategy."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "technology",
+      "title": "Early Use of Email for Coordination",
+      "description": "The use of email for coordinating meetings and sharing information exemplifies the early adoption of digital communication tools in corporate settings.",
+      "why_interesting": "This reflects how email was transforming workplace communication, paving the way for the modern digital workplace.",
+      "historical_context": "In the 1990s, email was still relatively new, and its integration into business practices was a significant shift.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "879080.1075848070454.JavaMail.evans@thyme",
+          "date": "Mon, 30 Jun 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Boise --",
+          "relevant_excerpt": "You speak at 10:05 a.m. Boise time",
+          "relevance": "This email illustrates the practical use of email for scheduling and coordination, highlighting its role in improving efficiency."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W27",
+  "num_emails": 8
+}

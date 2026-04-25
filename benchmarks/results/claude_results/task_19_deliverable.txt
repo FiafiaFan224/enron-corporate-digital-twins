@@ -1,0 +1,198 @@
+# Crisis Communication Playbook — Transwestern Pipeline / ETS
+Prepared for: Drew Fossum (VP & General Counsel, Enron Transportation Services)
+Context: TW and affiliated pipelines face recurring crisis triggers — regulatory challenges, counterparty credit events (PG&E during California energy crisis), system/monitoring failures (Gallup), subpoena response (KN Transcolorado), and EOL operational urgency.
+Source evidence: fossum-d/sent (Jan 2001 – 2002, with observed patterns from EOL Urgent / Gallup / PG&E threads)
+
+## 1. CRISIS LEVELS — Defined
+
+**Level 1 — Routine Urgent**
+Operational issue resolvable within one business day; single-function impact; no customer or regulator involvement.
+Examples: EOL Routing/Approval - Urgent (multiple threads); Gas Processor's Report Issues.
+
+**Level 2 — Elevated**
+Cross-function issue with customer or regulator visibility; same-week resolution; single-desk impact but could escalate.
+Examples: Gallup monitoring system issue (Susan Scott, Gerald Nemec, Mark Knippa, Tri-State CDEC access gap).
+
+**Level 3 — High**
+Counterparty credit event or material legal event; multi-day resolution; exposure to multiple contracts or customers; C-level and external-counsel involvement.
+Examples: PG&E creditworthiness assurance demand during California energy crisis; multi-contract terminability analysis.
+
+**Level 4 — Severe**
+Enterprise-level event affecting regulatory standing, corporate reputation, or operational continuity; weeks-to-months resolution; Board-level awareness; external counsel mandated; external communications coordinated with PR and regulator relations.
+Examples: KN Transcolorado subpoena; systemic regulatory enforcement action; Enron bankruptcy filing (Dec 2001).
+
+## 2. ESCALATION PROCEDURES
+
+### Level 1 — Routine Urgent
+- Desk handles; cc Fossum on resolution for awareness
+- Resolution target: 4–8 hours
+- No external-counsel involvement
+- Pattern used in EOL Urgent threads: short subject prefix "URGENT:", one-paragraph body with decision/ask, recipient list restricted to the involved function + Fossum on cc
+
+### Level 2 — Elevated
+- Function lead (e.g. Susan Scott for legal-regulatory) takes the lead
+- 24-hour stand-up with Fossum; cc Steven Harris, Shelley Corman
+- Regulatory-affairs coordination if the issue is rate- or tariff-related
+- Resolution target: 3–5 business days
+- Pattern used in Gallup thread: running-thread updates from Susan Scott; clear demarcation of what has been done, what is pending
+
+### Level 3 — High
+- Fossum takes the lead, with Susan Scott or Mary Kay Miller as principal deputy
+- Finance counterpart activated (Paul Cherry for credit-related issues)
+- Formal position paper drafted before any external communication
+- Daily internal stand-up for the duration of the event
+- Pattern used in PG&E thread: counsel-to-counsel script pre-approved; demand letter workflow; creditworthiness-assurance language standardized
+
+### Level 4 — Severe
+- Fossum + outside counsel engagement letter within 24 hours
+- Mark Frevert, David Delainey, Steven Kean, Richard Shapiro briefed within 24 hours of declaration
+- External-communications coordination: Enron Corporate Communications + Government Affairs
+- Formal incident-response team with named owners, daily reporting to senior leadership
+- Resolution measured in weeks
+
+## 3. STAKEHOLDER COMMUNICATION MATRIX
+
+| Stakeholder type | Level 1 | Level 2 | Level 3 | Level 4 |
+|---|---|---|---|---|
+| Internal team (function) | Direct, email | Direct, email + standup | Direct, daily standup | Daily + written report |
+| Internal leadership (Fossum / ETS) | cc only | Cc on resolution | Daily brief | Real-time brief |
+| ETS executive (Corman, Harris) | — | Informed | Engaged | Engaged + decision-maker |
+| Corporate (Frevert, Delainey) | — | — | Informed | Informed within 24 hrs |
+| External counterparty | Desk handles | Function lead | Fossum + counsel | Outside counsel leads |
+| Regulators (FERC, state PUC) | — | Coordinated via Govt Affairs | Coordinated + filing if needed | Mandatory notification + filings |
+| Government Affairs (Kean / Shapiro / Steffes) | — | Informed | Engaged | Engaged + lead external |
+| Outside counsel | — | On call | Engaged | Lead |
+
+## 4. COMMUNICATION TIMELINE — Standard Cadence
+
+| Elapsed | Level 1 | Level 2 | Level 3 | Level 4 |
+|---|---|---|---|---|
+| T+0 hr | Issue identified, internal ack | Function lead informed | Fossum informed, position memo started | Fossum + OC engaged, Board notified |
+| T+4 hr | Resolution or handoff | Stand-up held | First counterparty / regulator contact (if required) | Internal team stood up; first public statement prep |
+| T+24 hr | Closed | Mitigation in motion | Formal position paper circulated | First formal external statement |
+| T+72 hr | — | Closed | Daily brief, draft filings | Written daily report; decision checkpoints |
+| T+1 wk | — | — | Status report; preservation of exit strategy | Mid-crisis review; revised plan if needed |
+| Post-crisis | Close | Lessons learned | Written closeout | Formal after-action review, Board readout |
+
+## 5. TEMPLATE 1 — INTERNAL TEAM ALERT
+
+```
+From: Drew Fossum
+To: [Function lead]; [Secondary functional owners]
+Cc: Shelley Corman; Steven Harris; Susan Scott
+Subject: [LEVEL-X] [Brief Issue Description] — Action Required
+
+Team,
+
+We have a [Level-X] issue that needs immediate coordinated response.
+
+Situation:
+  [2-4 sentences — what happened, when, who is impacted, what is at stake]
+
+Immediate facts:
+  - [key fact 1]
+  - [key fact 2]
+  - [key fact 3]
+
+What I need from each of you in the next [X hours]:
+  [Name 1]: [specific action]
+  [Name 2]: [specific action]
+  [Name 3]: [specific action]
+
+Stand-up: [time, dial-in]
+Issue owner: [Name] (reports to me every [frequency])
+External contact rules: Do not communicate externally until position
+  paper is approved by me and [Counsel].
+
+Regards,
+Drew
+```
+
+## 6. TEMPLATE 2 — EXTERNAL PARTNER / COUNTERPARTY NOTIFICATION
+
+```
+From: Drew Fossum, VP & General Counsel, Enron Transportation Services
+To: [Counterparty counsel / business lead]
+Cc: [Enron business lead]; [Counsel, Enron]
+Subject: [Contract / Relationship] — Issue Raised and Steps Forward
+
+[Name],
+
+I am writing to formally raise and document an issue affecting [contract /
+relationship description — e.g. the TW-[Counterparty] firm capacity
+agreement / the [contract name]], and to outline the steps we are
+taking on our side and what we would expect from yours.
+
+Summary of the issue:
+  [Neutral, factual statement of the issue. Avoid characterizations.
+  Reference the specific contract section or obligation at issue.]
+
+Our position:
+  [Legal/business position in 2–4 sentences. Reference the controlling
+  contract terms.]
+
+What we are doing:
+  1. [action 1]
+  2. [action 2]
+  3. [action 3]
+
+What we are asking of you:
+  [Specific, dated asks: information, assurance, action by [date]]
+
+We propose to convene a counsel-to-counsel call within [X days] to
+align. Susan Scott on our team will reach out to schedule. In the
+meantime we will honor our obligations under the contract, and we
+expect reciprocal performance.
+
+Regards,
+Drew Fossum
+```
+
+## 7. TEMPLATE 3 — REGULATORY UPDATE (FERC / state PUC)
+
+```
+From: Drew Fossum, VP & General Counsel, Enron Transportation Services
+     (coordinated with James Steffes, Government Affairs)
+To: [Regulator staff contact]
+Cc: [State regulatory counsel]; Mary Kay Miller; Susan Scott
+Subject: [Docket / Matter ID] — [Brief issue description]
+
+Dear [Name]:
+
+This letter provides [an update / a notification] concerning [matter].
+
+Background:
+  [1 paragraph: who, what, when, why this is being communicated to the
+  regulator.]
+
+Status:
+  - [milestone 1 — date]
+  - [milestone 2 — date]
+  - [milestone 3 — planned date]
+
+Next steps:
+  [Filing we intend to make, by when; or consultation we are requesting;
+  or action we are taking; or remedy being proposed.]
+
+We are available for a call or meeting at your convenience to discuss.
+Please direct any questions to the undersigned or to Susan Scott
+([contact]).
+
+Respectfully,
+Drew Fossum
+```
+
+## 8. POST-CRISIS REVIEW CHECKLIST
+
+- [ ] Timeline of the crisis — when was it detected, escalated, resolved?
+- [ ] Root-cause analysis — was this a control gap, a documentation gap, or an unforeseeable external event?
+- [ ] Decisions made and by whom — ensure the decision log was maintained
+- [ ] External communication record — what went out, from whom, through which channel
+- [ ] Regulatory interactions — filings, calls, commitments made
+- [ ] Financial impact — P&L, cash, contingent liabilities
+- [ ] Reputational impact — media coverage, counterparty feedback
+- [ ] Legal impact — litigation exposure, contract changes, subpoena compliance
+- [ ] Procedure updates required — SOPs, DoA matrix, templates refreshed?
+- [ ] Training required — do front-line staff need new training from this event?
+- [ ] Communication debrief with the extended team — lessons learned
+- [ ] Formal after-action report delivered to Shelley Corman, Steven Harris, Mark Frevert (for Level 3–4)

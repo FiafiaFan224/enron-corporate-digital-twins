@@ -1,0 +1,71 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Late Arrivals Accepted",
+      "description": "An internal email from Steven Kean indicates a flexible attitude towards meeting attendance, allowing team members to join late. This reflects a more relaxed corporate culture that prioritizes participation over punctuality.",
+      "why_interesting": "This insight into corporate culture shows a human side to business practices, emphasizing flexibility and understanding in a high-pressure environment.",
+      "historical_context": "In the late 90s, corporate cultures were often rigid, making this approach noteworthy.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "12143948.1075848069491.JavaMail.evans@thyme",
+          "date": "Tue, 11 Mar 1997 03:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "3125A - meeting with Van der Walde, Hartsoe, Watkiss, per Lucy",
+          "relevant_excerpt": "OK for you to join them late",
+          "relevance": "This excerpt shows a casual approach to meeting attendance, highlighting a more relaxed corporate culture."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Double Email, Same Message",
+      "description": "Steven Kean sent two identical emails regarding a meeting with the same subject and content, indicating potential confusion or a technical glitch.",
+      "why_interesting": "The redundancy in communication raises questions about email management practices and the potential for miscommunication in a corporate setting.",
+      "historical_context": "Email was becoming a primary communication tool in the late 90s, and such mishaps were common as companies adapted to this new technology.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "12143948.1075848069491.JavaMail.evans@thyme",
+          "date": "Tue, 11 Mar 1997 03:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "3125A - meeting with Van der Walde, Hartsoe, Watkiss, per Lucy",
+          "relevant_excerpt": "OK for you to join them late",
+          "relevance": "This email was sent twice, suggesting a possible error or redundancy in communication."
+        },
+        {
+          "email_id": "8649576.1075846139980.JavaMail.evans@thyme",
+          "date": "Tue, 11 Mar 1997 03:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "3125A - meeting with Van der Walde, Hartsoe, Watkiss, per Lucy",
+          "relevant_excerpt": "OK for you to join them late",
+          "relevance": "This is the identical second email, highlighting the redundancy."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "High-Profile Event Coordination",
+      "description": "An email mentions a significant event in Washington DC where Secretary Reilly will speak, indicating the importance of networking and high-profile engagements in the corporate world.",
+      "why_interesting": "This reflects the strategic importance of public speaking and appearances in business, showcasing how executives leverage such opportunities for influence.",
+      "historical_context": "In the late 90s, corporate executives were increasingly engaging in public discourse, which was becoming a vital part of business strategy.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "25283171.1075848069515.JavaMail.evans@thyme",
+          "date": "Sun, 16 Mar 1997 00:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Washington DC - Council of the Great City Schools",
+          "relevant_excerpt": "Secretary Reilly will speak just before you.",
+          "relevance": "This highlights the significance of the event and the strategic positioning of executives in influential discussions."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W11",
+  "num_emails": 4
+}

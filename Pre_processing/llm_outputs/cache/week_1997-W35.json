@@ -1,0 +1,206 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_event_staff_meeting",
+      "project_name": "Ed Segner's Staff Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jordan Mintz",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Bob Foster",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Kevin Beasley",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Staff meeting organized by Ed Segner.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Schedule meeting",
+        "Notify participants"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "11342552.1075848071181.JavaMail.evans@thyme",
+        "2217922.1075846141671.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_power_play_meeting",
+      "project_name": "Project Power Play Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick Causey",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Kathleen Magruder",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Jordan Mintz",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Bob Hermann",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Meeting regarding Project Power Play.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Schedule meeting",
+        "Discuss project details"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "11546512.1075848071203.JavaMail.evans@thyme",
+        "31197389.1075846141693.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_conference_call",
+      "project_name": "Conference Call Coordination",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mark",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Dan Clearfield",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Steven Shackman",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Coordination of a conference call with multiple participants.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Set up conference call",
+        "Notify participants"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "16948331.1075848071225.JavaMail.evans@thyme",
+        "12972976.1075846141715.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_department_meeting",
+      "project_name": "Department Meeting Conference Call",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Montovano",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Diane",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Ken Rice",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Steve Shackman",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Conference call for department meeting.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Set up conference call",
+        "Notify participants"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "22055694.1075848071269.JavaMail.evans@thyme",
+        "5230794.1075846141759.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W35",
+  "num_emails": 10
+}

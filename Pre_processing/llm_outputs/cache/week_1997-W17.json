@@ -1,0 +1,63 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_dc_meetings",
+      "project_name": "Washington DC Congressional Meetings",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Malcolm",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        },
+        {
+          "name": "Cynthia",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mike Marvin",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Rick Kessler",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Elise Jones",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Meetings scheduled with various congressional representatives in Washington DC.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Meeting with Chris Perkins from Senator Jefferds office",
+        "Meeting with Rick Kessler from Congressman Pallone's office",
+        "Meeting with Elise Jones from Congresswoman Furse's office"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "33133441.1075848069816.JavaMail.evans@thyme",
+        "27747410.1075846140320.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W17",
+  "num_emails": 2
+}

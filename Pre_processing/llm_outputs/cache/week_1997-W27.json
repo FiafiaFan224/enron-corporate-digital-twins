@@ -1,0 +1,122 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_event_boise_conference",
+      "project_name": "DOE Conference Call",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for the DOE conference call scheduled for 3:00 p.m. Eastern time.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Schedule conference call",
+        "Coordinate with Paul Carrier"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "879080.1075848070454.JavaMail.evans@thyme",
+        "22378356.1075846140950.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_lou_pai_meeting",
+      "project_name": "Lou Pai's Staff Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning for Lou Pai's staff meeting and Maggie's birthday party.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Organize staff meeting",
+        "Coordinate birthday party details"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "10757466.1075848070477.JavaMail.evans@thyme",
+        "1407481.1075846140972.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_mike_day_arrangements",
+      "project_name": "Mike Day/Wright and Talisman Arrangements",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Haedicke",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        },
+        {
+          "name": "Betsy Diamond",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Arranging details for the meeting with Mike Day and Talisman.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Coordinate meeting arrangements",
+        "Keep team informed"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "9452055.1075848070499.JavaMail.evans@thyme",
+        "33225917.1075846140996.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_out_of_office_communication",
+      "project_name": "Out of Office Communication",
+      "project_domain": "other",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Communicating out of office status and rescheduling meetings.",
+      "progress_status": "active",
+      "key_activities": [
+        "Notify team of out of office",
+        "Reschedule Hebert meeting"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "14014198.1075848070521.JavaMail.evans@thyme",
+        "15144378.1075846141017.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W27",
+  "num_emails": 8
+}

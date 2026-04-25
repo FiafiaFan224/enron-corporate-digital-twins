@@ -1,0 +1,98 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_omlx",
+      "project_name": "OMLX Agreements and Clearing Documentation",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Elliott",
+          "email_address": "mark.elliott@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Maria Nartey",
+          "email_address": "maria.nartey@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Harbert",
+          "email_address": "jeff.harbert@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Richard Sage",
+          "email_address": "richard.sage@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Barry Pearce",
+          "email_address": "barry.pearce@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Discussion and documentation regarding the OMLX agreements and clearing processes, including potential legal implications and the selection of clearing members.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing OMLX agreements",
+        "Discussing clearing documentation",
+        "Coordinating with legal and compliance teams"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "12532818.1075860086359.JavaMail.evans@thyme",
+        "17909913.1075860086382.JavaMail.evans@thyme",
+        "24039494.1075859883719.JavaMail.evans@thyme",
+        "19456575.1075860086477.JavaMail.evans@thyme",
+        "2795806.1075859883791.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_om_reports",
+      "project_name": "O&M Expense Reports Delivery",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Deb Korkmas",
+          "email_address": "deb.korkmas@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Evaluation of the electronic delivery method for O&M Expense Reports and preference for continued email delivery.",
+      "progress_status": "active",
+      "key_activities": [
+        "Assessing the effectiveness of email delivery",
+        "Communicating preferences for report delivery"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "24538680.1075860054050.JavaMail.evans@thyme",
+        "6263834.1075859883628.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1999-W17",
+  "num_emails": 22
+}

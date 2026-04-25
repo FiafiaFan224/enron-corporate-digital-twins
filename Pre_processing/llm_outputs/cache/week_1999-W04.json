@@ -1,0 +1,115 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_human_rights",
+      "project_name": "Dabhol Power Company Human Rights Response",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ken Lay",
+          "email_address": "ken.lay@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Jeff Skilling",
+          "email_address": "jeff.skilling@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Response to Human Rights Watch report regarding the Dabhol Power Company project in India.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting response to Human Rights Watch",
+        "Addressing community relations"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "13113281.1075860051765.JavaMail.evans@thyme",
+        "20623339.1075859880960.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_umbrella_agreements",
+      "project_name": "Umbrella Agreements between EI and ECT",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Yao Apasu",
+          "email_address": "yao.apasu@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on the need for a Master Swap Agreement between ECT and EI.",
+      "progress_status": "active",
+      "key_activities": [
+        "Checking for existing agreements",
+        "Assessing need for new agreements"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "9408695.1075859881787.JavaMail.evans@thyme",
+        "32735333.1075859880982.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_compliance_dapsa",
+      "project_name": "DAPSA Compliance and Service Process",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Resolving the Consent to Service of Process with CT Corporation for DAPSA and ensuring compliance with annual renewal requirements.",
+      "progress_status": "active",
+      "key_activities": [
+        "Sending original documents for execution",
+        "Establishing a follow-up system for annual renewals"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "22045301.1075859881120.JavaMail.evans@thyme",
+        "5301851.1075860051944.JavaMail.evans@thyme",
+        "7349853.1075859881143.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1999-W04",
+  "num_emails": 28
+}

@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Corporate Farewell Lunch RSVP",
+      "description": "An email exchange about a corporate farewell lunch for Ed Segner reveals a culture of formal goodbyes within the company. Steven Kean mentions he has RSVP'd for someone else, indicating a collaborative and considerate workplace environment.",
+      "why_interesting": "It's fascinating to see how companies maintain relationships and celebrate employees' contributions, reflecting a culture of camaraderie and respect.",
+      "historical_context": "In the late 1990s, corporate culture often emphasized personal connections, which contrasts with more modern, remote work environments.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "12511731.1075848072041.JavaMail.evans@thyme",
+          "date": "Thu, 20 Nov 1997 04:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Corporate Farewell Lunch for Ed Segner, in wine room at Brennan's",
+          "relevant_excerpt": "I've RSVP'd for you.",
+          "relevance": "This excerpt shows the personal touch in corporate events, highlighting the importance of employee recognition."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Cancelled Dinner Plans",
+      "description": "Several emails discuss the cancellation of a dinner with Craig Goodman, showcasing the fluid nature of business schedules and the importance of communication in a corporate setting.",
+      "why_interesting": "The casual tone and straightforwardness of the cancellation reflect a culture where executives are open about their availability and prioritize clear communication.",
+      "historical_context": "In the 1990s, face-to-face meetings were crucial for business relationships, making cancellations significant events that required prompt communication.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "32606283.1075848072063.JavaMail.evans@thyme",
+          "date": "Thu, 20 Nov 1997 09:30:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Dinner with Craig Goodman - Cancelled",
+          "relevant_excerpt": "Dinner with Craig Goodman - Cancelled",
+          "relevance": "This email highlights the importance of maintaining professional relationships, even when plans change."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "Oklahoma Legislators Visit",
+      "description": "An email mentions that Oklahoma legislators will be in Houston, indicating the company's engagement with local politics and its role in the community.",
+      "why_interesting": "This reflects a corporate culture that values connections with political figures, which can influence business operations and community relations.",
+      "historical_context": "During the 1990s, businesses often sought to align themselves with political leaders to foster favorable conditions for their operations.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "7172013.1075848072017.JavaMail.evans@thyme",
+          "date": "Mon, 17 Nov 1997 05:30:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Oklahoma legislators will be in Houston this afternoon.",
+          "relevant_excerpt": "You speak at 3:00",
+          "relevance": "This indicates the active role of executives in engaging with local legislators, showcasing the intersection of business and politics."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W47",
+  "num_emails": 8
+}

@@ -1,0 +1,138 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_external_affairs_meeting",
+      "project_name": "External Affairs Meeting",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ed Dardis",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mary Clark",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Clarence",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Meeting scheduled to discuss external affairs with various reporters.",
+      "progress_status": "active",
+      "key_activities": [
+        "Organizing meeting logistics",
+        "Coordinating with reporters"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "17005183.1075848070887.JavaMail.evans@thyme",
+        "21143213.1075846141381.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_california_conference_call",
+      "project_name": "California Conference Call",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Diane",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Russell Saunders",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Conference call scheduled regarding California regulatory matters.",
+      "progress_status": "active",
+      "key_activities": [
+        "Setting up conference call",
+        "Discussing regulatory issues"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "12474015.1075848070931.JavaMail.evans@thyme",
+        "25192023.1075846141426.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_federal_energy_regulatory_commission",
+      "project_name": "FERC Commissioner Opening",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Stan Horton",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Terry Thorn",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Joe Hartsoe",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Cynthia Sandherr",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Conference call regarding the Democratic opening for FERC Commissioner.",
+      "progress_status": "active",
+      "key_activities": [
+        "Discussing FERC Commissioner position",
+        "Coordinating with stakeholders"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "2691146.1075848070953.JavaMail.evans@thyme",
+        "12516710.1075846141448.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W32",
+  "num_emails": 12
+}

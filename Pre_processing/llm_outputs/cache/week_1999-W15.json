@@ -1,0 +1,152 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_compliance_bankruptcy_policy",
+      "project_name": "Bankruptcy Termination Policy Development",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Mellencamp",
+          "email_address": "lisa.mellencamp@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeffrey Hodge",
+          "email_address": "jeffrey.hodge@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Carol Clair",
+          "email_address": "carol.clair@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Development of a policy regarding the termination of trading contracts upon the bankruptcy of a counterparty.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting policy statement",
+        "Gathering feedback from team members"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "23342448.1075860053796.JavaMail.evans@thyme",
+        "28829527.1075859883351.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_risk_management_credit_watch",
+      "project_name": "Credit Watch List Management",
+      "project_domain": "risk management",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Mellencamp",
+          "email_address": "lisa.mellencamp@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Carol Clair",
+          "email_address": "carol.clair@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Management of the Credit Watch List to monitor and assess credit risks.",
+      "progress_status": "active",
+      "key_activities": [
+        "Adding team members to distribution list",
+        "Monitoring credit exposures"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "21279614.1075860053774.JavaMail.evans@thyme",
+        "23733721.1075859883308.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hiring_interviews",
+      "project_name": "Hiring for Legal Positions",
+      "project_domain": "HR",
+      "project_nature": "other",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Legal Temp 2",
+          "email_address": "legal.2@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Interviews scheduled for Sr. Counsel and Paralegal positions.",
+      "progress_status": "active",
+      "key_activities": [
+        "Conducting interviews",
+        "Coordinating with HR"
+      ],
+      "confidence": 0.5,
+      "evidence_email_ids": [
+        "23812280.1075859883262.JavaMail.evans@thyme",
+        "31118474.1075860053329.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_maintenance_boat",
+      "project_name": "Oberon Maintenance Planning",
+      "project_domain": "other",
+      "project_nature": "other",
+      "org_level": "individual",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Buck",
+          "email_address": "proyacht@aol.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Planning maintenance tasks for the Oberon boat.",
+      "progress_status": "active",
+      "key_activities": [
+        "Listing maintenance tasks",
+        "Prioritizing work items"
+      ],
+      "confidence": 0.5,
+      "evidence_email_ids": [
+        "31668398.1075860053817.JavaMail.evans@thyme",
+        "11876352.1075860053817.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1999-W15",
+  "num_emails": 11
+}

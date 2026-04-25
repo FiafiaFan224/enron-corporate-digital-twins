@@ -1,0 +1,152 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_event_staff_meeting",
+      "project_name": "Ed Segner's Staff Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Stauffacher",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Staff meeting organized by Ed Segner.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Schedule meeting",
+        "Prepare agenda"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "1317813.1075848070116.JavaMail.evans@thyme",
+        "17700377.1075846140616.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_speak_to_dfsc",
+      "project_name": "Speak to DFSC",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sharon Murphy",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Gary von Fischer",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Larry Trybus",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Discussion with DFSC regarding various issues.",
+      "progress_status": "active",
+      "key_activities": [
+        "Prepare presentation",
+        "Address issues in 889, OASIS"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "2562970.1075848070139.JavaMail.evans@thyme",
+        "30209302.1075846140639.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_epsa_meeting",
+      "project_name": "Lynn Church - EPSA Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lynn Church",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Tim Brown",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Meeting with Lynn Church regarding EPSA.",
+      "progress_status": "active",
+      "key_activities": [
+        "Schedule meeting",
+        "Discuss EPSA matters"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "13750624.1075848070187.JavaMail.evans@thyme",
+        "16669943.1075846140684.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_sandy_fain",
+      "project_name": "Sandy Fain Visit",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Randy Rich",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Randy Rich is in town for discussions.",
+      "progress_status": "active",
+      "key_activities": [
+        "Coordinate meetings",
+        "Discuss relevant topics"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "25515522.1075848070164.JavaMail.evans@thyme",
+        "15641226.1075846140662.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W24",
+  "num_emails": 8
+}

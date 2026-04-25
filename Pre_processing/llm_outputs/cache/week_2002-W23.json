@@ -1,0 +1,772 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_deal_midland_cogen",
+      "project_name": "Midland Cogen Sales Invoices",
+      "project_domain": "finance",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Wade R. Price",
+          "email_address": "r..price@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Margaret Dhont",
+          "email_address": "margaret.dhont@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Max Doner",
+          "email_address": "max.doner@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Wade Price",
+          "email_address": "r..price@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ed McMichael",
+          "email_address": "ed.mcmichael@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Greg Couch",
+          "email_address": "greg.couch@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Scott Mills",
+          "email_address": "scott.mills@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Beth Apollo",
+          "email_address": "beth.apollo@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Donna Greif",
+          "email_address": "donna.greif@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kathryn Bussell",
+          "email_address": "kathryn.bussell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Reviewing sales invoices related to Midland Cogen to confirm legitimacy of triggers generated.",
+      "progress_status": "active",
+      "key_activities": [
+        "Check deals for sales invoices",
+        "Confirm legitimacy of triggers"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11095625.1075840505824.JavaMail.evans@thyme",
+        "30756250.1075840511068.JavaMail.evans@thyme",
+        "27783503.1075840505775.JavaMail.evans@thyme",
+        "32398317.1075840511045.JavaMail.evans@thyme",
+        "3590745.1075841355727.JavaMail.evans@thyme",
+        "2890524.1075840505749.JavaMail.evans@thyme",
+        "27514251.1075840485898.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_curtailment_software",
+      "project_name": "Desert Sky Curtailment Software Implementation",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Matt Allsup",
+          "email_address": "matt.allsup@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Implementation of new curtailment software to record curtailments accurately.",
+      "progress_status": "active",
+      "key_activities": [
+        "Install curtailment software",
+        "Record curtailments in Visupro"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "16403606.1075840462951.JavaMail.evans@thyme",
+        "8414572.1075840456043.JavaMail.evans@thyme",
+        "17595740.1075840462928.JavaMail.evans@thyme",
+        "25340736.1075840456087.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hr_conf_call",
+      "project_name": "HR Conference Call Coordination",
+      "project_domain": "HR",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Kathryn Sheppard",
+          "email_address": "kathryn.sheppard@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Khymberly Booth",
+          "email_address": "khymberly.booth@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Don Miller",
+          "email_address": "don.miller@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Coordinating a conference call for HR discussions involving multiple participants.",
+      "progress_status": "active",
+      "key_activities": [
+        "Schedule conference call",
+        "Distribute call-in details"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "28991199.1075840473161.JavaMail.evans@thyme",
+        "4336030.1075840473136.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_deal_mid_c_power",
+      "project_name": "MID C Power Trading",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven Luong",
+          "email_address": "steven.luong@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Eric Irani",
+          "email_address": "eric.irani@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Doug Sewell",
+          "email_address": "doug.sewell@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Discussion on hedging activities and transmission costs related to MID C power trading.",
+      "progress_status": "active",
+      "key_activities": [
+        "Analyzing power flow between MID C and Montana",
+        "Calculating transmission costs",
+        "Managing Air Products deal length"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "2710426.1075840473065.JavaMail.evans@thyme",
+        "19450835.1075840486110.JavaMail.evans@thyme",
+        "15290601.1075840484956.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_pira_access",
+      "project_name": "PIRA Online Access",
+      "project_domain": "business_outreach",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jennifer Ross",
+          "email_address": "jross@pira.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Provision of access to PIRA Online for Enron clients, including setup and login details.",
+      "progress_status": "completed",
+      "key_activities": [
+        "Setting up online access for PIRA clients",
+        "Distributing login credentials"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "5750098.1075841356031.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_ees_schedule",
+      "project_name": "EES California Schedule",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Michael Frazier",
+          "email_address": "michael.frazier@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation of the EES California schedule for June 5, including associated text files.",
+      "progress_status": "active",
+      "key_activities": [
+        "Creating and distributing the EES schedule",
+        "Posting associated text files"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "9504057.1075840473016.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_riverside_schedule",
+      "project_name": "City of Riverside Scheduling",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Edward Baughman",
+          "email_address": "edward.baughman@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Sarnowski",
+          "email_address": "julie.sarnowski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Darren Cavanaugh",
+          "email_address": "darren.cavanaugh@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mo Elafandi",
+          "email_address": "mo.elafandi@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Riverside has refused the scheduling for June 5, and discussions are ongoing to set up a new deal.",
+      "progress_status": "active",
+      "key_activities": [
+        "Confirm refusal of schedule with Riverside",
+        "Plan for new scheduling arrangements"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "23206437.1075840472919.JavaMail.evans@thyme",
+        "10606553.1075840472892.JavaMail.evans@thyme",
+        "10513507.1075840472817.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_trading_mid_c_power",
+      "project_name": "MID C Power Trading",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steven Luong",
+          "email_address": "steven.luong@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Doug Sewell",
+          "email_address": "doug.sewell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on the fixed rate for MID C power and its purchasing strategy.",
+      "progress_status": "active",
+      "key_activities": [
+        "Confirm fixed rate for MID C power",
+        "Discuss purchasing strategy for Air Products deal"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "8773583.1075840486088.JavaMail.evans@thyme",
+        "1679650.1075840472867.JavaMail.evans@thyme",
+        "26648485.1075840486041.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_client_services_pira_access",
+      "project_name": "PIRA Online Access Setup",
+      "project_domain": "business_outreach",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jennifer Ross",
+          "email_address": "jross@pira.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Setup of PIRA Online access for Joe Parks as part of the client services.",
+      "progress_status": "completed",
+      "key_activities": [
+        "Update user list for PIRA Online",
+        "Provide login credentials to Joe Parks"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "23107321.1075841356006.JavaMail.evans@thyme",
+        "13936926.1075841393832.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_user_access_management",
+      "project_name": "User Access Management",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jennifer Thome",
+          "email_address": "jennifer.thome@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Virginia Thompson",
+          "email_address": "virginia.thompson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Frank Billington",
+          "email_address": "frank.billington@oatiinc.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Initiative to add a new user for read-only access and remove former employees from the system.",
+      "progress_status": "active",
+      "key_activities": [
+        "Request to add new user Vol_Mgmt",
+        "Delete access for former employees"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "18393056.1075840485921.JavaMail.evans@thyme",
+        "7080341.1075840484932.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_energy_market_analysis",
+      "project_name": "Energy Market Analysis",
+      "project_domain": "finance",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Stanley Horton",
+          "email_address": "stanley.k.horton@dynegy.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "James Mullins",
+          "email_address": "JMullins3@ECM.RJ.F.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of energy prices and market trends, including updates on oil and natural gas prices.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review of energy price summary",
+        "Distribution of daily market updates"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "30607087.1075841355803.JavaMail.evans@thyme",
+        "31843492.1075841393783.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_physical_deal_research",
+      "project_name": "Physical Deal Research",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Louis DiCarlo",
+          "email_address": "louis.dicarlo@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Paul Gregory",
+          "email_address": "paul.gregory@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Investigation into physical counterparties with no recent activity to determine status and next steps.",
+      "progress_status": "active",
+      "key_activities": [
+        "Research on physical counterparties",
+        "Communication regarding contract statuses"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "16692887.1075840511247.JavaMail.evans@thyme",
+        "32318573.1075840488737.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_bnp_paribas_survey",
+      "project_name": "BNP Paribas Commodity Futures Survey",
+      "project_domain": "finance",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Anthony Carroll",
+          "email_address": "anthony.carroll@americas.bnpparibas.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Conducting weekly commodity futures survey and reporting results.",
+      "progress_status": "active",
+      "key_activities": [
+        "Collecting survey responses",
+        "Analyzing data",
+        "Reporting results"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "21323968.1075841355776.JavaMail.evans@thyme",
+        "3590745.1075841355727.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_metropolitan_water_district",
+      "project_name": "Metropolitan Water District Scheduling",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Virginia Thompson",
+          "email_address": "virginia.thompson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Scheduling and managing power delivery to the Metropolitan Water District.",
+      "progress_status": "active",
+      "key_activities": [
+        "Coordinating power schedules",
+        "Managing deal numbers and tags",
+        "Communicating with suppliers"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "27514251.1075840485898.JavaMail.evans@thyme",
+        "444850.1075840485875.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_schedule_1",
+      "project_name": "EES California Scheduling",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Michael Frazier",
+          "email_address": "michael.frazier@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Darren Cavanaugh",
+          "email_address": "darren.cavanaugh@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Sarnowski",
+          "email_address": "julie.sarnowski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Scheduling for EES California operations for June 9 and 10.",
+      "progress_status": "active",
+      "key_activities": [
+        "Finalize scheduling details",
+        "Coordinate with settlements team"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "3259467.1075840472397.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_board_transition",
+      "project_name": "Board Transition",
+      "project_domain": "regulatory",
+      "project_nature": "restructuring",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Office of the Chief Executive",
+          "email_address": "executive.office@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Transition of Enron's Board of Directors with new independent directors.",
+      "progress_status": "active",
+      "key_activities": [
+        "Accept resignations of long-standing directors",
+        "Elect interim chairman",
+        "Identify new independent director candidates"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "28694382.1075841355504.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hr_tuition_reimbursement",
+      "project_name": "Tuition Reimbursement Policy Update",
+      "project_domain": "HR",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Enron Human Resources",
+          "email_address": "resources.enron@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Suspension of tuition reimbursement program as part of restructuring efforts.",
+      "progress_status": "active",
+      "key_activities": [
+        "Communicate policy changes to employees",
+        "Honor existing commitments for approved courses"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "22193874.1075841355528.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_compliance_bk_reorientation",
+      "project_name": "Reorientation Sessions Post-Bankruptcy",
+      "project_domain": "HR",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sarah Austin",
+          "email_address": "sarah.austin@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Communications",
+          "email_address": "communications@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Continuing to offer reorientation sessions to update employees on changes to Enron's business policies and procedures since filing for bankruptcy.",
+      "progress_status": "active",
+      "key_activities": [
+        "Conducting reorientation sessions",
+        "Updating employees on benefits and services"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "14594851.1075841355454.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_gas_scheduling",
+      "project_name": "Gas Scheduling with Outside Attorneys",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ruth Concannon",
+          "email_address": "ruth.concannon@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Scheduling gas operations with regards to outside legal counsel.",
+      "progress_status": "active",
+      "key_activities": [
+        "Conference call with outside attorneys",
+        "Reviewing gas scheduling processes"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "29107950.1075840508414.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_bk_boston_gas_stipulation",
+      "project_name": "Boston Gas Stipulation",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Ruth Concannon",
+          "email_address": "ruth.concannon@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Evan Fleck",
+          "email_address": "evan.fleck@cwt.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Managing the stipulation regarding the Boston Gas agreement and its implications.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing stipulation details",
+        "Communicating with legal counsel"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "31697654.1075840488714.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "2002-W23",
+  "num_emails": 176
+}

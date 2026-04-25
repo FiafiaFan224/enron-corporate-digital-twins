@@ -1,0 +1,44 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Strategic Political Networking",
+      "description": "The email outlines a detailed schedule for meetings with various political figures, showcasing the importance of networking in business. It highlights how Enron was actively engaging with lawmakers to influence policy.",
+      "why_interesting": "This demonstrates the behind-the-scenes efforts companies make to shape legislation, which is often not visible to the public. It reveals the intricate connections between business and politics.",
+      "historical_context": "In the late 1990s, energy deregulation was a hot topic, and companies like Enron were heavily involved in lobbying efforts to shape favorable regulations.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "<33133441.1075848069816.JavaMail.evans@thyme>",
+          "date": "Fri, 25 Apr 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Washington DC to meet with Jefferds",
+          "relevant_excerpt": "2:30-  Chris Perkins, Senator Jefferds office (R-VT), Senate Building Room 728 Hart, Malcolm and Cynthia will attend, she also invited Mike Marvin, Business Council",
+          "relevance": "The email details a schedule of meetings with key political figures, illustrating Enron's proactive approach to political engagement."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Lunch Meetings with No Show",
+      "description": "The mention of an 'outstanding' lunch meeting with 'No mci guy' indicates a level of frustration or humor regarding scheduling conflicts in business.",
+      "why_interesting": "This highlights the often chaotic nature of corporate scheduling and the humorous side of trying to coordinate meetings with busy professionals.",
+      "historical_context": "During this period, companies were frequently engaging in discussions about telecommunications and energy, making such meetings critical yet challenging to coordinate.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<33133441.1075848069816.JavaMail.evans@thyme>",
+          "date": "Fri, 25 Apr 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Washington DC to meet with Jefferds",
+          "relevant_excerpt": "Lunch - still outstanding (No mci guy)",
+          "relevance": "The casual mention of a missing participant adds a relatable and humorous touch to the otherwise formal context of business meetings."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W17",
+  "num_emails": 2
+}

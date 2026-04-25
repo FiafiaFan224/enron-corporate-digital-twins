@@ -1,0 +1,815 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_ops_montfort_met_tower",
+      "project_name": "Montfort Met Tower Installation",
+      "project_domain": "operations",
+      "project_nature": "build",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Garth Ripton",
+          "email_address": "garth.ripton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dave Sweet",
+          "email_address": "dave.sweet@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Philippe Giguere",
+          "email_address": "philippe.giguere@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Installation of a new pressure transducer at the Montfort met tower to ensure accurate pressure data.",
+      "progress_status": "active",
+      "key_activities": [
+        "Installation of pressure transducer",
+        "Verification of pressure data accuracy"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11601432.1075840464746.JavaMail.evans@thyme",
+        "19693233.1075840454784.JavaMail.evans@thyme",
+        "27517713.1075840445562.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hr_employee_health_fitness",
+      "project_name": "Employee Health and Fitness Week",
+      "project_domain": "HR",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Enron General Announcements",
+          "email_address": "announcements.enron@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Promotion of National Employee Health & Fitness Week with complimentary guest visits to the Body Shop Fitness Center.",
+      "progress_status": "active",
+      "key_activities": [
+        "Complimentary guest visits",
+        "Health & fitness presentations"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "593274.1075841358511.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hr_timekeeping",
+      "project_name": "Timekeeping Distribution",
+      "project_domain": "HR",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Kathryn Sheppard",
+          "email_address": "kathryn.sheppard@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Request for distribution of work hours for timekeeping purposes.",
+      "progress_status": "active",
+      "key_activities": [
+        "Collecting work hour distribution data"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "3383899.1075840476157.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hr_employee_database_update",
+      "project_name": "Employee Database Update",
+      "project_domain": "HR",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Shawna Williams",
+          "email_address": "swilliams@iconconsultants.com",
+          "role": "lead",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Updating employee database and files for accurate contact information.",
+      "progress_status": "active",
+      "key_activities": [
+        "Collecting updated employee information"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "23181746.1075840476083.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_credit_establishment",
+      "project_name": "Credit Establishment with Counterparties",
+      "project_domain": "trading",
+      "project_nature": "risk_mitigation",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Trevor Mihalik",
+          "email_address": "trevor.mihalik@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on establishing credit with more counterparties due to market conditions.",
+      "progress_status": "active",
+      "key_activities": [
+        "Establishing credit lines",
+        "Monitoring market conditions"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11306683.1075841394622.JavaMail.evans@thyme",
+        "32531236.1075841358340.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ees_ca_schedule",
+      "project_name": "EES California Schedule Management",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Michael Frazier",
+          "email_address": "michael.frazier@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Sarnowski",
+          "email_address": "julie.sarnowski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Darren Cavanaugh",
+          "email_address": "darren.cavanaugh@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation of the schedule for EES California operations.",
+      "progress_status": "active",
+      "key_activities": [
+        "Posting associated text files",
+        "Managing schedule updates"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "23633426.1075840476059.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_visupro_data_management",
+      "project_name": "VisuPro Z-Met Data Management",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kelly Chambers",
+          "email_address": "kelly.chambers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Modification of the downloading requirements for VisuPro Z-Met data.",
+      "progress_status": "active",
+      "key_activities": [
+        "Preparing SUB for data management",
+        "Discussing file management methodology"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "31647828.1075840464595.JavaMail.evans@thyme",
+        "2543945.1075840454952.JavaMail.evans@thyme",
+        "30883060.1075840464572.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_ca_schedule",
+      "project_name": "California Regulatory Schedule",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Michael Frazier",
+          "email_address": "michael.frazier@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Sarnowski",
+          "email_address": "julie.sarnowski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Darren Cavanaugh",
+          "email_address": "darren.cavanaugh@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation of the EES California schedule for May 16, 2002.",
+      "progress_status": "active",
+      "key_activities": [
+        "Schedule preparation",
+        "Data posting to Sparky"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "13545356.1075840475936.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_technology_visupro_data",
+      "project_name": "VisuPro Data Management",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Modification of the download requirements for VisuPro Z-Met data.",
+      "progress_status": "active",
+      "key_activities": [
+        "Discussing download frequency",
+        "File management methodology"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "18296193.1075840464524.JavaMail.evans@thyme",
+        "24692097.1075840455004.JavaMail.evans@thyme",
+        "22253751.1075840445781.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_energy_consumption_ge1_5",
+      "project_name": "Energy Consumption Analysis for GE 1.5 Turbines",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Kevin Cousineau",
+          "email_address": "kevin.cousineau@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Ratekin",
+          "email_address": "mark.ratekin@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Eilers",
+          "email_address": "mark.eilers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of power consumption for GE 1.5 turbines using existing data.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing power curve data",
+        "Collecting consumption data from field sites"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11315752.1075840464549.JavaMail.evans@thyme",
+        "22908657.1075840445756.JavaMail.evans@thyme",
+        "22069910.1075840464501.JavaMail.evans@thyme",
+        "21097047.1075840445804.JavaMail.evans@thyme",
+        "18893886.1075840464408.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_fleet_availability_calculation",
+      "project_name": "Fleet Availability Calculation",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Developing a methodology to calculate turbine availability based on Vestas' definition.",
+      "progress_status": "active",
+      "key_activities": [
+        "Defining availability metrics",
+        "Calculating based on VisuPro data"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "23441700.1075840464477.JavaMail.evans@thyme",
+        "32415766.1075840455027.JavaMail.evans@thyme",
+        "23955022.1075840464431.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_ge_wind_energy",
+      "project_name": "GE Wind Energy Purchase Orders",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Papasergia",
+          "email_address": "mark.papasergia@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Vivian Steve",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Transitioning to GE Wind Energy LLP Purchase Orders and requisition processes.",
+      "progress_status": "active",
+      "key_activities": [
+        "Discontinuing old purchase orders",
+        "Implementing new requisition processes"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "6295272.1075840455097.JavaMail.evans@thyme",
+        "32140393.1075840445921.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_vestas_availability",
+      "project_name": "Vestas Availability Calculation",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ilan Caplan",
+          "email_address": "ilan.caplan@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Benjamin Bell",
+          "email_address": "benjamin.bell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Calculating Vestas availability for the US 1.5 fleet for 2002.",
+      "progress_status": "active",
+      "key_activities": [
+        "Data analysis for availability metrics",
+        "Collaboration on methodology"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "19675211.1075840464345.JavaMail.evans@thyme",
+        "16375304.1075840455074.JavaMail.evans@thyme",
+        "26347851.1075840464247.JavaMail.evans@thyme",
+        "28542997.1075840455182.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_sampling_model",
+      "project_name": "Sampling Model for Power Consumption",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kevin Cousineau",
+          "email_address": "kevin.cousineau@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Modeling the impact of sampling frequency on power consumption calculations.",
+      "progress_status": "active",
+      "key_activities": [
+        "Developing a model for frequency impact",
+        "Analyzing SCADA data"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "10847586.1075840464200.JavaMail.evans@thyme",
+        "28005111.1075840455207.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_pge_sale",
+      "project_name": "PGE Sale Agreement Termination",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steve Cooper",
+          "email_address": "executive.office@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Termination of the sale agreement with Northwest Natural Gas for Portland General Electric due to complications from bankruptcy.",
+      "progress_status": "active",
+      "key_activities": [
+        "termination of sale agreement",
+        "bankruptcy court approval"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4690946.1075841384070.JavaMail.evans@thyme",
+        "1080721.1075841358059.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_business_outreach_naming",
+      "project_name": "Naming the New Company",
+      "project_domain": "business_outreach",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steve Cooper",
+          "email_address": "executive.office@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Initiative to involve employees in naming the new energy asset holding company.",
+      "progress_status": "active",
+      "key_activities": [
+        "collecting name suggestions",
+        "employee engagement"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "9149938.1075840506654.JavaMail.evans@thyme",
+        "4690946.1075841384070.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_ees_schedule",
+      "project_name": "EES California Schedule",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Michael R. Frazier",
+          "email_address": "michael.frazier@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Sarnowski",
+          "email_address": "julie.sarnowski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Darren Cavanaugh",
+          "email_address": "darren.cavanaugh@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation of the EES California schedule for upcoming dates.",
+      "progress_status": "active",
+      "key_activities": [
+        "posting schedules",
+        "coordinating with team"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "2234728.1075840475742.JavaMail.evans@thyme",
+        "990232.1075840506654.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_turbine_availability",
+      "project_name": "Turbine Availability Calculation for AWEA Conference",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ruth Meyer",
+          "email_address": "ruth.meyer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ilan Caplan",
+          "email_address": "ilan.caplan@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Benjamin Bell",
+          "email_address": "benjamin.bell@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Request for turbine availability numbers using Vestas definition for presentation at AWEA conference.",
+      "progress_status": "active",
+      "key_activities": [
+        "Calculate turbine availability for 1.5 WTGs in Europe",
+        "Compile summarized counter data for the European 1.5 fleet"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "16700263.1075840455276.JavaMail.evans@thyme",
+        "3837800.1075840446197.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_caiso_simulation",
+      "project_name": "CAISO Market Simulation Participation",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Virginia Thompson",
+          "email_address": "virginia.thompson@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Sarnowski",
+          "email_address": "julie.sarnowski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Participation in CAISO Market Simulation for Transmission Constrained Unit Commitment and Minimum Load Cost Compensation.",
+      "progress_status": "active",
+      "key_activities": [
+        "Coordinate participation in market simulation",
+        "Prepare for kickoff meeting and simulation testing"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "15636835.1075840475421.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hr_self_assessment",
+      "project_name": "Performance Assessment System Self-Assessment",
+      "project_domain": "HR",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Enron General Announcements",
+          "email_address": "announcements.enron@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Reminder for employees to complete self-assessment in the Performance Assessment System.",
+      "progress_status": "active",
+      "key_activities": [
+        "Access PAS and complete self-assessment",
+        "Supervisors to complete employee assessments"
+      ],
+      "confidence": 0.5,
+      "evidence_email_ids": [
+        "18236658.1075841383950.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_finance_karnes_city",
+      "project_name": "Karnes City Financial Management",
+      "project_domain": "finance",
+      "project_nature": "compliance",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Erik Wollam",
+          "email_address": "erwollam@hotmail.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Chet Fenner",
+          "email_address": "chet_fenner@bmc.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Chambers",
+          "email_address": "john.chambers@bisys.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brian Corrier",
+          "email_address": "brianc@saltgrass.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding financial contributions for Karnes City and managing rent payments.",
+      "progress_status": "active",
+      "key_activities": [
+        "collecting checks",
+        "managing rent payments"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "9750467.1075841383898.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "2002-W20",
+  "num_emails": 152
+}

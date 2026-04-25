@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Senate Staff Briefing Coordination",
+      "description": "The emails reveal a structured approach to coordinating Senate staff briefings, showcasing the importance of these meetings in influencing policy discussions. The meticulous planning involved in these briefings indicates a high level of organizational skill and strategic communication.",
+      "why_interesting": "This highlights how corporate entities like Enron actively engaged with government processes, demonstrating the intersection of business and politics.",
+      "historical_context": "During the late 1990s, corporate influence in politics was a growing concern, and such briefings were a common practice for lobbying efforts.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<14012524.1075848070659.JavaMail.evans@thyme>",
+          "date": "Tue, 22 Jul 1997 04:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Senate Staff Briefing, per Cynthia and Genevieve Murphy American",
+          "relevant_excerpt": "Same sort of briefing as when you did the House Staff Briefing, same people will be presenting with you.",
+          "relevance": "This excerpt shows the continuity and importance of these briefings in the corporate strategy."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "CEO Luncheon with Secretary Rubin",
+      "description": "The emails indicate a high-profile luncheon involving Enron's CEO Ken Lay and Secretary Rubin, showcasing the company's efforts to maintain strong ties with government officials.",
+      "why_interesting": "This illustrates the level of access and influence that corporate leaders had with key government figures, which is a critical aspect of corporate governance.",
+      "historical_context": "The late 1990s were marked by significant deregulation in various industries, and such meetings were pivotal for shaping economic policies.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<23488252.1075848070681.JavaMail.evans@thyme>",
+          "date": "Thu, 24 Jul 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "In DC with Ken Lay per Desiree, CEO luncheon with Sect'y Rubin",
+          "relevant_excerpt": "Desiree will schedule other appointments as well",
+          "relevance": "This indicates the strategic importance of the luncheon and the networking opportunities it provided."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "General Staff Meetings with High-Level Executives",
+      "description": "The emails reference meetings involving multiple high-level executives, indicating a culture of collaboration and communication within the company.",
+      "why_interesting": "This reflects the internal dynamics of Enron and how they managed their leadership structure, which is crucial for understanding corporate culture.",
+      "historical_context": "Effective communication among executives is essential for decision-making, especially in a rapidly changing business environment like the energy sector.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<32715075.1075848070704.JavaMail.evans@thyme>",
+          "date": "Fri, 25 Jul 1997 02:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Rick, Malcolm, Mark, Lyndon meet with Steve, Dan to call in after",
+          "relevant_excerpt": "General Staff Meeting",
+          "relevance": "This shows the regularity of high-level meetings, emphasizing the importance of teamwork in corporate strategy."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "personal",
+      "title": "Travel Plans for Meetings",
+      "description": "The emails detail travel arrangements for meetings, indicating the level of planning involved in corporate travel and the importance of face-to-face interactions.",
+      "why_interesting": "This highlights the logistical challenges faced by executives and the lengths to which they would go to ensure effective communication.",
+      "historical_context": "In the 1990s, corporate travel was a significant aspect of business operations, often involving detailed coordination.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "<19350907.1075848070726.JavaMail.evans@thyme>",
+          "date": "Fri, 25 Jul 1997 06:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Depart 1:05/Arrive 2:41",
+          "relevant_excerpt": "Meet with Commissioner Ebert in Biloxi - Confirmed 7/1/97",
+          "relevance": "This shows the detailed planning involved in executive travel for important meetings."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W30",
+  "num_emails": 8
+}

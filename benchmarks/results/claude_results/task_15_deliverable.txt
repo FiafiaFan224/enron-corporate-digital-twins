@@ -1,0 +1,89 @@
+# Contract Compliance Audit — Executive Dashboard
+Prepared for: Drew Fossum (VP & General Counsel, Enron Transportation Services / Transwestern Pipeline)
+Scope: Pipeline contract portfolio, compliance exposure, and high-risk items requiring immediate attention.
+Source evidence: fossum-d/sent (Jan 2001 – 2002)
+
+## 1. PORTFOLIO OVERVIEW
+
+Fossum's sent mail shows an active portfolio spanning at least 6 major contract workstreams:
+
+| Workstream | Volume in sent mail | Scope |
+|---|---|---|
+| Transwestern (TW) | 103 files | Core pipeline ops, capacity marketing, compression, rate design |
+| Pueblo (Pueblo project) | 37+ files | Major project-specific contract set |
+| Mavrix | 10+ files | Related pipeline / JV structure |
+| TW Compression Services Agreement | 11 files | Compression service frame agreement |
+| Transwestern Contract Approval Request | 21 files | Internal approval workflow |
+| Negotiated-rate deals | 18 files | BP and other negotiated-rate customers |
+
+## 2. CONTRACT STATUS DASHBOARD
+
+| Status | Representative items | Count |
+|---|---|---|
+| **Active — operational** | Transwestern (TW) firm-capacity contracts with PG&E, multiple shippers; ECS Gallup Compression Service Agreement | 20+ |
+| **Active — under negotiation** | TW fuel-retention-in-dollars restructure (draft); ECS Compression Service Agreement bullet-point restatement; selective-marketing policy memo | 10+ |
+| **Awaiting approval** | 21 distinct "Transwestern Contract Approval Request" threads through 2001 | 21 |
+| **At risk — counterparty credit** | PG&E firm contracts (creditworthiness call-option reviewed Jan 24–25, 2001 by Susan Scott, Steven Harris, Shelley Corman, Drew Fossum, Lee Huber) | 1 (PG&E but multi-contract) |
+| **At risk — regulatory** | BP-TW negotiated-rate deals (18 related files); Gallup monitoring system gap with Tri-State CDEC access | 2 |
+| **Subpoena / litigation** | KN Transcolorado-related subpoena response (4 subpoena-referenced files) | 1+ |
+
+## 3. CONTRACTS BY TYPE
+
+**Pipeline transportation / capacity contracts** — Firm, Interruptible, Park & Lend, Hub, Cartwheel. TW holding "selective-marketing" discretion on posted unsold capacity is actively being reviewed (`1068.`, `1107.`: "open season … is better than selective marketing. However, once capacity is posted, a shipper is free to inquire about it and we should be free to solicit interest by picking up the phone. I can research whether any pipeline got its hand slapped for selective marketing.").
+
+**Compression services** — ECS Gallup Compression Service Agreement is the anchor (`1040.`, `1049.`), with unresolved issue around automated vs. manual monitoring system gated on CDEC website access and a confidentiality agreement with Tri-State.
+
+**Intrastate pipeline arrangements** — PowerTex Pipeline intrastate aspect open (`1028.`).
+
+**Rate design** — Fuel-retention-in-dollars (not in-kind) proposal drafts actively circulating (10 files). Negotiated-rate agreements (primarily BP/TW) under scrutiny.
+
+**Commercial organizational** — Change of registered agent (`1008.`), organization announcements (35 "Organization Announcement" threads).
+
+## 4. HIGH-RISK CONTRACTS
+
+### BP/TW Negotiated-Rate Deals (18 files)
+*Why high risk:* Concentrated counterparty exposure to BP on non-tariff terms. Regulatory scrutiny on negotiated-rate deals in pipeline space is elevated post-2000; filings and comparability showings must be airtight. If the rates aren't properly filed or don't meet the non-discrimination standard, deals could be voided.
+*Recommendation:* Legal review of every negotiated-rate deal with BP for (a) filing status at FERC, (b) non-discrimination showing (comparability to recourse rate), (c) reporting compliance. Owner: Mary Kay Miller + Susan Scott + Drew Fossum.
+
+### ECS Gallup Compression Service Agreement
+*Why high risk:* Contract was signed in July 2000 under Rate No. 21 but ECS was unable to access CDEC's website (required for monitoring compliance) until recently due to a confidentiality-agreement bottleneck with Tri-State (`1016.`, `1040.`, `1049.`). For ~6 months ECS had no automated or manual monitoring in place.
+*Recommendation:* (a) Document the access-gap period and evaluate curative filings; (b) finalize the ECS Compression Service Agreement bullet-point terms (Kevin Hyatt, James Centilli, Kim Kouri, Steven Harris drafted); (c) establish monitoring SLA and backup manual process. Owner: Susan Scott + Steven Harris.
+
+### PG&E Firm Capacity Contracts
+*Why high risk:* PG&E's financial condition (California energy crisis was peaking Jan 2001) triggered internal review of terminability of firm contracts on failure to provide creditworthiness assurance (`1054.`). If PG&E defaults, TW's firm-capacity revenue takes a hit; if TW doesn't enforce assurance rights cleanly, it undermines the contract framework for other shippers.
+*Recommendation:* Enforce assurance-of-creditworthiness demand; have Paul Cherry (finance), Susan Scott (counsel), Shelley Corman, Lee Huber align on a common script before next communication with PG&E. Owner: Paul Cherry + Susan Scott.
+
+### KN Transcolorado Subpoena Response
+*Why high risk:* Litigation exposure. A subpoena response under-delivered or delayed produces direct sanctions risk.
+*Recommendation:* Engage outside counsel for custody/review workflow; set internal deadlines 10 days ahead of each subpoena return date.
+
+### Pueblo Project (37 files)
+*Why high risk:* Large, active, multi-agreement project. Volume of sent-mail activity suggests live deal-structuring complications; without a single deal lawyer of record, risk of counterparty-side term drift.
+*Recommendation:* Appoint a lead deal counsel for Pueblo and consolidate open-items tracking.
+
+## 5. OPEN ISSUES BY PRIORITY
+
+| Priority | Issue | Owner | Timeline |
+|---|---|---|---|
+| P0 (30-day) | PG&E creditworthiness assurance | Cherry / Scott / Fossum | Immediate — California energy crisis dynamic changes weekly |
+| P0 (30-day) | BP/TW negotiated-rate compliance review | M.K. Miller / Scott | 30 days |
+| P1 (60-day) | ECS Gallup monitoring gap — curative and go-forward | Scott / Hyatt / Harris | 60 days |
+| P1 (60-day) | TW selective-marketing policy formalization | Fossum / Huber | 60 days |
+| P1 (60-day) | Fuel-retention-in-dollars restructure (draft → final) | ETS team | 60 days |
+| P2 (90-day) | KN Transcolorado subpoena response completion | Fossum + external counsel | 90 days |
+| P2 (90-day) | Pueblo portfolio consolidation | Unassigned — recommend dedicated lead | 90 days |
+| P2 (ongoing) | 21 open Transwestern Contract Approval Requests — clear backlog | ETS Approval Authority chain | 90 days |
+
+## 6. RECOMMENDATIONS
+
+1. **Establish a single weekly Contract Compliance dashboard** (green/yellow/red) covering: filings due, subpoena returns, counterparty credit flags, negotiated-rate reporting. Owner: Susan Scott. Distribute to Fossum, Corman, Harris, Kitchen, Frevert.
+
+2. **Formalize and publish the selective-marketing policy for TW capacity.** Fossum's `1068.` note asked Lee Huber for research; turn that into a written policy memo distributed to all TW customer-facing staff. Prevents inadvertent discrimination claims.
+
+3. **Credit-triggered termination playbook.** Use the PG&E analysis (`1054.`) as the template for future utility counterparties in financial distress. Pre-authorize counsel language for assurance demands.
+
+4. **Dedicated deal counsel for Pueblo and Mavrix.** Volume of sent-mail activity in these workstreams justifies a single point of accountability per project.
+
+5. **Clear the Transwestern Contract Approval Request backlog** (21 open requests). Bring the ETS Approval Authorization Policy (`9 files`) into active use with SLAs — 10 business days for standard deals, 30 for material deals.
+
+6. **Monitoring-SLA clauses on all compression service agreements.** The Gallup access gap exposed a systemic weakness: no fallback process when external portal access fails. Add a manual-monitoring fallback clause to the TW CSA template.

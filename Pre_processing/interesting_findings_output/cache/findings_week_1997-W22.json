@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Dinner Plans with a Twist",
+      "description": "Steven Kean mentions a dinner being booked in New York, indicating a blend of business and social networking. The casual mention of a dinner suggests a culture where business relationships are nurtured over meals.",
+      "why_interesting": "It's fascinating to see how business leaders prioritize personal connections, reflecting a culture that values relationships in corporate environments.",
+      "historical_context": "In the late 1990s, networking dinners were a common practice among executives, highlighting the importance of face-to-face interactions in business.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<373965.1075848070048.JavaMail.evans@thyme>",
+          "date": "Wed, 28 May 1997",
+          "from": "steven.kean@enron.com",
+          "subject": "New York with Mark Koenig.",
+          "relevant_excerpt": "Joanie is booking a dinner in NY for this night.",
+          "relevance": "This excerpt illustrates the importance of social gatherings in business dealings."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Governor's Reception Plans",
+      "description": "Kean discusses a National Governor's Association reception, showing the interconnectedness of business and politics. His decision to attend hinges on whether he is already in DC, indicating strategic planning.",
+      "why_interesting": "This highlights how corporate executives often navigate political landscapes, emphasizing the importance of relationships with government officials.",
+      "historical_context": "In the 1990s, corporate and political ties were increasingly significant, especially in industries like energy.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<10567518.1075848070070.JavaMail.evans@thyme>",
+          "date": "Thu, 29 May 1997",
+          "from": "steven.kean@enron.com",
+          "subject": "National Governor's Association - Springtime in Washington",
+          "relevant_excerpt": "Contact is Alva Hines 202-624-5325 - not going unless going to be in DC already.",
+          "relevance": "This shows the strategic considerations executives make regarding political events."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "The Art of Scheduling",
+      "description": "Kean's emails reflect a meticulous approach to scheduling, with specific times and contacts noted for events. This attention to detail is crucial in high-stakes corporate environments.",
+      "why_interesting": "It’s intriguing to see how executives manage their time, emphasizing the importance of organization in their roles.",
+      "historical_context": "In the 1990s, email was becoming a primary communication tool, changing how executives scheduled and organized their time.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<10567518.1075848070070.JavaMail.evans@thyme>",
+          "date": "Thu, 29 May 1997",
+          "from": "steven.kean@enron.com",
+          "subject": "National Governor's Association - Springtime in Washington",
+          "relevant_excerpt": "6:15 p.m. to 8:30 p.m.",
+          "relevance": "The precise timing indicates a structured approach to managing professional commitments."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W22",
+  "num_emails": 4
+}

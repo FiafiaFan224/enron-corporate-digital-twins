@@ -1,0 +1,52 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Meetings with a 'Choice Team'",
+      "description": "The emails reveal a scheduled meeting with a diverse group of individuals referred to as the 'Choice Team,' which includes various names that suggest a collaborative effort. This highlights the importance of teamwork and collaboration in corporate settings.",
+      "why_interesting": "It's fascinating to see how companies emphasize teamwork and collaboration, especially with a team that seems to have a significant number of members, suggesting a complex project or initiative.",
+      "historical_context": "In the late 90s, corporate culture was increasingly recognizing the value of teamwork, which has only grown in importance today.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "9925860.1075848071856.JavaMail.evans@thyme",
+          "date": "Fri, 24 Oct 1997 07:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Meet with Choice Team team Diane, Mark, Luke, Vicki, Harry, Jane,",
+          "relevant_excerpt": "Meet with Choice Team team Diane, Mark, Luke, Vicki, Harry, Jane, Klauberg, Rick, Jim, Robin Ross, Jay Flaherty, Dan Clearfield, Amy Leader in 6C2",
+          "relevance": "This excerpt shows the emphasis on teamwork with a large group of individuals involved in a meeting, reflecting corporate collaboration."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Repetitive Subject Lines",
+      "description": "Two emails sent on the same day have identical subject lines regarding the 'Western Interstate Energy Board,' indicating a potential oversight or a need for clarity in communication.",
+      "why_interesting": "This could be humorous or surprising to a layperson, as it shows that even in a corporate environment, mistakes can happen, and communication can sometimes be less than perfect.",
+      "historical_context": "In the late 90s, email communication was becoming more prevalent, and such oversights were common as people adapted to digital communication.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "18895047.1075848071833.JavaMail.evans@thyme",
+          "date": "Wed, 22 Oct 1997 00:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Western Interstate Energy Board",
+          "relevant_excerpt": "Committee on Regional Electric Power Cooperation, in Tempe, AZ",
+          "relevance": "This email shares the same subject line as another email sent on the same day, highlighting a humorous oversight in corporate communication."
+        },
+        {
+          "email_id": "27765868.1075846142344.JavaMail.evans@thyme",
+          "date": "Wed, 22 Oct 1997 00:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Western Interstate Energy Board",
+          "relevant_excerpt": "Committee on Regional Electric Power Cooperation, in Tempe, AZ",
+          "relevance": "This email shares the same subject line as the previous email, showcasing a humorous repetition in communication."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W43",
+  "num_emails": 4
+}

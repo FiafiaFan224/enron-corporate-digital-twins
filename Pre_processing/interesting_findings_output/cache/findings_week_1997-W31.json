@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Frequent Staff Meetings",
+      "description": "The emails reveal a culture of regular staff meetings among executives, indicating a structured approach to management and decision-making at Enron. The consistent scheduling of meetings suggests a strong emphasis on communication and collaboration.",
+      "why_interesting": "This highlights how corporate culture in the late 90s prioritized face-to-face interactions, which contrasts sharply with today's remote work trends. It shows a different era of corporate communication.",
+      "historical_context": "In the late 1990s, many companies were still heavily reliant on in-person meetings, a practice that has evolved significantly with advancements in technology and the rise of remote work.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<21144408.1075848070748.JavaMail.evans@thyme>",
+          "date": "Mon, 28 Jul 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Ed Segner's Staff meeting, in 50M Dining Room",
+          "relevant_excerpt": "Maya Weber 202 383 2260 Joe Hillings Steve Montovano",
+          "relevance": "The email discusses a staff meeting, showcasing the regularity of such gatherings."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Department Meeting Conference Calls",
+      "description": "The emails indicate that Enron was utilizing conference calls for department meetings, which was a relatively innovative practice at the time. This reflects an early adoption of technology to facilitate communication across distances.",
+      "why_interesting": "This is fascinating as it shows how companies were beginning to leverage telecommunications to enhance productivity, a practice that has become ubiquitous in modern business.",
+      "historical_context": "In the late 1990s, conference calls were becoming more common, but many companies still relied heavily on in-person meetings. Enron's use of conference calls highlights their forward-thinking approach.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<9055003.1075848070816.JavaMail.evans@thyme>",
+          "date": "Fri, 1 Aug 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Department meeting conference call.  800-283-1805, in Rick's name.",
+          "relevant_excerpt": "Department meeting conference call.  800-283-1805, in Rick's name.",
+          "relevance": "The email discusses a conference call for a department meeting, showcasing the use of technology in business communication."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "Shared Contact Information",
+      "description": "The emails contain numerous references to sharing contact information for various individuals, indicating a culture of networking and collaboration within Enron. This practice emphasizes the importance of relationships in business operations.",
+      "why_interesting": "This highlights how personal connections were valued in the corporate environment, which may resonate with today's emphasis on networking and relationship-building in business.",
+      "historical_context": "In the 1990s, networking was crucial for business success, and sharing contact information was a common practice to facilitate collaboration.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "<32641045.1075848070770.JavaMail.evans@thyme>",
+          "date": "Tue, 29 Jul 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Lou Pai's staff meeting, 25C3.",
+          "relevant_excerpt": "Andy Rotherham AAE membership (703)875-0764 Gordon Weil page Maureen",
+          "relevance": "The email includes contact information, showcasing the importance of networking within the company."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Repetitive Meeting Topics",
+      "description": "The emails reveal a pattern of repetitive meeting topics, such as staff meetings and retail meetings, suggesting a focus on specific areas of business that were critical at the time.",
+      "why_interesting": "This is intriguing as it reflects the strategic priorities of Enron during this period, providing insight into the company's operational focus.",
+      "historical_context": "In the late 1990s, companies often had recurring meetings to address ongoing projects and initiatives, which is a practice that continues today.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<16648983.1075848070793.JavaMail.evans@thyme>",
+          "date": "Thu, 31 Jul 1997 01:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Weekly Retail Meeting, EB 27C1",
+          "relevant_excerpt": "Gordon Weil Joe Allen Dave Marquart Richard Tabors",
+          "relevance": "The email discusses a weekly retail meeting, highlighting the focus on specific business areas."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W31",
+  "num_emails": 10
+}

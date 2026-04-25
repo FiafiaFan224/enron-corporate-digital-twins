@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Regulatory Roundtable with a Photographer!",
+      "description": "An internal email mentions a photographer scheduled for a regulatory roundtable meeting. This highlights the importance placed on image and presentation in corporate settings, even for serious discussions.",
+      "why_interesting": "It's amusing to think that amidst discussions of regulations, there was a focus on capturing the moment visually, showing a blend of professionalism and corporate culture.",
+      "historical_context": "In the late 1990s, corporate branding and image were becoming increasingly important as companies sought to project a polished image to stakeholders.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<5388090.1075848069953.JavaMail.evans@thyme>",
+          "date": "Thu, 15 May 1997 01:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Regulatory Roundtable, in 49C2",
+          "relevant_excerpt": "6:00 Photographer",
+          "relevance": "The mention of a photographer indicates a focus on image during a serious regulatory meeting."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Lunch and Learn Culture",
+      "description": "Emails about a quarterly business review (QBR) highlight a culture of providing lunch during meetings, suggesting a casual yet professional atmosphere.",
+      "why_interesting": "The practice of combining meals with meetings reflects a modern approach to corporate culture that values employee comfort and engagement.",
+      "historical_context": "In the 1990s, many companies began to adopt more relaxed meeting styles to foster creativity and collaboration.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<31135048.1075848069931.JavaMail.evans@thyme>",
+          "date": "Wed, 14 May 1997 04:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "EES QBR - in 30c1",
+          "relevant_excerpt": "Lunch will be served at 11:30, QBR starts at 12:00.",
+          "relevance": "This shows a corporate culture that values employee comfort during important meetings."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Handling Regulatory Meetings",
+      "description": "An email indicates that a specific employee, Joe Hartsoe, is designated to handle a regulatory meeting, showcasing delegation and trust in team members.",
+      "why_interesting": "This reflects a structured approach to management and the importance of having reliable team members for critical tasks.",
+      "historical_context": "In the 1990s, as companies grew, the delegation of responsibilities became crucial for efficiency.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "<27787680.1075848069975.JavaMail.evans@thyme>",
+          "date": "Fri, 16 May 1997 05:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "NAES/ Regulatory Meeting in 29C2.",
+          "relevant_excerpt": "Joe Hartsoe to handle.",
+          "relevance": "This shows the delegation of responsibilities in a corporate environment."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W20",
+  "num_emails": 8
+}

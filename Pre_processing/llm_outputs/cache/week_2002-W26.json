@@ -1,0 +1,834 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_ops_curtailment_summary",
+      "project_name": "Desert Sky Curtailment Summary Update",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ward C. Marshall",
+          "email_address": "wcmarshall@aep.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "David F. Matson",
+          "email_address": "dfmatson@attbi.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Updating the curtailment summary for Desert Sky with new figures for January and February using ERCOT production data.",
+      "progress_status": "active",
+      "key_activities": [
+        "Updating curtailment estimates",
+        "Discussing methodology for future calculations"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "26281197.1075840461431.JavaMail.evans@thyme",
+        "733878.1075840448880.JavaMail.evans@thyme",
+        "4353837.1075840461407.JavaMail.evans@thyme",
+        "10998346.1075840457421.JavaMail.evans@thyme",
+        "21058874.1075840461382.JavaMail.evans@thyme",
+        "24994308.1075840448927.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_tech_autodownload_tool",
+      "project_name": "Auto-download Tool Development",
+      "project_domain": "technology",
+      "project_nature": "build",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Kim Nguyen",
+          "email_address": "kim.nguyen@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ronald Brzezinski",
+          "email_address": "ronald.brzezinski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kevin Cousineau",
+          "email_address": "kevin.cousineau@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Chapman",
+          "email_address": "joe.chapman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "John M Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Finalizing the auto-download tool specifications and preparing for deployment.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing specifications",
+        "Modifying code for version 2"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "31593168.1075840461358.JavaMail.evans@thyme",
+        "31404820.1075840457445.JavaMail.evans@thyme",
+        "11412098.1075840448951.JavaMail.evans@thyme",
+        "11803898.1075840461310.JavaMail.evans@thyme",
+        "27080961.1075840449002.JavaMail.evans@thyme",
+        "14606772.1075840461285.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_biz_ge_at_t_sponsorship",
+      "project_name": "GE Sponsorship with AT&T for Cellular Phones",
+      "project_domain": "business_outreach",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Nicholle Henry",
+          "email_address": "nicholle.henry@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Coordinating the AT&T representatives' visit to assist employees with personal cellular plans.",
+      "progress_status": "active",
+      "key_activities": [
+        "Setting up AT&T representatives in facilities",
+        "Promoting the sponsorship program to employees"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "14320460.1075840461334.JavaMail.evans@thyme",
+        "9608018.1075840457472.JavaMail.evans@thyme",
+        "6004953.1075840448975.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_capacity_auction",
+      "project_name": "Columbia Gulf Capacity Auction",
+      "project_domain": "operations",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Columbia Gulf Transmission is auctioning firm capacity from Venice to Rayne, Louisiana.",
+      "progress_status": "active",
+      "key_activities": [
+        "monitoring auction details",
+        "preparing bids"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4748800.1075840508648.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_fin_cnr_invoices",
+      "project_name": "CNR Invoices Processing",
+      "project_domain": "finance",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Wade R. Price",
+          "email_address": "r..price@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the inclusion of two invoices in the April 2002 payment worksheet.",
+      "progress_status": "active",
+      "key_activities": [
+        "reviewing invoices",
+        "updating payment worksheet"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "16409152.1075840508625.JavaMail.evans@thyme",
+        "4968800.1075840504732.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_tech_auto_download_tool",
+      "project_name": "Auto Download Tool Testing",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Patricia Hunter",
+          "email_address": "patricia.hunter@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Testing of the auto download tool data provided by Kim Nguyen.",
+      "progress_status": "active",
+      "key_activities": [
+        "Testing data",
+        "Reporting results"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "17410271.1075840449025.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_fin_bpa_dispute",
+      "project_name": "BPA December 2001 Dispute Resolution",
+      "project_domain": "finance",
+      "project_nature": "compliance",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jennifer Thome",
+          "email_address": "jennifer.thome@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Resolving a dispute with BPA regarding discrepancies in power deals for December 2001.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing scheduling sheets",
+        "Communicating with BPA"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4854143.1075840485227.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_tenn_pipeline_balances",
+      "project_name": "Tennessee Pipeline Volumetric Balances",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Maria Garza",
+          "email_address": "maria.garza@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rita Wynne",
+          "email_address": "rita.wynne@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Robin Barbe",
+          "email_address": "robin.barbe@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Working with Tennessee Pipeline to clear volumetric balances and parked gas.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing volumetric balances",
+        "Verifying data"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "1002899.1075840504572.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_fin_gas_cash_flow",
+      "project_name": "Gas Cash Flow Forecasting",
+      "project_domain": "finance",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Paul Gregory",
+          "email_address": "paul.gregory@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Robin Barbe",
+          "email_address": "robin.barbe@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Larry Cash",
+          "email_address": "larry.cash@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Confer",
+          "email_address": "mark.confer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Forecasting cash flow for gas operations and sending updates.",
+      "progress_status": "active",
+      "key_activities": [
+        "Preparing cash flow forecast",
+        "Communicating updates"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "28076680.1075840487467.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_holiday_scheduling",
+      "project_name": "Holiday Weekend Scheduling",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Murray O'Neil",
+          "email_address": "p..o'neil@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Sarnowski",
+          "email_address": "julie.sarnowski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Darren Cavanaugh",
+          "email_address": "darren.cavanaugh@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning and coordination for scheduling coverage over the holiday weekend.",
+      "progress_status": "active",
+      "key_activities": [
+        "scheduling coverage",
+        "communicating with team members"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "32167184.1075840485204.JavaMail.evans@thyme",
+        "26059654.1075840485180.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_brown_bag_sessions",
+      "project_name": "Brown Bag Sessions for Employee Assistance",
+      "project_domain": "HR",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Linda Hallmark",
+          "email_address": "linda.hallmark@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Organizing sessions to help employees manage stress.",
+      "progress_status": "active",
+      "key_activities": [
+        "scheduling sessions",
+        "promoting attendance"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "24017036.1075840487443.JavaMail.evans@thyme",
+        "9540103.1075841381926.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_finance_bpa_december",
+      "project_name": "BPA December Dispute Resolution",
+      "project_domain": "finance",
+      "project_nature": "compliance",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Jennifer Thome",
+          "email_address": "jennifer.thome@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Gang",
+          "email_address": "lisa.gang@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Resolving disputes related to BPA for December.",
+      "progress_status": "active",
+      "key_activities": [
+        "gathering information",
+        "providing TAGs to support numbers"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "23994406.1075840484007.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_trading_dia_options",
+      "project_name": "DIA Options Trading Strategy",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Chet Fenner",
+          "email_address": "chet_fenner@bmc.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Parks",
+          "email_address": "joe.parks@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Collaboration on trading strategies involving DIA options, with discussions on market conditions and exit strategies.",
+      "progress_status": "active",
+      "key_activities": [
+        "Analyzing market volatility",
+        "Setting target price ranges for DIA options",
+        "Planning exit strategies"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4122461.1075841381852.JavaMail.evans@thyme",
+        "27703588.1075841354510.JavaMail.evans@thyme",
+        "29980655.1075841393217.JavaMail.evans@thyme",
+        "15873471.1075841354487.JavaMail.evans@thyme",
+        "31515838.1075841393194.JavaMail.evans@thyme",
+        "12989885.1075841354462.JavaMail.evans@thyme",
+        "29857562.1075841381877.JavaMail.evans@thyme",
+        "18467094.1075841393170.JavaMail.evans@thyme",
+        "5425469.1075841393145.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_capacity_release",
+      "project_name": "Iroquois Capacity Release",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Robin Zaleski",
+          "email_address": "robin_zaleski@iroquois.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Allocca",
+          "email_address": "jallocca@keyspanenergy.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Bruner",
+          "email_address": "jeff_bruner@iroquois.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Coordination of the release of Iroquois capacity back to Boston Gas, including posting and confirmation processes.",
+      "progress_status": "active",
+      "key_activities": [
+        "Communicating capacity release details",
+        "Posting capacity on bulletin board",
+        "Confirming release with involved parties"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "24664832.1075840504378.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_technology_autodownload_tool",
+      "project_name": "Autodownload Tool Implementation",
+      "project_domain": "technology",
+      "project_nature": "build",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Kim Nguyen",
+          "email_address": "kim.nguyen@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Development and testing of an autodownload tool for data uploads, including discussions on configuration and testing.",
+      "progress_status": "active",
+      "key_activities": [
+        "Uploading files using SQL uploader",
+        "Testing data origins and configurations",
+        "Preparing for deployment to the field"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "27131929.1075840461190.JavaMail.evans@thyme",
+        "19776288.1075840449123.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_data_analysis_desert_sky",
+      "project_name": "Desert Sky Data Analysis",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Scott Larwood",
+          "email_address": "scott.larwood@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of Desert Sky data as requested, including a readme file for explanation.",
+      "progress_status": "active",
+      "key_activities": [
+        "Data transfer",
+        "Data analysis",
+        "Documentation review"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "18174669.1075840457588.JavaMail.evans@thyme",
+        "23438842.1075840449146.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_market_analysis_bnp_paribas",
+      "project_name": "BNP Paribas Commodity Futures Analysis",
+      "project_domain": "trading",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Anthony Carroll",
+          "email_address": "anthony.carroll@americas.bnpparibas.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Weekly survey results for commodity futures, including average and median responses.",
+      "progress_status": "active",
+      "key_activities": [
+        "Data collection",
+        "Survey analysis"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "8307920.1075841381754.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_operational_efficiency",
+      "project_name": "Operational Efficiency and Availability Forecasting",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on availability forecasting and related liabilities, including report updates.",
+      "progress_status": "active",
+      "key_activities": [
+        "Report preparation",
+        "Data analysis",
+        "Team coordination"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4226658.1075840461141.JavaMail.evans@thyme",
+        "7587835.1075840449169.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_turbine_performance_analysis",
+      "project_name": "Turbine Performance and Operating State Analysis",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Chapman",
+          "email_address": "joe.chapman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Garth Ripton",
+          "email_address": "garth.ripton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of operating state codes and their implications for turbine performance.",
+      "progress_status": "active",
+      "key_activities": [
+        "Data interpretation",
+        "Documentation review",
+        "Team discussions"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "8012028.1075840461118.JavaMail.evans@thyme",
+        "12582080.1075840461023.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_desert_sky",
+      "project_name": "Desert Sky Curtailment Data Management",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "David F. Matson",
+          "email_address": "dfmatson@attbi.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Management and analysis of curtailment data for Desert Sky site, including requests for additional data and communication regarding data delivery.",
+      "progress_status": "active",
+      "key_activities": [
+        "Data collection for April and May",
+        "Communication regarding data issues",
+        "Preparation of curtailment lists"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "7349726.1075840449309.JavaMail.evans@thyme",
+        "16519624.1075840460975.JavaMail.evans@thyme",
+        "12996766.1075840449332.JavaMail.evans@thyme",
+        "23738841.1075840460952.JavaMail.evans@thyme",
+        "12094761.1075840457728.JavaMail.evans@thyme",
+        "30859930.1075840449355.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_technology_splus_update",
+      "project_name": "SPLUS Software Upgrade",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark V Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Patricia Hunter",
+          "email_address": "patricia.hunter@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rabi Sahoo",
+          "email_address": "rabi.sahoo@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Coordination of the upgrade to the new version of SPLUS software to resolve issues with time series data.",
+      "progress_status": "active",
+      "key_activities": [
+        "Testing new software version",
+        "Coordinating installation with IT",
+        "Ensuring compatibility with existing systems"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "15711410.1075840460883.JavaMail.evans@thyme",
+        "29656067.1075840457774.JavaMail.evans@thyme",
+        "12455761.1075840449425.JavaMail.evans@thyme",
+        "29318887.1075840460860.JavaMail.evans@thyme",
+        "11985635.1075840457797.JavaMail.evans@thyme",
+        "31438912.1075840449448.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "2002-W26",
+  "num_emails": 170
+}

@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "The Art of Scheduling",
+      "description": "Steven Kean's emails reveal a meticulous approach to scheduling meetings and calls, showcasing the importance of time management in corporate culture. The detailed organization of events, including a conference call and staff meetings, highlights a structured work environment.",
+      "why_interesting": "This reflects a common corporate practice that many can relate to, emphasizing the significance of time management in achieving business goals.",
+      "historical_context": "In the late 1990s, corporate communication was transitioning from face-to-face meetings to more structured email communications, paving the way for modern business practices.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<32697836.1075848070231.JavaMail.evans@thyme>",
+          "date": "Mon, 16 Jun 1997 02:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Task Force conf call -- 9:30",
+          "relevant_excerpt": "202-287-1321",
+          "relevance": "The email provides a clear example of how Kean organized a conference call, emphasizing the importance of scheduling in corporate communications."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "personal",
+      "title": "Travel Plans and Networking",
+      "description": "Kean's emails detail his travel arrangements for speaking engagements, indicating a proactive approach to networking and public speaking. The mention of specific contacts and schedules shows the importance of personal connections in business.",
+      "why_interesting": "This highlights how executives prioritize networking and public appearances to bolster their professional presence, a practice still relevant today.",
+      "historical_context": "In the 1990s, personal networking was crucial for business leaders, often involving travel and public speaking to enhance their influence.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<31602558.1075848070254.JavaMail.evans@thyme>",
+          "date": "Tue, 17 Jun 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Speaking Engagement",
+          "relevant_excerpt": "8:30 Sue Landwehr will meet you at the hotel for breakfast",
+          "relevance": "This excerpt illustrates the planning involved in Kean's travel and networking efforts, emphasizing the importance of personal connections."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Ticket Purchases and Corporate Travel",
+      "description": "Kean's email about purchasing a TWA ticket instead of using United highlights the practical decisions executives make regarding travel expenses and corporate policies.",
+      "why_interesting": "This offers insight into the financial considerations that executives must navigate, which can be surprising to those unfamiliar with corporate travel protocols.",
+      "historical_context": "In the late 1990s, corporate travel was a significant expense, and executives often had to justify their travel choices to management.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<11099980.1075848070276.JavaMail.evans@thyme>",
+          "date": "Wed, 18 Jun 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Purchased TWA ticket for flight Des Moines/DC.  Didn't use United",
+          "relevant_excerpt": "Purchased TWA ticket for flight Des Moines/DC.  Didn't use United ticket for this leg.",
+          "relevance": "This email illustrates the decision-making process regarding travel expenses, shedding light on corporate travel practices."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Engagement with Regulatory Updates",
+      "description": "The emails indicate a focus on regulatory updates and the importance of staying informed about industry changes, reflecting a proactive approach to compliance and strategic planning.",
+      "why_interesting": "This highlights the necessity for businesses to adapt to regulatory changes, a topic that remains relevant in today's corporate landscape.",
+      "historical_context": "In the 1990s, regulatory changes in the energy sector were frequent, requiring companies to stay ahead of compliance issues.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<28278822.1075848070299.JavaMail.evans@thyme>",
+          "date": "Fri, 20 Jun 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "NAES meeting in Barton Creek in Austin",
+          "relevant_excerpt": "9:30 - 10:00 Regulatory Update, gas and electricity, positions that we've taken",
+          "relevance": "This excerpt emphasizes the importance of regulatory updates in corporate strategy, showcasing a proactive business practice."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W25",
+  "num_emails": 10
+}

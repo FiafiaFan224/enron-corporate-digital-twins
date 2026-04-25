@@ -1,0 +1,869 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_tech_visupro_installation",
+      "project_name": "Visupro Installation",
+      "project_domain": "technology",
+      "project_nature": "build",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Matthew Meyers",
+          "email_address": "matthew.meyers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Installation of Visupro software using internal resources.",
+      "progress_status": "active",
+      "key_activities": [
+        "Receiving Visupro CD",
+        "Installing software"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "29525021.1075840460337.JavaMail.evans@thyme",
+        "22045659.1075840458445.JavaMail.evans@thyme",
+        "2633275.1075840450209.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_gearbox_temp_analysis",
+      "project_name": "Gearbox Temperature Analysis",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tom Nemila",
+          "email_address": "tom.nemila@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of gearbox temperature data and generation of graphs for review.",
+      "progress_status": "active",
+      "key_activities": [
+        "Generating temperature graphs",
+        "Reviewing data for accuracy"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "13363345.1075840458468.JavaMail.evans@thyme",
+        "6929912.1075840469359.JavaMail.evans@thyme",
+        "27540698.1075840469939.JavaMail.evans@thyme",
+        "32726538.1075840450232.JavaMail.evans@thyme",
+        "21199469.1075840460220.JavaMail.evans@thyme",
+        "13005232.1075840458585.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_biz_outreach_ge_wind_energy_newsletter",
+      "project_name": "GE Wind Energy Integration Newsletter",
+      "project_domain": "business_outreach",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Chris Benham",
+          "email_address": "chris.benham@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary McCann",
+          "email_address": "mary.mccann@ps.ge.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Distribution of the second bi-weekly newsletter on GE Wind Energy integration progress.",
+      "progress_status": "active",
+      "key_activities": [
+        "Publishing newsletter",
+        "Distributing to stakeholders"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "9605583.1075840460290.JavaMail.evans@thyme",
+        "16848532.1075840458540.JavaMail.evans@thyme",
+        "26068553.1075840450281.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_lightning_damage",
+      "project_name": "1.5 MW Series Turbines Lightning Damage Analysis",
+      "project_domain": "operations",
+      "project_nature": "compliance",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Matthew Meyers",
+          "email_address": "matthew.meyers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@ps.ge.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Peter Simpson",
+          "email_address": "simpson@garradhassan.co.uk",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Analysis of lightning damage incidents affecting the 1.5 MW series turbines at Desert Sky and Trent Mesa sites.",
+      "progress_status": "active",
+      "key_activities": [
+        "Collecting data on lightning damage incidents",
+        "Providing summary records of damage instances"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "8753723.1075840460197.JavaMail.evans@thyme",
+        "5375832.1075840458608.JavaMail.evans@thyme",
+        "29635942.1075840450396.JavaMail.evans@thyme",
+        "23087501.1075840458631.JavaMail.evans@thyme",
+        "32711216.1075840469404.JavaMail.evans@thyme",
+        "30350679.1075840469893.JavaMail.evans@thyme",
+        "9293807.1075840450419.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_scada_green_power",
+      "project_name": "SCADA Data Management for Green Power",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Matthew Meyers",
+          "email_address": "matthew.meyers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Addressing data issues with SCADA systems for Green Power projects, including missing data for May.",
+      "progress_status": "active",
+      "key_activities": [
+        "Investigating data gaps for Green Power 3",
+        "Resolving SCADA computer issues for Green Power 2"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "25134870.1075840460127.JavaMail.evans@thyme",
+        "422659.1075840458701.JavaMail.evans@thyme",
+        "832041.1075840450487.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_curtailment",
+      "project_name": "Curtailment Data Management",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Matt Allsup",
+          "email_address": "matt.allsup@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bo Thisted",
+          "email_address": "bo.thisted@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Managing the downloading and processing of curtailment data files from the curtailment computer.",
+      "progress_status": "active",
+      "key_activities": [
+        "Downloading CURTAIL200206.DB file",
+        "Documenting the curtailment data process"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "21026171.1075840460101.JavaMail.evans@thyme",
+        "23649128.1075840458724.JavaMail.evans@thyme",
+        "25474633.1075840450511.JavaMail.evans@thyme",
+        "26807662.1075840460078.JavaMail.evans@thyme",
+        "31170697.1075840450535.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_curtailment_analysis",
+      "project_name": "Turbine Curtailment Analysis",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Chapman",
+          "email_address": "joe.chapman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of turbine curtailment events and communication sequences.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review turbine curtailment messages",
+        "Analyze communication sequences"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "19730165.1075840458794.JavaMail.evans@thyme",
+        "21601295.1075840469427.JavaMail.evans@thyme",
+        "19447284.1075840469871.JavaMail.evans@thyme",
+        "30051638.1075840450584.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_pitch_system_performance",
+      "project_name": "WR613 Pitch System Performance Analysis",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tom Nemila",
+          "email_address": "tom.nemila@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Compilation of performance data related to pitch and overspeed faults.",
+      "progress_status": "active",
+      "key_activities": [
+        "Compile performance graphs",
+        "Summarize data recovery issues"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "8365046.1075840458840.JavaMail.evans@thyme",
+        "27576718.1075840469450.JavaMail.evans@thyme",
+        "32715081.1075840469848.JavaMail.evans@thyme",
+        "16585918.1075840450607.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hr_disability_ballot",
+      "project_name": "Disability Ballot Collection",
+      "project_domain": "HR",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Nancy Oehring",
+          "email_address": "nancy.oehring@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Collection of disability ballots from employees in California and New York.",
+      "progress_status": "active",
+      "key_activities": [
+        "Send reminders for ballot submission",
+        "Collect submitted ballots"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "30438180.1075840460032.JavaMail.evans@thyme",
+        "31816741.1075840458862.JavaMail.evans@thyme",
+        "22873613.1075840450630.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hr_mail_retention_policy",
+      "project_name": "GE Mail Retention Policy Implementation",
+      "project_domain": "HR",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Denise Williams",
+          "email_address": "denise.williams@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Implementation of GE's mail retention policy across the firm.",
+      "progress_status": "active",
+      "key_activities": [
+        "Disseminate policy details",
+        "Ensure compliance with retention guidelines"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "952123.1075840460009.JavaMail.evans@thyme",
+        "20541297.1075840458886.JavaMail.evans@thyme",
+        "3696162.1075840450653.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_kevin_lunch",
+      "project_name": "Farewell Luncheon for Kevin Cousineau",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Christy Wire",
+          "email_address": "christy.wire@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Claire Soares",
+          "email_address": "claire.soares@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kevin Cousineau",
+          "email_address": "kevin.cousineau@enron.com",
+          "role": "unknown",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Organizing a farewell luncheon for Kevin Cousineau before his departure.",
+      "progress_status": "active",
+      "key_activities": [
+        "Sending invitations",
+        "Confirming attendance"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "20188793.1075840450752.JavaMail.evans@thyme",
+        "1011357.1075840459817.JavaMail.evans@thyme",
+        "15497230.1075840459083.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_availability_recalculation",
+      "project_name": "Re-calculation of Monthly Availability for Mill Run and Somerset",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gary Verklern",
+          "email_address": "gverklern@zilkha.com",
+          "role": "unknown",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Re-calculating monthly availability metrics in response to findings regarding power production and availability.",
+      "progress_status": "active",
+      "key_activities": [
+        "Re-calculating availability metrics",
+        "Preparing detailed examples for review"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "6380996.1075840459766.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_availability_recalculation",
+      "project_name": "Monthly Availability Recalculation for Mill Run and Somerset",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gary Verkleeren",
+          "email_address": "gverklern@zilkha.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Thorpe",
+          "email_address": "joe.thorpe@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark V Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Maurer",
+          "email_address": "jeff.maurer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Recalculation of monthly availability for Mill Run and Somerset projects based on new methodology.",
+      "progress_status": "active",
+      "key_activities": [
+        "Recalculation of monthly availability",
+        "Discussion of methodology via conference"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11815874.1075840459154.JavaMail.evans@thyme",
+        "10817185.1075840450944.JavaMail.evans@thyme",
+        "24628657.1075840459742.JavaMail.evans@thyme",
+        "6169879.1075840459202.JavaMail.evans@thyme",
+        "28379.1075840450991.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_desert_sky_curtailment",
+      "project_name": "Desert Sky Curtailment Analysis",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Recalculation of data for March to May 2002 regarding Desert Sky curtailment.",
+      "progress_status": "active",
+      "key_activities": [
+        "Recalculation of spreadsheets",
+        "Analysis of turbine performance"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4394287.1075840459318.JavaMail.evans@thyme",
+        "17972289.1075840469587.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_lisa_pitt_baby_shower",
+      "project_name": "Lisa Pitt's Baby Shower",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Teresa Rascon",
+          "email_address": "teresa.rascon@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning and organization of a baby shower for Lisa Pitt.",
+      "progress_status": "active",
+      "key_activities": [
+        "Creation of a slideshow for the event"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "29336548.1075840459696.JavaMail.evans@thyme",
+        "23436655.1075840459296.JavaMail.evans@thyme",
+        "28556801.1075840451084.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_network_cutover",
+      "project_name": "Network Cutover to GE Power Systems",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Denise Williams",
+          "email_address": "denise.williams@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Angie Lentz",
+          "email_address": "angie.lentz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Transitioning to the GE Power Systems network, including the cutover from Lotus Notes to Microsoft Outlook.",
+      "progress_status": "active",
+      "key_activities": [
+        "Communicating cutover details to staff",
+        "Providing training for Microsoft Outlook",
+        "Ensuring data migration and access to essential services"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "17917939.1075840459672.JavaMail.evans@thyme",
+        "18572097.1075840459647.JavaMail.evans@thyme",
+        "29065712.1075840451153.JavaMail.evans@thyme",
+        "12099784.1075840459576.JavaMail.evans@thyme",
+        "4430647.1075840459481.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_abra_system",
+      "project_name": "ABRA HRIS System Transition",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Nancy Oehring",
+          "email_address": "nancy.oehring@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "ABRA HRIS system will be unavailable during the IT conversion from July 12th to July 14th.",
+      "progress_status": "active",
+      "key_activities": [
+        "Notifying users of system downtime",
+        "Preparing for system availability post-transition"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "18418409.1075840459622.JavaMail.evans@thyme",
+        "29886762.1075840459387.JavaMail.evans@thyme",
+        "22008371.1075840451175.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_availability_numbers",
+      "project_name": "Revised Availability Numbers Review",
+      "project_domain": "operations",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gary Verkleeren",
+          "email_address": "GVerkleeren@zilkha.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the validity of revised availability numbers for turbines, including concerns over calculation methods.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing revised availability calculations",
+        "Discussing discrepancies in reported numbers"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "21213438.1075840459599.JavaMail.evans@thyme",
+        "2607634.1075840459457.JavaMail.evans@thyme",
+        "15729939.1075840451247.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_tech_cutover",
+      "project_name": "IT System Cutover to New Domain",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Denise Williams",
+          "email_address": "denise.williams@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for the IT system cutover to a new domain requiring all employees to leave their computer equipment in the office.",
+      "progress_status": "active",
+      "key_activities": [
+        "Communicating cutover requirements to employees",
+        "Ensuring compliance with equipment policy"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "5570831.1075840459552.JavaMail.evans@thyme",
+        "8604807.1075840459503.JavaMail.evans@thyme",
+        "30939855.1075840451293.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_availability_reports",
+      "project_name": "Revised Availability Reporting",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Kurt Anderson",
+          "email_address": "kurt.anderson@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gary Verkleeren",
+          "email_address": "gverkleeren@zilkha.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick Winsor",
+          "email_address": "rwinsor@zilkha.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joan Quick",
+          "email_address": "jquick@zilkha.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Haller",
+          "email_address": "mehaller@pressenter.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Thorpe",
+          "email_address": "joe.thorpe@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark V Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Maurer",
+          "email_address": "jeff.maurer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dan Lindquist",
+          "email_address": "dan.lindquist@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Addressing feedback on revised availability numbers and ensuring accurate reporting methodology.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing revised availability reports",
+        "Implementing feedback for future reports"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "1403839.1075840459530.JavaMail.evans@thyme",
+        "13116563.1075840451318.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "2002-W28",
+  "num_emails": 155
+}

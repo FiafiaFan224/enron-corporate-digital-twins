@@ -1,0 +1,38 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_daily_call",
+      "project_name": "Daily Call Coordination",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Jeff Dasovich",
+          "email_address": "jeff.dasovich@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff King",
+          "email_address": "jeff.king@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Coordination of daily calls among team members.",
+      "progress_status": "active",
+      "key_activities": [
+        "Daily call scheduling",
+        "Team updates"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "26995180.1075852582577.JavaMail.evans@thyme",
+        "16363136.1075852620795.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "2002-W38",
+  "num_emails": 6
+}

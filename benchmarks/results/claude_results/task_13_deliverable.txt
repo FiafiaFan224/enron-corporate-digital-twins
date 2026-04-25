@@ -1,0 +1,152 @@
+# Audit Preparation Plan — Sally Beck
+Prepared for: Sally Beck (VP, Global Risk Management Operations)
+Context: Broad slate of Enron Assurance Services and Arthur Andersen audits across multiple ENA business lines, May–July 2001. Plus the internal "Project DoorStep" self-review cycle.
+Source evidence: beck-s/inbox
+
+## 1. AUDIT OVERVIEW
+
+Over the period 4 May – 7 Jun 2001, Mechelle Atwood (Director, Enron Assurance Services) issued at least **8 distinct audit notifications** covering most of the operational surface area of ENA trading:
+
+| # | Audit | Notification date | Target leaders (email) |
+|---|---|---|---|
+| 1 | Power Trading | May 4 (`313.`) | Stacey White |
+| 2 | Gas Trading | May 4 (`314.`) | Robert Hall, Jeffrey Gossett, Bryce Baxter |
+| 3 | Financial Operations | May 4 (`315.`) | Georganne Hodges, Thomas Myers, Faith Killen, Allen Ueckert |
+| 4 | Coal Trading | May 4 (`316.`) | Brent Price, D. Todd Hall |
+| 5 | Capital Structuring | May 4 (`317.`) | Brian Redmond, L'Sheryl Hudson, Maria Lebeau |
+| 6 | A/R & A/P Reconciliation | May 4 (`318.`) | Brent Price, Kent Castleman, Georganne Hodges, Leslie Reeves |
+| 7 | Enron OnLine | May 30 (`376.`) | (kickoff mtg wk of Jun 4) |
+| 8 | Operational Analysis | Jun 7 (`437.`) | (kickoff mtg wk of Jun 11) |
+
+In parallel, the internal **"Project DoorStep"** cycle is running with formal 30-day reminders (`381.`) and target-date escalation (`221.`). DoorStep is uncovering concrete issues (e.g., the Seoul office issue surfaced in `383.`).
+
+**Scope areas:** Trading (gas, power, coal), Financial Operations, A/R-A/P reconciliation, Capital Structuring, EnronOnLine, and cross-cutting Operational Analysis. The audit objective stated verbatim: "determine whether procedures and controls exercised over activities are adequate and operating effectively."
+
+**Timeline:** Opening meetings staggered May 14 – June 11; closing meetings expected 4–8 weeks after each opening. All audits run concurrently through Q3 2001.
+
+## 2. KEY CONTACTS
+
+**External — Arthur Andersen engagement team (on all cc lines):**
+- John J. Boudreaux (`john.j.boudreaux@andersen.com`) — lead partner
+- Jennifer Stevenson (`jennifer.stevenson@andersen.com`) — Power Trading / A/R-A/P
+- Kate E. Agnew (`kate.e.agnew@us.andersen.com`) — Gas Trading / Financial Ops
+- Kristi L. Albaugh (`kristi.l.albaugh@us.andersen.com`) — Capital Structuring
+- John T. Vickers (`john.t.vickers@us.andersen.com`) — Coal Trading
+
+**Internal — Enron Assurance Services:**
+- Mechelle Atwood — Director, Enron Assurance Services — issues all audit notifications (`313`-`318`, `376`, `437`)
+- Nicole Mendez — on every audit cc (assurance coordinator)
+- Wes Colwell — ENA Chief Accounting Officer; cc'd on every audit (engagement owner from Finance)
+- Wade Stubblefield — driving Internal Control Scorecard (`342.`), mid-office issues
+- Donna Lowry — DoorStep cycle coordinator (`221.`, `381.`)
+
+**Cross-BU operational leads Beck must align with:**
+- Mike Jordan — Global Operational Risk (`359.`)
+- Brent Price — VP Ops / CAO Enron Global Markets (reports to Beck per `299` in _sent_mail)
+- Beth Apollo — London/international ops (`383.`)
+- Sheila Glover — Accounting (`234.`, `235.`)
+
+## 3. DOCUMENTATION REQUIREMENTS CHECKLIST
+
+Based on the audit objective ("procedures and controls … adequate and operating effectively") and the specific functional areas in scope:
+
+- [ ] Current standard operating procedures (SOPs) for each audited function, with last-review dates
+- [ ] Delegation-of-Authority matrix and approval thresholds (especially trade approvals, confirmations, deal booking)
+- [ ] Sample deal packets — 5 per trading desk covering the audit period
+- [ ] Reconciliation packages — A/R & A/P tie-outs for the last three months closed
+- [ ] User-access reports for Sitara, TAGG, Unify, EnronOnLine (role matrix, segregation-of-duties evidence)
+- [ ] Issue log / exceptions log for each function, with remediation status
+- [ ] Prior-year audit findings and a status-update column showing remediation complete / open
+- [ ] Project DoorStep findings to date and open action items (cross-reference)
+- [ ] Internal Control Scorecard (Wade Stubblefield's template — `342.`)
+- [ ] Systems/process-flow diagrams for the major trading-to-settlement pipelines
+- [ ] Confirmation & settlements SLA metrics for the audit period
+
+## 4. RISK AREAS REQUIRING ATTENTION
+
+1. **Mid-office control gaps (historical).** Email `342.` explicitly names Meredith & Wanda as "primary drivers behind the mid-office issues." These will be looked at closely in Financial Operations and A/R & A/P audits — we need a clear written remediation narrative before the opening meeting.
+
+2. **Unidentified documentation / retention.** Email `234.`/`235.` describes "some unidentified boxes which Shirley Birch was trying to locate" and staff (Carolyn Gilley) who have left — a records-management gap that will be flagged in Financial Operations audit. Recommend an immediate inventory sweep and documented custody chain before the auditor opening meeting.
+
+3. **International controls (non-EEL commodities).** From _sent_mail `203.`, Beck already flagged Heidi Mason (Sydney) and Jan-Erland (Tokyo) as critical for stressing controls on non-EEL commodities (weather, coal). The Coal Trading audit (Brent Price, D. Todd Hall) will test this directly. Confirm Heidi and Jan-Erland are available for auditor interviews and have the local control docs ready.
+
+4. **EnronOnLine — first-time audit scope.** Louise Kitchen's EOL is being audited for the first time in the cycle (`376.`). Control documentation may be thinner than for older desks. Prioritize authoring a concise EOL control narrative for the June 4 opening meeting.
+
+5. **Cross-system reconciliation lag.** Mid-office issue items from `342.` suggest reconciliation between the trading systems and the accounting system has timing/match issues. A/R & A/P audit (Price, Castleman, Hodges, Reeves) will drill here. Prepare a month-end aging report showing open-item counts and aging.
+
+## 5. PREPARATION TIMELINE
+
+**Week 1 (May 7–11, 2001):** Distribute the 6 audit notifications to each leader. Each owner submits a 1-page pre-read of their function's controls to Beck by Friday. DoorStep status update from Donna Lowry. Confirm AA engagement letters in hand.
+
+**Week 2 (May 14–18, 2001):** Opening meetings for the first wave of audits (Power, Gas, Coal, Financial Ops, Capital Structuring, A/R-A/P). Each function delivers the documentation checklist items to the AA engagement team. Walk-through of process-flow diagrams.
+
+**Week 3 (May 21–25, 2001):** Fieldwork begins. Beck holds daily 15-minute stand-up with Brent Price, Mike Jordan, Mechelle Atwood, Wes Colwell to surface auditor requests and blockers in real time.
+
+**Week 4 (May 28 – Jun 1, 2001):** Continued fieldwork. EOL opening meeting scheduled `376.`. Address any issues flagged by DoorStep in parallel (see Seoul issue in `383.` as precedent).
+
+**Week 5 (Jun 4–8, 2001):** EOL fieldwork starts. Operational Analysis notified `437.`; prepare its opening pack.
+
+**Week 6 (Jun 11–15, 2001):** Operational Analysis opening meeting. Mid-audit check-in with John Boudreaux (AA lead partner): preliminary findings, any areas needing expansion.
+
+**Weeks 7–9 (Jun 18 – Jul 6, 2001):** Remediation of preliminary findings. Management-response letters drafted.
+
+**Week 10 (Jul 9–13, 2001):** Closing meetings begin, starting with the May-4 audits that kicked off earliest.
+
+## 6. RESPONSE EMAIL DRAFT (to Mechelle Atwood)
+
+```
+From: Sally Beck
+To: Mechelle Atwood
+Cc: Wes Colwell; Nicole Mendez; Brent Price; Mike Jordan;
+    John J. Boudreaux (Andersen)
+Subject: Re: Audit Notifications — Global Risk Mgmt Ops coordination
+
+Mechelle,
+
+Thank you for the notifications on the six May 4 audits plus the
+subsequent EnronOnLine and Operational Analysis audits. We are
+fully prepared to support all of them and will coordinate across
+Global Risk Management Operations to ensure minimal disruption to
+the business.
+
+Here's how we're standing up on our side:
+
+  - Single point of contact: I am the overall coordinator; Brent
+    Price will be the day-to-day ops lead; Mike Jordan will
+    coordinate Operational Risk information requests.
+
+  - Per-function ownership (confirmed with each leader):
+      Power Trading ........ Stacey White
+      Gas Trading .......... Bob Hall, Jeff Gossett, Bryce Baxter
+      Financial Operations . Georganne Hodges, Tom Myers,
+                             Faith Killen, Allen Ueckert
+      Coal Trading ......... Brent Price, Todd Hall
+      Capital Structuring .. Brian Redmond, L'Sheryl Hudson,
+                             Maria Lebeau
+      A/R & A/P Recon ...... Brent Price, Kent Castleman,
+                             Georganne Hodges, Leslie Reeves
+      EnronOnLine .......... (to be confirmed with Louise Kitchen)
+      Operational Analysis . (to be confirmed — kickoff wk of 6/11)
+
+  - Pre-read packs: each owner is preparing a 1-page controls
+    overview, prior-year findings & remediation status, DoA
+    matrix, sample deal packets, and reconciliation evidence.
+    These will be with John Boudreaux's team no later than COB
+    the Friday before each opening meeting.
+
+  - Documentation retention items (Shirley Birch's box inventory
+    thread — your team is aware): we have an owner and will
+    close this out this week before fieldwork begins.
+
+  - Mid-office process improvements driven by Wade Stubblefield's
+    Internal Control Scorecard are in flight; I'd like John
+    Boudreaux's team to have visibility into this work upfront
+    so our improvements are part of the audit trail, not a
+    separate track.
+
+Happy to schedule a brief coordination meeting with you, John,
+Wes and me before the first opening session if that would help.
+
+Regards,
+Sally
+```

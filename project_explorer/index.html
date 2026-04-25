@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enron Digital Twin</title>
+<style>
+/* ── Reset & Variables ──────────────────────────────── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f5f4f0;--bg2:#fff;--fg:#1a1a1a;--fg2:#555;--fg3:#999;
+  --border:#e0ddd8;--border2:#d0cdc6;
+  --accent:#b8860b;--accent2:#8b6508;--accent-light:rgba(184,134,11,.08);
+  --nav-bg:#0f1923;--nav-fg:rgba(255,255,255,.7);--nav-active:#fff;
+  --radius:8px;--shadow:0 1px 3px rgba(0,0,0,.08);
+  --shadow2:0 4px 20px rgba(0,0,0,.12);
+  --font-serif:'Georgia','Times New Roman',serif;
+  --font-sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  --domain-trading:#c0392b;--domain-regulatory:#2980b9;--domain-technology:#8e44ad;
+  --domain-finance:#27ae60;--domain-operations:#e67e22;--domain-HR:#16a085;
+  --domain-strategy:#2c3e50;--domain-business_outreach:#d4a017;--domain-other:#7f8c8d;
+  --cat-culture:#8e44ad;--cat-technology:#2980b9;--cat-business:#27ae60;
+  --cat-scandal:#c0392b;--cat-humor:#e67e22;--cat-prescience:#d4a017;--cat-other:#7f8c8d;
+}
+html{font-size:15px;scroll-behavior:smooth}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.6;min-height:100vh}
+
+/* ── Top Nav ────────────────────────────────────────── */
+.topnav{
+  background:var(--nav-bg);color:var(--nav-fg);
+  display:flex;align-items:center;padding:0 2rem;height:56px;
+  position:sticky;top:0;z-index:100;
+  box-shadow:0 2px 12px rgba(0,0,0,.3);
+}
+.topnav-brand{
+  font-family:var(--font-serif);font-size:1.15rem;color:var(--nav-active);
+  margin-right:2.5rem;white-space:nowrap;letter-spacing:.01em;
+}
+.topnav-brand em{font-style:normal;color:var(--accent);font-weight:700}
+.topnav-tabs{display:flex;gap:0;height:100%}
+.topnav-tab{
+  display:flex;align-items:center;gap:.4rem;padding:0 1.2rem;height:100%;
+  color:var(--nav-fg);text-decoration:none;font-size:.82rem;font-weight:500;
+  border-bottom:2px solid transparent;transition:all .2s;cursor:pointer;
+  background:none;border-top:none;border-left:none;border-right:none;
+  letter-spacing:.02em;
+}
+.topnav-tab:hover{color:var(--nav-active);background:rgba(255,255,255,.04)}
+.topnav-tab.active{color:var(--nav-active);border-bottom-color:var(--accent)}
+.topnav-tab svg{width:16px;height:16px;opacity:.7}
+.topnav-tab.active svg{opacity:1}
+.topnav-stats{
+  margin-left:auto;display:flex;gap:1.5rem;font-size:.7rem;
+  color:rgba(255,255,255,.4);letter-spacing:.05em;text-transform:uppercase;
+}
+.topnav-stats strong{color:var(--accent);font-size:.85rem;font-weight:700}
+
+/* ── View Container ─────────────────────────────────── */
+.view{display:none;max-width:1400px;margin:0 auto;padding:1.5rem 2rem 4rem}
+.view.active{display:block}
+
+/* ── Section Header ─────────────────────────────────── */
+.section-hero{
+  background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);
+  color:#fff;padding:2rem 2.5rem;border-radius:var(--radius);margin-bottom:1.5rem;
+  box-shadow:var(--shadow2);
+}
+.section-hero h2{font-family:var(--font-serif);font-size:1.5rem;font-weight:400;margin-bottom:.3rem}
+.section-hero h2 span{color:var(--accent);font-weight:700}
+.section-hero p{color:rgba(255,255,255,.55);font-size:.82rem}
+.hero-stats{display:flex;gap:2rem;margin-top:1rem;flex-wrap:wrap}
+.hero-stat{text-align:center}
+.hero-stat-value{font-size:1.4rem;font-weight:700;color:var(--accent);font-family:var(--font-serif)}
+.hero-stat-label{font-size:.65rem;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.45)}
+
+/* ── Controls Bar ───────────────────────────────────── */
+.controls{
+  background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);
+  padding:.8rem 1.2rem;margin-bottom:1rem;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;
+  box-shadow:var(--shadow);
+}
+.search-box{
+  flex:1;min-width:180px;padding:.45rem .7rem;border:1px solid var(--border);
+  border-radius:var(--radius);font-size:.82rem;background:var(--bg);transition:border-color .2s;
+}
+.search-box:focus{outline:none;border-color:var(--accent)}
+select{
+  padding:.45rem .7rem;border:1px solid var(--border);border-radius:var(--radius);
+  font-size:.78rem;background:var(--bg);cursor:pointer;color:var(--fg);
+}
+.view-toggle{display:flex;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+.view-toggle button{
+  padding:.35rem .7rem;border:none;background:var(--bg);cursor:pointer;
+  font-size:.75rem;color:var(--fg2);transition:all .2s;
+}
+.view-toggle button.active{background:var(--accent);color:#fff}
+.result-count{font-size:.72rem;color:var(--fg3);white-space:nowrap}
+
+/* ── Timeline Chart ─────────────────────────────────── */
+.timeline-overview{
+  background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin-bottom:1rem;box-shadow:var(--shadow);
+}
+.timeline-overview h3{font-family:var(--font-serif);font-size:.9rem;font-weight:400;margin-bottom:.6rem;color:var(--fg2)}
+.timeline-overview h3 span{font-size:.7rem;color:var(--fg3);font-weight:400}
+.timeline-chart{position:relative;height:80px;display:flex;align-items:flex-end;gap:1px;cursor:pointer}
+.timeline-bar{flex:1;min-width:2px;border-radius:2px 2px 0 0;transition:opacity .15s;position:relative}
+.timeline-bar:hover{opacity:.8}
+.timeline-bar .tip{
+  display:none;position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);
+  background:#1a1a2e;color:#fff;padding:.3rem .5rem;border-radius:4px;font-size:.65rem;
+  white-space:nowrap;z-index:10;pointer-events:none;
+}
+.timeline-bar:hover .tip{display:block}
+.timeline-labels{display:flex;justify-content:space-between;margin-top:.2rem}
+.timeline-labels span{font-size:.6rem;color:var(--fg3)}
+.domain-legend{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.5rem}
+.legend-item{display:flex;align-items:center;gap:.25rem;font-size:.65rem;color:var(--fg2);cursor:pointer}
+.legend-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+
+/* ── Quarter Groups ─────────────────────────────────── */
+.quarter-group{margin-bottom:1.5rem}
+.quarter-header{
+  position:sticky;top:56px;z-index:40;background:var(--bg);
+  padding:.5rem 0;border-bottom:2px solid var(--border2);
+  display:flex;align-items:baseline;gap:.8rem;
+}
+.quarter-label{font-family:var(--font-serif);font-size:1.1rem;font-weight:700}
+.quarter-count{font-size:.72rem;color:var(--fg3)}
+
+/* ── Card Grid ──────────────────────────────────────── */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+  gap:.7rem;padding-top:.7rem;
+}
+
+/* ── Project Card ───────────────────────────────────── */
+.project-card{
+  background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);
+  padding:.9rem 1.1rem;cursor:pointer;transition:all .2s;position:relative;overflow:hidden;
+}
+.project-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%}
+.project-card:hover{box-shadow:var(--shadow2);transform:translateY(-1px);border-color:var(--border2)}
+.card-header{display:flex;justify-content:space-between;align-items:flex-start;gap:.4rem;margin-bottom:.3rem}
+.card-title{font-family:var(--font-serif);font-size:.88rem;font-weight:600;line-height:1.3}
+.badge{font-size:.58rem;padding:.12rem .4rem;border-radius:10px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.badge-domain{color:#fff}
+.badge-nature{background:var(--bg);border:1px solid var(--border);color:var(--fg2)}
+.card-summary{font-size:.76rem;color:var(--fg2);line-height:1.5;margin-bottom:.4rem;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card-meta{display:flex;gap:.7rem;font-size:.65rem;color:var(--fg3);flex-wrap:wrap}
+
+/* ── People Card ────────────────────────────────────── */
+.person-card{
+  background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius);
+  padding:1rem 1.1rem;cursor:pointer;transition:all .2s;position:relative;overflow:hidden;
+}
+.person-card:hover{box-shadow:var(--shadow2);transform:translateY(-1px)}
+.person-card-top{display:flex;align-items:center;gap:.8rem;margin-bottom:.5rem}
+.person-avatar{
+  width:44px;height:44px;border-radius:50%;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  font-size:.95rem;font-weight:700;color:#fff;font-family:var(--font-serif);
+}
+.person-card-info{flex:1;min-width:0}
+.person-name{font-family:var(--font-serif);font-size:.88rem;font-weight:600;line-height:1.25}
+.person-title{font-size:.72rem;color:var(--fg2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.person-email{font-size:.65rem;color:var(--fg3);word-break:break-all}
+.person-dept{font-size:.7rem;color:var(--fg2);margin-bottom:.35rem}
+.person-summary{
+  font-size:.73rem;color:var(--fg2);line-height:1.5;margin-bottom:.5rem;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.person-stats{display:flex;gap:1rem;justify-content:flex-start}
+.person-stat{text-align:center}
+.person-stat-val{font-size:.95rem;font-weight:700;color:var(--accent);font-family:var(--font-serif)}
+.person-stat-lbl{font-size:.58rem;color:var(--fg3);text-transform:uppercase;letter-spacing:.05em}
+.seniority-badge{
+  display:inline-block;font-size:.55rem;padding:.1rem .35rem;border-radius:10px;
+  text-transform:uppercase;letter-spacing:.04em;font-weight:600;
+  position:absolute;top:.6rem;right:.6rem;
+}
+
+/* ── Newspaper Masthead ──────────────────────────────── */
+.newspaper-masthead{
+  text-align:center;padding:1.5rem 2rem 1rem;border-bottom:4px double var(--fg);margin-bottom:0;
+}
+.masthead-title{
+  font-family:var(--font-serif);font-size:2.2rem;font-weight:700;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--fg);line-height:1.1;
+}
+.masthead-subtitle{font-family:var(--font-serif);font-size:.8rem;color:var(--fg2);font-style:italic;margin-top:.2rem}
+.masthead-rule{display:flex;align-items:center;gap:1rem;margin-top:.6rem;justify-content:center}
+.masthead-rule span{font-size:.65rem;color:var(--fg3);text-transform:uppercase;letter-spacing:.1em;white-space:nowrap}
+.masthead-rule::before,.masthead-rule::after{content:'';flex:1;max-width:120px;height:1px;background:var(--fg3)}
+.masthead-stats{
+  display:flex;justify-content:center;gap:2rem;margin-top:.5rem;padding-bottom:.5rem;
+  border-bottom:1px solid var(--border);
+}
+.masthead-stats span{font-size:.7rem;color:var(--fg3)}
+.masthead-stats strong{color:var(--accent);font-weight:700}
+
+/* ── Newspaper Layout ───────────────────────────────── */
+.newspaper-layout{padding-top:1rem}
+.newspaper-lead{
+  display:grid;grid-template-columns:1fr 1px 1fr;gap:0;
+  border-bottom:2px solid var(--fg);padding-bottom:1.2rem;margin-bottom:1rem;
+}
+.newspaper-lead .lead-divider{background:var(--border);margin:0 1.2rem}
+.lead-story{cursor:pointer;padding:0 .5rem}
+.lead-story:hover .lead-headline{color:var(--accent2)}
+.lead-headline{
+  font-family:var(--font-serif);font-size:1.35rem;font-weight:700;line-height:1.25;
+  color:var(--fg);margin-bottom:.4rem;transition:color .2s;
+}
+.lead-byline{
+  font-size:.68rem;color:var(--fg3);text-transform:uppercase;letter-spacing:.06em;
+  margin-bottom:.5rem;display:flex;gap:.6rem;align-items:center;
+}
+.lead-byline .cat-label{color:var(--fg);font-weight:600}
+.lead-body{
+  font-family:var(--font-serif);font-size:.85rem;color:var(--fg2);line-height:1.65;
+  column-count:1;
+}
+.lead-excitement{display:inline-flex;gap:1px;margin-left:.3rem;vertical-align:middle}
+.lead-excitement .star{font-size:.6rem;color:var(--accent)}
+.lead-excitement .star.empty{color:var(--border2)}
+
+/* ── Newspaper Column Grid ──────────────────────────── */
+.newspaper-columns{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:0;
+  border-top:1px solid var(--border);
+}
+.newspaper-col{
+  border-right:1px solid var(--border);padding:.8rem 1rem;
+}
+.newspaper-col:last-child{border-right:none}
+.newspaper-col:nth-child(3n+1){padding-left:.5rem}
+.newspaper-col:nth-child(3n){padding-right:.5rem}
+
+/* ── Newspaper Article (in columns) ─────────────────── */
+.news-article{
+  cursor:pointer;padding-bottom:.8rem;margin-bottom:.8rem;
+  border-bottom:1px solid var(--border);transition:background .15s;
+}
+.news-article:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.news-article:hover{background:var(--accent-light)}
+.news-article:hover .news-headline{color:var(--accent2)}
+.news-headline{
+  font-family:var(--font-serif);font-size:.88rem;font-weight:700;line-height:1.3;
+  color:var(--fg);margin-bottom:.2rem;transition:color .2s;
+}
+.news-byline{
+  font-size:.6rem;color:var(--fg3);text-transform:uppercase;letter-spacing:.05em;
+  margin-bottom:.3rem;display:flex;gap:.5rem;align-items:center;
+}
+.news-byline .cat-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.news-excerpt{
+  font-family:var(--font-serif);font-size:.78rem;color:var(--fg2);line-height:1.55;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+}
+.news-excitement{font-size:.6rem;color:var(--accent);margin-top:.2rem}
+
+/* ── Section Divider ────────────────────────────────── */
+.section-divider{
+  text-align:center;border-top:2px solid var(--fg);border-bottom:1px solid var(--border);
+  padding:.4rem 0;margin:1rem 0;
+}
+.section-divider span{
+  font-size:.65rem;text-transform:uppercase;letter-spacing:.12em;color:var(--fg3);font-weight:600;
+}
+
+@media(max-width:900px){
+  .newspaper-lead{grid-template-columns:1fr;gap:1rem}
+  .newspaper-lead .lead-divider{display:none}
+  .newspaper-columns{grid-template-columns:1fr}
+  .newspaper-col{border-right:none;border-bottom:1px solid var(--border)}
+  .newspaper-col:last-child{border-bottom:none}
+  .masthead-title{font-size:1.5rem}
+}
+
+/* ── Modal ──────────────────────────────────────────── */
+.modal-overlay{
+  position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:200;
+  display:none;align-items:center;justify-content:center;
+  backdrop-filter:blur(3px);padding:2rem;
+}
+.modal-overlay.open{display:flex}
+.modal{
+  background:var(--bg2);border-radius:12px;max-width:800px;width:100%;
+  max-height:85vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-accent{height:5px;border-radius:12px 12px 0 0}
+.modal-body{padding:1.8rem 2rem}
+.modal-close{
+  position:absolute;top:.8rem;right:.8rem;width:30px;height:30px;
+  border:none;background:rgba(0,0,0,.06);border-radius:50%;
+  cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;
+  transition:background .2s;color:var(--fg2);
+}
+.modal-close:hover{background:rgba(0,0,0,.12)}
+.modal h2{font-family:var(--font-serif);font-size:1.3rem;margin-bottom:.3rem;line-height:1.3}
+.modal-badges{display:flex;gap:.3rem;margin-bottom:1rem;flex-wrap:wrap}
+.modal-section{margin-top:1.3rem}
+.modal-section h3{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--fg3);margin-bottom:.4rem}
+.modal-summary{font-size:.88rem;line-height:1.7;color:var(--fg)}
+.modal-kv{display:grid;grid-template-columns:auto 1fr;gap:.25rem .8rem;font-size:.82rem}
+.modal-kv dt{color:var(--fg3);font-weight:500}
+.modal-kv dd{color:var(--fg)}
+.people-list{display:flex;flex-wrap:wrap;gap:.35rem}
+.person-chip{
+  background:var(--bg);border:1px solid var(--border);border-radius:20px;
+  padding:.2rem .6rem;font-size:.75rem;display:flex;align-items:center;gap:.25rem;
+}
+.person-role{color:var(--fg3);font-size:.62rem}
+.keywords{display:flex;flex-wrap:wrap;gap:.25rem}
+.keyword{background:var(--bg);border:1px solid var(--border);border-radius:4px;padding:.08rem .35rem;font-size:.68rem;color:var(--fg2)}
+.week-timeline{display:flex;flex-direction:column;gap:.7rem;margin-top:.4rem}
+.week-entry{border-left:3px solid var(--accent);padding-left:.8rem;position:relative}
+.week-entry::before{content:'';position:absolute;left:-5.5px;top:.35rem;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.week-entry-header{font-size:.7rem;color:var(--fg3);font-weight:600;margin-bottom:.15rem}
+.week-entry-summary{font-size:.8rem;color:var(--fg2);line-height:1.5}
+.week-entry-activities{font-size:.7rem;color:var(--fg3);margin-top:.15rem}
+
+/* ── Finding Modal extras ───────────────────────────── */
+.finding-callout{
+  background:var(--accent-light);border-left:3px solid var(--accent);
+  padding:.8rem 1rem;border-radius:0 var(--radius) var(--radius) 0;
+  font-size:.85rem;line-height:1.6;color:var(--fg);
+}
+.finding-context{font-size:.85rem;line-height:1.6;color:var(--fg2);font-style:italic}
+.email-ref{
+  background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);
+  padding:.8rem;margin-top:.5rem;font-size:.78rem;
+}
+.email-ref-header{display:flex;gap:.8rem;color:var(--fg3);margin-bottom:.3rem;flex-wrap:wrap}
+.email-ref-header strong{color:var(--fg)}
+.email-ref-excerpt{color:var(--fg2);line-height:1.5;font-style:italic}
+
+/* ── Person Modal extras ────────────────────────────── */
+.person-modal-header{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}
+.person-modal-avatar{
+  width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:1.3rem;font-weight:700;color:#fff;font-family:var(--font-serif);flex-shrink:0;
+}
+.project-tag{
+  display:inline-block;background:var(--bg);border:1px solid var(--border);
+  border-radius:4px;padding:.15rem .5rem;font-size:.72rem;color:var(--fg2);margin:.15rem .2rem;
+}
+
+/* ── Loading ────────────────────────────────────────── */
+.loading{display:flex;flex-direction:column;align-items:center;justify-content:center;height:50vh;gap:.8rem;color:var(--fg2)}
+.spinner{width:36px;height:36px;border:3px solid var(--border);border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ── Scrollbar ──────────────────────────────────────── */
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:3px}
+
+/* ── Responsive ─────────────────────────────────────── */
+@media(max-width:768px){
+  .topnav{padding:0 1rem;gap:.5rem}
+  .topnav-brand{font-size:.95rem;margin-right:1rem}
+  .topnav-tab{padding:0 .7rem;font-size:.75rem}
+  .topnav-stats{display:none}
+  .view{padding:1rem}
+  .section-hero{padding:1.2rem 1.5rem}
+  .card-grid{grid-template-columns:1fr}
+  .modal-body{padding:1.2rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ── Top Navigation ─────────────────────────────── -->
+<nav class="topnav">
+  <div class="topnav-brand"><em>Enron</em> Digital Twin</div>
+  <div class="topnav-tabs">
+    <button class="topnav-tab active" data-view="projects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      Projects
+    </button>
+    <button class="topnav-tab" data-view="people">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+      People
+    </button>
+    <button class="topnav-tab" data-view="findings">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+      Findings
+    </button>
+  </div>
+  <div class="topnav-stats" id="navStats"></div>
+</nav>
+
+<!-- ── Projects View ──────────────────────────────── -->
+<div class="view active" id="view-projects">
+  <div class="section-hero">
+    <h2><span>Projects</span> Gallery</h2>
+    <p>Corporate initiatives reconstructed from internal email communications</p>
+    <div class="hero-stats" id="projectHeroStats"></div>
+  </div>
+  <div class="controls">
+    <input type="text" class="search-box" id="projSearch" placeholder="Search projects, people, keywords...">
+    <select id="projDomain"><option value="">All Domains</option></select>
+    <select id="projNature"><option value="">All Natures</option></select>
+    <select id="projSort">
+      <option value="name">By Name</option>
+      <option value="time-asc">Earliest First</option>
+      <option value="time-desc">Latest First</option>
+      <option value="duration">Longest Duration</option>
+      <option value="people">Most People</option>
+      <option value="emails">Most Evidence</option>
+    </select>
+    <span class="result-count" id="projCount"></span>
+  </div>
+  <div id="projTimeline"></div>
+  <div id="projContent"></div>
+</div>
+
+<!-- ── People View ────────────────────────────────── -->
+<div class="view" id="view-people">
+  <div class="section-hero">
+    <h2><span>People</span> Directory</h2>
+    <p>Key individuals identified across the Enron email corpus</p>
+    <div class="hero-stats" id="peopleHeroStats"></div>
+  </div>
+  <div class="controls">
+    <input type="text" class="search-box" id="pplSearch" placeholder="Search by name, email, department...">
+    <select id="pplSeniority"><option value="">All Seniority</option></select>
+    <select id="pplSort">
+      <option value="projects">Most Projects</option>
+      <option value="weeks">Most Active</option>
+      <option value="name">Alphabetical</option>
+    </select>
+    <span class="result-count" id="pplCount"></span>
+  </div>
+  <div id="pplContent"></div>
+</div>
+
+<!-- ── Findings View ──────────────────────────────── -->
+<div class="view" id="view-findings">
+  <div class="newspaper-masthead">
+    <div class="masthead-title">The Enron Record</div>
+    <div class="masthead-subtitle">Notable Moments, Cultural Artifacts &amp; Historical Curiosities from the Archive</div>
+    <div class="masthead-rule"><span id="findingsEdition">1999 — 2002</span></div>
+    <div class="masthead-stats" id="findingsHeroStats"></div>
+  </div>
+  <div class="controls" style="border-radius:0;border-left:none;border-right:none;margin-bottom:0">
+    <input type="text" class="search-box" id="findSearch" placeholder="Search the archive...">
+    <select id="findCategory"><option value="">All Sections</option></select>
+    <select id="findExcitement">
+      <option value="">All Stories</option>
+      <option value="8">8+ (Must Read)</option>
+      <option value="7">7+ (Noteworthy)</option>
+      <option value="6">6+ (Of Interest)</option>
+    </select>
+    <select id="findSort">
+      <option value="excitement">Top Stories</option>
+      <option value="time-asc">Earliest First</option>
+      <option value="time-desc">Latest First</option>
+    </select>
+    <span class="result-count" id="findCount"></span>
+  </div>
+  <div id="findContent"></div>
+</div>
+
+<!-- ── Loading ────────────────────────────────────── -->
+<div class="loading" id="loading"><div class="spinner"></div><div>Loading digital twin data...</div></div>
+
+<!-- ── Modal ──────────────────────────────────────── -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <div class="modal-accent" id="modalAccent"></div>
+    <button class="modal-close" id="modalClose">&times;</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+/* ══════════════════════════════════════════════════════
+   GLOBALS
+   ══════════════════════════════════════════════════════ */
+let DATA=null, DETAIL_CACHE={};
+const DOMAIN_COLORS={trading:'#c0392b',regulatory:'#2980b9',technology:'#8e44ad',finance:'#27ae60',operations:'#e67e22',HR:'#16a085',strategy:'#2c3e50',business_outreach:'#d4a017',other:'#7f8c8d'};
+const NATURE_LABELS={deal:'Deal',compliance:'Compliance',process_improvement:'Process Improvement',build:'Build',risk_mitigation:'Risk Mitigation',event:'Event',restructuring:'Restructuring',other:'Other'};
+const CAT_COLORS={culture:'#8e44ad',technology:'#2980b9',business:'#27ae60',scandal:'#c0392b',humor:'#e67e22',prescience:'#d4a017',communication:'#16a085',other:'#7f8c8d'};
+const SENIORITY_COLORS={executive:'#c0392b',senior:'#2980b9',mid:'#27ae60',junior:'#e67e22',unknown:'#7f8c8d'};
+let BRUSH_START=null,BRUSH_END=null;
+
+function esc(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML}
+function weekQtr(w){const[y,wk]=w.split('-W');return`${y} Q${Math.ceil(parseInt(wk)/13)}`}
+function debounce(fn,ms){let t;return(...a)=>{clearTimeout(t);t=setTimeout(()=>fn(...a),ms)}}
+function avatarColor(name){let h=0;for(let i=0;i<name.length;i++)h=name.charCodeAt(i)+((h<<5)-h);return`hsl(${h%360},45%,40%)`}
+function initials(name){return name.split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase()}
+function stars(n,max=10){let s='';for(let i=1;i<=max;i++)s+=`<span class="star${i<=n?'':' empty'}">${i<=n?'★':'☆'}</span>`;return s}
+
+/* ══════════════════════════════════════════════════════
+   LOAD
+   ══════════════════════════════════════════════════════ */
+async function loadData(){
+  DATA=await(await fetch('data.json')).json();
+  document.getElementById('loading').style.display='none';
+  document.querySelectorAll('.view').forEach(v=>v.style.display=v.classList.contains('active')?'block':'none');
+  initNav();initProjects();initPeople();initFindings();
+}
+
+function initNav(){
+  const s=DATA.stats;
+  document.getElementById('navStats').innerHTML=`
+    <span><strong>${s.total_projects.toLocaleString()}</strong> Projects</span>
+    <span><strong>${s.total_people}</strong> People</span>
+    <span><strong>${s.total_findings}</strong> Findings</span>
+  `;
+}
+
+/* ══════════════════════════════════════════════════════
+   TAB SWITCHING
+   ══════════════════════════════════════════════════════ */
+document.querySelectorAll('.topnav-tab').forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    document.querySelectorAll('.topnav-tab').forEach(t=>t.classList.remove('active'));
+    document.querySelectorAll('.view').forEach(v=>{v.classList.remove('active');v.style.display='none'});
+    tab.classList.add('active');
+    const v=document.getElementById('view-'+tab.dataset.view);
+    v.classList.add('active');v.style.display='block';
+    window.scrollTo(0,0);
+  });
+});
+
+/* ══════════════════════════════════════════════════════
+   PROJECTS VIEW
+   ══════════════════════════════════════════════════════ */
+function initProjects(){
+  const s=DATA.stats;
+  document.getElementById('projectHeroStats').innerHTML=`
+    <div class="hero-stat"><div class="hero-stat-value">${s.total_projects.toLocaleString()}</div><div class="hero-stat-label">Projects</div></div>
+    <div class="hero-stat"><div class="hero-stat-value">${s.total_weeks}</div><div class="hero-stat-label">Weeks</div></div>
+    <div class="hero-stat"><div class="hero-stat-value">${s.week_range.split(' to ')[0]}</div><div class="hero-stat-label">From</div></div>
+    <div class="hero-stat"><div class="hero-stat-value">${s.week_range.split(' to ')[1]}</div><div class="hero-stat-label">To</div></div>
+    <div class="hero-stat"><div class="hero-stat-value">${DATA.domains.length}</div><div class="hero-stat-label">Domains</div></div>
+  `;
+  const df=document.getElementById('projDomain');
+  DATA.domains.forEach(d=>{const o=document.createElement('option');o.value=d;o.textContent=d.replace('_',' ');df.appendChild(o)});
+  const nf=document.getElementById('projNature');
+  DATA.natures.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=NATURE_LABELS[n]||n;nf.appendChild(o)});
+  renderProjectTimeline();
+  applyProjectFilters();
+}
+
+/* Build a week-index lookup once after data loads */
+let WEEK_INDEX=null;
+function getWeekIndex(){
+  if(!WEEK_INDEX){WEEK_INDEX={};DATA.all_weeks.forEach((w,i)=>WEEK_INDEX[w]=i)}
+  return WEEK_INDEX;
+}
+
+function applyProjectFilters(){
+  const q=document.getElementById('projSearch').value.toLowerCase().trim();
+  const domain=document.getElementById('projDomain').value;
+  const nature=document.getElementById('projNature').value;
+  const sort=document.getElementById('projSort').value;
+  const wIdx=getWeekIndex();
+
+  let filtered=DATA.projects.filter(p=>{
+    if(domain&&p.domain!==domain)return false;
+    if(nature&&p.nature!==nature)return false;
+    if(BRUSH_START!==null&&BRUSH_END!==null){
+      if(!p.weeks_active.some(w=>{const i=wIdx[w];return i!==undefined&&i>=BRUSH_START&&i<=BRUSH_END}))return false;
+    }
+    if(q){
+      const h=(p.name+' '+p.latest_summary+' '+p.domain+' '+p.nature+' '+(p.activity_keywords||[]).join(' ')+' '+p.people.map(pe=>pe.name+' '+pe.email).join(' ')).toLowerCase();
+      return h.includes(q);
+    }
+    return true;
+  });
+  switch(sort){
+    case'name':filtered.sort((a,b)=>a.name.localeCompare(b.name));break;
+    case'time-asc':filtered.sort((a,b)=>a.first_seen.localeCompare(b.first_seen));break;
+    case'time-desc':filtered.sort((a,b)=>b.first_seen.localeCompare(a.first_seen));break;
+    case'duration':filtered.sort((a,b)=>b.total_weeks-a.total_weeks);break;
+    case'people':filtered.sort((a,b)=>b.num_people-a.num_people);break;
+    case'emails':filtered.sort((a,b)=>b.num_evidence_emails-a.num_evidence_emails);break;
+  }
+  document.getElementById('projCount').textContent=`${filtered.length.toLocaleString()} of ${DATA.projects.length.toLocaleString()}`;
+  updateTimelineBrush();
+  renderProjectCards(filtered,sort);
+}
+
+/* Render the timeline only once; subsequent calls just update opacity */
+let TIMELINE_RENDERED=false;
+function renderProjectTimeline(){
+  const c=document.getElementById('projTimeline');
+  const tl=DATA.timeline;
+  const mx=Math.max(...tl.map(t=>t.total));
+  const doms=['trading','regulatory','technology','finance','operations','HR','strategy','business_outreach','other'];
+  let bars='';
+  tl.forEach((t,i)=>{
+    const h=Math.max(2,(t.total/mx)*70);
+    let stack='',cum=0;
+    doms.forEach(d=>{const v=t[d]||0;if(v>0){const dh=(v/t.total)*h;stack+=`<div style="position:absolute;bottom:${cum}px;width:100%;height:${dh}px;background:${DOMAIN_COLORS[d]};border-radius:1px"></div>`;cum+=dh}});
+    bars+=`<div class="timeline-bar" style="height:${h}px" data-idx="${i}">${stack}<div class="tip">${t.week} — ${t.total} projects</div></div>`;
+  });
+  const selLabel=BRUSH_START!==null?` · Selected: ${tl[BRUSH_START].week} → ${tl[BRUSH_END].week}`:'';
+  c.innerHTML=`<div class="timeline-overview"><h3>Activity Timeline <span>— click or drag to filter by period, double-click to reset</span></h3>
+    <div class="timeline-chart" id="projChart">${bars}</div>
+    <div class="timeline-labels"><span>${tl[0]?.week||''}</span><span id="brushLabel" style="color:var(--accent);font-weight:600">${selLabel}</span><span>${tl[tl.length-1]?.week||''}</span></div>
+    <div class="domain-legend">${Object.entries(DOMAIN_COLORS).map(([d,c])=>`<div class="legend-item" data-domain="${d}"><div class="legend-dot" style="background:${c}"></div>${d.replace('_',' ')}</div>`).join('')}</div>
+  </div>`;
+  updateTimelineBrush();
+  bindTimelineEvents();
+  TIMELINE_RENDERED=true;
+}
+
+function updateTimelineBrush(){
+  const chart=document.getElementById('projChart');
+  if(!chart)return;
+  const bars=chart.querySelectorAll('.timeline-bar');
+  bars.forEach((bar,j)=>{
+    bar.style.opacity=BRUSH_START!==null?(j>=BRUSH_START&&j<=BRUSH_END?1:.2):1;
+  });
+  const label=document.getElementById('brushLabel');
+  if(label){
+    const tl=DATA.timeline;
+    label.textContent=BRUSH_START!==null?`Selected: ${tl[BRUSH_START].week} → ${tl[BRUSH_END].week}`:'';
+  }
+}
+
+function bindTimelineEvents(){
+  const chart=document.getElementById('projChart');
+  if(!chart)return;
+  let dragging=false,startI=null,moved=false;
+
+  chart.addEventListener('mousedown',e=>{
+    const b=e.target.closest('.timeline-bar');if(!b)return;
+    e.preventDefault();
+    dragging=true;moved=false;
+    startI=+b.dataset.idx;
+  });
+
+  chart.addEventListener('mousemove',e=>{
+    if(!dragging)return;
+    const b=e.target.closest('.timeline-bar');if(!b)return;
+    moved=true;
+    const i=+b.dataset.idx;
+    BRUSH_START=Math.min(startI,i);
+    BRUSH_END=Math.max(startI,i);
+    updateTimelineBrush();
+  });
+
+  document.addEventListener('mouseup',()=>{
+    if(!dragging)return;
+    dragging=false;
+    if(!moved){
+      // Single click on a bar — select just that week
+      BRUSH_START=BRUSH_END=startI;
+    }
+    applyProjectFilters();
+  });
+
+  chart.addEventListener('dblclick',e=>{
+    e.preventDefault();
+    BRUSH_START=BRUSH_END=null;
+    applyProjectFilters();
+  });
+
+  document.querySelectorAll('.legend-item').forEach(el=>el.addEventListener('click',()=>{
+    const df=document.getElementById('projDomain');
+    df.value=df.value===el.dataset.domain?'':el.dataset.domain;
+    applyProjectFilters();
+  }));
+}
+
+function renderProjectCards(filtered,sortMode){
+  // Store filtered list for load-more pagination
+  PROJ_FILTERED=filtered;
+  PROJ_SHOWN=0;
+  document.getElementById('projContent').innerHTML='';
+  loadMoreProjects();
+}
+
+let PROJ_FILTERED=[];
+let PROJ_SHOWN=0;
+const PROJ_PAGE=500;
+
+function loadMoreProjects(){
+  const c=document.getElementById('projContent');
+  const oldBtn=c.querySelector('.load-more-btn');
+  if(oldBtn)oldBtn.remove();
+  const show=PROJ_FILTERED.slice(PROJ_SHOWN,PROJ_SHOWN+PROJ_PAGE);
+  let html='<div class="card-grid">';
+  html+=show.map(p=>{
+    const col=DOMAIN_COLORS[p.domain]||'#7f8c8d';
+    return`<div class="project-card" data-id="${p.id}" style="--cc:${col}"><div style="position:absolute;top:0;left:0;width:4px;height:100%;background:${col}"></div>
+      <div class="card-header"><div class="card-title">${esc(p.name)}</div><span class="badge badge-domain" style="background:${col}">${p.domain.replace('_',' ')}</span></div>
+      <div class="card-meta"><span>${NATURE_LABELS[p.nature]||p.nature}</span><span>${p.first_seen}${p.total_weeks>1?' → '+p.last_seen:''}</span><span>${p.total_weeks}w</span><span>${p.num_people} people</span><span>${p.num_evidence_emails} emails</span></div>
+    </div>`}).join('');
+  html+='</div>';
+  PROJ_SHOWN+=show.length;
+  if(PROJ_SHOWN<PROJ_FILTERED.length){
+    html+=`<div class="load-more-btn" style="text-align:center;padding:1.5rem"><button onclick="loadMoreProjects()" style="background:var(--accent);color:#fff;border:none;padding:.7rem 2rem;border-radius:6px;cursor:pointer;font-size:.9rem;font-weight:600;transition:opacity .2s" onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">Load More Projects (${(PROJ_FILTERED.length-PROJ_SHOWN).toLocaleString()} remaining)</button></div>`;
+  }
+  c.insertAdjacentHTML('beforeend',html);
+  c.querySelectorAll('.project-card:not([data-bound])').forEach(card=>{card.dataset.bound='1';card.addEventListener('click',()=>openProjectModal(card.dataset.id))});
+}
+
+document.getElementById('projSearch').addEventListener('input',debounce(applyProjectFilters,200));
+document.getElementById('projDomain').addEventListener('change',applyProjectFilters);
+document.getElementById('projNature').addEventListener('change',applyProjectFilters);
+document.getElementById('projSort').addEventListener('change',applyProjectFilters);
+
+/* ══════════════════════════════════════════════════════
+   PEOPLE VIEW
+   ══════════════════════════════════════════════════════ */
+function initPeople(){
+  const pp=DATA.people_profiles;
+  const allDepts=new Set(pp.flatMap(p=>p.departments));
+  const senCounts={};pp.forEach(p=>{const s=p.seniority||'unknown';senCounts[s]=(senCounts[s]||0)+1});
+  const topSen=Object.entries(senCounts).sort((a,b)=>b[1]-a[1]).filter(([k])=>k!=='unknown').slice(0,3).map(([k,v])=>`${v} ${k}`).join(', ');
+  document.getElementById('peopleHeroStats').innerHTML=`
+    <div class="hero-stat"><div class="hero-stat-value">${pp.length}</div><div class="hero-stat-label">Individuals</div></div>
+    <div class="hero-stat"><div class="hero-stat-value">${pp.reduce((a,p)=>a+p.num_projects,0).toLocaleString()}</div><div class="hero-stat-label">Total Assignments</div></div>
+    <div class="hero-stat"><div class="hero-stat-value">${allDepts.size}</div><div class="hero-stat-label">Departments</div></div>
+    <div class="hero-stat"><div class="hero-stat-value" style="font-size:1rem">${topSen}</div><div class="hero-stat-label">Seniority Mix</div></div>
+  `;
+  const sf=document.getElementById('pplSeniority');
+  const sens=new Set(pp.map(p=>p.seniority).filter(s=>s&&s!=='unknown'));
+  sens.forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s;sf.appendChild(o)});
+  applyPeopleFilters();
+}
+
+function applyPeopleFilters(){
+  const q=document.getElementById('pplSearch').value.toLowerCase().trim();
+  const sen=document.getElementById('pplSeniority').value;
+  const sort=document.getElementById('pplSort').value;
+  let filtered=DATA.people_profiles.filter(p=>{
+    if(sen&&p.seniority!==sen)return false;
+    if(q){const h=(p.name+' '+p.email+' '+p.departments.join(' ')+' '+p.titles.join(' ')+' '+(p.summary||'')).toLowerCase();return h.includes(q)}
+    return true;
+  });
+  switch(sort){
+    case'projects':filtered.sort((a,b)=>b.num_projects-a.num_projects);break;
+    case'weeks':filtered.sort((a,b)=>b.num_weeks_active-a.num_weeks_active);break;
+    case'name':filtered.sort((a,b)=>a.name.localeCompare(b.name));break;
+  }
+  document.getElementById('pplCount').textContent=`${filtered.length} of ${DATA.people_profiles.length}`;
+  renderPeopleCards(filtered);
+}
+
+function renderPeopleCards(people){
+  const c=document.getElementById('pplContent');
+  c.innerHTML=`<div class="card-grid" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">${people.map(p=>{
+    const col=avatarColor(p.name);
+    const senCol=SENIORITY_COLORS[p.seniority]||'#7f8c8d';
+    const titleStr=p.titles&&p.titles.length?p.titles[0]:'';
+    return`<div class="person-card" data-email="${esc(p.email)}">
+      ${p.seniority&&p.seniority!=='unknown'?`<span class="seniority-badge" style="background:${senCol}20;color:${senCol}">${p.seniority}</span>`:''}
+      <div class="person-card-top">
+        <div class="person-avatar" style="background:${col}">${initials(p.name)}</div>
+        <div class="person-card-info">
+          <div class="person-name">${esc(p.name)}</div>
+          ${titleStr?`<div class="person-title">${esc(titleStr)}</div>`:''}
+          <div class="person-email">${esc(p.email)}</div>
+        </div>
+      </div>
+      ${p.departments.length?`<div class="person-dept">${p.departments.map(esc).join(' · ')}</div>`:''}
+      ${p.summary?`<div class="person-summary">${esc(p.summary)}</div>`:''}
+      <div class="person-stats">
+        <div class="person-stat"><div class="person-stat-val">${p.num_projects}</div><div class="person-stat-lbl">Projects</div></div>
+        <div class="person-stat"><div class="person-stat-val">${p.num_weeks_active}</div><div class="person-stat-lbl">Weeks Active</div></div>
+        ${p.total_emails?`<div class="person-stat"><div class="person-stat-val">${p.total_emails.toLocaleString()}</div><div class="person-stat-lbl">Emails</div></div>`:''}
+      </div>
+    </div>`}).join('')}</div>`;
+  c.querySelectorAll('.person-card').forEach(card=>card.addEventListener('click',()=>openPersonModal(card.dataset.email)));
+}
+
+document.getElementById('pplSearch').addEventListener('input',debounce(applyPeopleFilters,200));
+document.getElementById('pplSeniority').addEventListener('change',applyPeopleFilters);
+document.getElementById('pplSort').addEventListener('change',applyPeopleFilters);
+
+/* ══════════════════════════════════════════════════════
+   FINDINGS VIEW
+   ══════════════════════════════════════════════════════ */
+function initFindings(){
+  const ff=DATA.findings;
+  const meta=DATA.findings_meta||{};
+  // Edition date range
+  const weeks=ff.map(f=>f.week_id).filter(Boolean).sort();
+  if(weeks.length)document.getElementById('findingsEdition').textContent=`${weeks[0]} through ${weeks[weeks.length-1]}`;
+  document.getElementById('findingsHeroStats').innerHTML=`
+    <span><strong>${ff.length}</strong> Stories</span>
+    <span><strong>${meta.total_weeks||'—'}</strong> Weeks Analyzed</span>
+    <span><strong>${(meta.categories||[]).length}</strong> Sections</span>
+    <span>Avg Excitement: <strong>${(ff.reduce((a,f)=>a+f.excitement,0)/ff.length).toFixed(1)}</strong>/10</span>
+  `;
+  const cf=document.getElementById('findCategory');
+  (meta.categories||[]).forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;cf.appendChild(o)});
+  applyFindingsFilters();
+}
+
+function applyFindingsFilters(){
+  const q=document.getElementById('findSearch').value.toLowerCase().trim();
+  const cat=document.getElementById('findCategory').value;
+  const minEx=parseInt(document.getElementById('findExcitement').value)||0;
+  const sort=document.getElementById('findSort').value;
+  let filtered=DATA.findings.filter(f=>{
+    if(cat&&f.category!==cat)return false;
+    if(f.excitement<minEx)return false;
+    if(q){const h=(f.title+' '+f.description+' '+f.why_interesting+' '+f.category).toLowerCase();return h.includes(q)}
+    return true;
+  });
+  switch(sort){
+    case'excitement':filtered.sort((a,b)=>b.excitement-a.excitement||a.week_id.localeCompare(b.week_id));break;
+    case'time-asc':filtered.sort((a,b)=>a.week_id.localeCompare(b.week_id));break;
+    case'time-desc':filtered.sort((a,b)=>b.week_id.localeCompare(a.week_id));break;
+  }
+  document.getElementById('findCount').textContent=`${filtered.length} of ${DATA.findings.length}`;
+  renderFindingsCards(filtered);
+}
+
+function renderFindingsCards(findings){
+  const c=document.getElementById('findContent');
+  if(!findings.length){c.innerHTML='<div style="text-align:center;padding:3rem;color:var(--fg3)">No stories match your criteria.</div>';return}
+
+  // Lead stories (top 2)
+  const leads=findings.slice(0,2);
+  const rest=findings.slice(2);
+
+  function leadHtml(f){
+    const col=CAT_COLORS[f.category]||'#7f8c8d';
+    return`<div class="lead-story" data-id="${f.id}">
+      <div class="lead-headline">${esc(f.title)}</div>
+      <div class="lead-byline"><span class="cat-dot" style="width:8px;height:8px;border-radius:50%;background:${col};display:inline-block"></span><span class="cat-label">${f.category.toUpperCase()}</span><span>${f.week_id}</span><span class="lead-excitement">${stars(f.excitement)}</span></div>
+      <div class="lead-body">${esc(f.description)}</div>
+    </div>`}
+
+  // Group remaining by category for newspaper sections
+  const byCat=new Map();
+  rest.forEach(f=>{if(!byCat.has(f.category))byCat.set(f.category,[]);byCat.get(f.category).push(f)});
+
+  // Distribute into 3 columns evenly
+  const allArticles=[...rest];
+  const col1=[],col2=[],col3=[];
+  allArticles.forEach((f,i)=>{[col1,col2,col3][i%3].push(f)});
+
+  function articleHtml(f){
+    const col=CAT_COLORS[f.category]||'#7f8c8d';
+    return`<div class="news-article" data-id="${f.id}">
+      <div class="news-headline">${esc(f.title)}</div>
+      <div class="news-byline"><span class="cat-dot" style="background:${col}"></span>${f.category} · ${f.week_id}</div>
+      <div class="news-excerpt">${esc(f.description)}</div>
+      <div class="news-excitement">${'★'.repeat(Math.min(f.excitement,10))}${'☆'.repeat(Math.max(0,10-f.excitement))} ${f.excitement}/10</div>
+    </div>`}
+
+  let html=`<div class="newspaper-layout">
+    <div class="newspaper-lead">
+      ${leadHtml(leads[0])}
+      <div class="lead-divider"></div>
+      ${leads[1]?leadHtml(leads[1]):'<div></div>'}
+    </div>
+    <div class="section-divider"><span>More from the Archive</span></div>
+    <div class="newspaper-columns">
+      <div class="newspaper-col">${col1.map(articleHtml).join('')}</div>
+      <div class="newspaper-col">${col2.map(articleHtml).join('')}</div>
+      <div class="newspaper-col">${col3.map(articleHtml).join('')}</div>
+    </div>
+  </div>`;
+
+  c.innerHTML=html;
+  // Click handlers
+  c.querySelectorAll('[data-id]').forEach(el=>el.addEventListener('click',()=>openFindingModal(el.dataset.id)));
+}
+
+document.getElementById('findSearch').addEventListener('input',debounce(applyFindingsFilters,200));
+document.getElementById('findCategory').addEventListener('change',applyFindingsFilters);
+document.getElementById('findExcitement').addEventListener('change',applyFindingsFilters);
+document.getElementById('findSort').addEventListener('change',applyFindingsFilters);
+
+/* ══════════════════════════════════════════════════════
+   MODALS
+   ══════════════════════════════════════════════════════ */
+function openModal(accentColor,bodyHtml){
+  document.getElementById('modalAccent').style.background=`linear-gradient(90deg,${accentColor},${accentColor}88)`;
+  document.getElementById('modalBody').innerHTML=bodyHtml;
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+  document.querySelector('.modal').scrollTop=0;
+}
+function closeModal(){document.getElementById('modalOverlay').classList.remove('open');document.body.style.overflow=''}
+document.getElementById('modalOverlay').addEventListener('click',e=>{if(e.target===e.currentTarget)closeModal()});
+document.getElementById('modalClose').addEventListener('click',closeModal);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+/* ── Project Modal ──────────────────────────────── */
+async function openProjectModal(pid){
+  const p=DATA.projects.find(x=>x.id===pid);if(!p)return;
+  const col=DOMAIN_COLORS[p.domain]||'#7f8c8d';
+  let html=`<h2>${esc(p.name)}</h2>
+    <div class="modal-badges"><span class="badge badge-domain" style="background:${col}">${p.domain.replace('_',' ')}</span><span class="badge badge-nature">${NATURE_LABELS[p.nature]||p.nature}</span><span class="badge badge-nature">${p.latest_status}</span></div>
+    <div class="modal-section"><h3>Details</h3><dl class="modal-kv"><dt>Active Period</dt><dd>${p.first_seen} → ${p.last_seen} (${p.total_weeks} week${p.total_weeks>1?'s':''})</dd><dt>Evidence Emails</dt><dd>${p.num_evidence_emails}</dd></dl></div>
+    <div class="modal-section"><h3>People Involved (${p.num_people})</h3><div class="people-list" id="peopleList">
+      ${p.people.slice(0,20).map(pe=>`<div class="person-chip"><strong>${esc(pe.name)}</strong>${pe.roles.filter(r=>r!=='unknown').length?`<span class="person-role">${pe.roles.join(', ')}</span>`:''}</div>`).join('')}
+      ${p.num_people>20?`<button class="person-chip" style="cursor:pointer;background:var(--accent);color:#fff;border:none;font-weight:600" onclick="expandPeople('${p.id}')">+ ${p.num_people-20} more...</button>`:''}
+    </div></div>
+    ${p.activity_keywords&&p.activity_keywords.length?`<div class="modal-section"><h3>Keywords</h3><div class="keywords">${p.activity_keywords.map(k=>`<span class="keyword">${esc(k)}</span>`).join('')}</div></div>`:''}
+    <div class="modal-section" id="weeklyTimeline"><h3>Weekly Timeline</h3><div style="color:var(--fg3);font-size:.78rem">Loading...</div></div>`;
+  openModal(col,html);
+  loadWeeklyDetail(pid);
+}
+function expandPeople(pid){
+  const p=DATA.projects.find(x=>x.id===pid);if(!p)return;
+  document.getElementById('peopleList').innerHTML=p.people.map(pe=>`<div class="person-chip"><strong>${esc(pe.name)}</strong>${pe.roles.filter(r=>r!=='unknown').length?`<span class="person-role">${pe.roles.join(', ')}</span>`:''}</div>`).join('');
+}
+async function loadWeeklyDetail(pid){
+  if(!DETAIL_CACHE._all){try{DETAIL_CACHE._all=await(await fetch('data_detail.json')).json()}catch(e){DETAIL_CACHE._all={}}}
+  const snaps=DETAIL_CACHE._all[pid]||[];
+  const c=document.getElementById('weeklyTimeline');
+  if(!snaps.length){c.innerHTML='<h3>Weekly Timeline</h3><div style="color:var(--fg3);font-size:.78rem">No weekly data.</div>';return}
+  const sorted=[...snaps].sort((a,b)=>a.week_id.localeCompare(b.week_id));
+  c.innerHTML=`<h3>Weekly Timeline (${sorted.length} week${sorted.length>1?'s':''})</h3><div class="week-timeline">${sorted.map(s=>
+    `<div class="week-entry"><div class="week-entry-header">${s.week_id} · ${s.progress_status} · ${s.num_evidence_emails} email${s.num_evidence_emails>1?'s':''}</div>
+    <div class="week-entry-summary">${esc(s.summary)}</div>
+    ${s.key_activities&&s.key_activities.length?`<div class="week-entry-activities">${s.key_activities.map(a=>'→ '+esc(a)).join(' &nbsp;')}</div>`:''}</div>`).join('')}</div>`;
+}
+
+/* ── Person Modal ───────────────────────────────── */
+function openPersonModal(email){
+  const p=DATA.people_profiles.find(x=>x.email===email);if(!p)return;
+  const col=avatarColor(p.name);
+  const senCol=SENIORITY_COLORS[p.seniority]||'#7f8c8d';
+
+  // Use top_projects if available, filter out over-merged mega-projects (>20 weeks, >200 people)
+  const isMegaProject=(pid)=>{const proj=DATA.projects.find(x=>x.id===pid);return proj&&proj.total_weeks>20&&proj.num_people>200};
+  let projDisplay=[];
+  if(p.top_projects&&p.top_projects.length){
+    projDisplay=p.top_projects.filter(pr=>!isMegaProject(pr.project_id)).map(pr=>{
+      const proj=DATA.projects.find(x=>x.id===pr.project_id);
+      return{id:pr.project_id,name:pr.project_name,domain:proj?proj.domain:'other',roles:pr.roles||[],numWeeks:pr.num_weeks||0}
+    });
+  }else{
+    projDisplay=p.project_ids.filter(pid=>!isMegaProject(pid)).slice(0,30).map(pid=>{const proj=DATA.projects.find(x=>x.id===pid);return{id:pid,name:proj?proj.name:pid,domain:proj?proj.domain:'other',roles:[],numWeeks:0}});
+  }
+
+  let html=`<div class="person-modal-header">
+      <div class="person-modal-avatar" style="background:${col}">${initials(p.name)}</div>
+      <div><h2>${esc(p.name)}</h2><div style="color:var(--fg3);font-size:.85rem">${esc(p.email)}</div></div>
+    </div>
+    <div class="modal-badges">
+      ${p.seniority&&p.seniority!=='unknown'?`<span class="badge" style="background:${senCol}20;color:${senCol}">${p.seniority}</span>`:''}
+      ${p.titles.map(t=>`<span class="badge badge-nature">${esc(t)}</span>`).join('')}
+      ${p.departments.map(d=>`<span class="badge badge-nature">${esc(d)}</span>`).join('')}
+    </div>
+    ${p.summary?`<div class="modal-section"><h3>Summary</h3><div class="modal-summary">${esc(p.summary)}</div></div>`:''}
+    <div class="modal-section"><h3>Overview</h3><dl class="modal-kv">
+      <dt>Location</dt><dd>${p.location&&p.location!=='unknown'?esc(p.location):'—'}</dd>
+      <dt>Active Period</dt><dd>${p.weeks_active.length?p.weeks_active[0]+' → '+p.weeks_active[p.weeks_active.length-1]:'—'} (${p.num_weeks_active} weeks)</dd>
+      <dt>Total Projects</dt><dd>${p.num_projects}</dd>
+      ${p.total_emails?`<dt>Total Emails</dt><dd>${p.total_emails.toLocaleString()}</dd>`:''}
+    </dl></div>
+    ${p.expertise_areas&&p.expertise_areas.length?`<div class="modal-section"><h3>Expertise Areas</h3><div class="keywords">${p.expertise_areas.map(e=>'<span class="keyword">'+esc(e)+'</span>').join('')}</div></div>`:''}
+    ${p.key_contacts&&p.key_contacts.length?`<div class="modal-section"><h3>Key Contacts</h3><div class="people-list">${p.key_contacts.map(c=>'<div class="person-chip"><strong>'+esc(c)+'</strong></div>').join('')}</div></div>`:''}
+    <div class="modal-section"><h3>Key Projects (${projDisplay.length}${p.num_projects>projDisplay.length?' of '+p.num_projects:''})</h3>
+      <div style="display:flex;flex-direction:column;gap:.4rem">${projDisplay.map(pr=>{
+        const dc=DOMAIN_COLORS[pr.domain]||'#7f8c8d';
+        const roleStr=pr.roles.filter(r=>r!=='unknown').join(', ');
+        return`<div style="display:flex;align-items:center;gap:.5rem;padding:.3rem .5rem;border-left:3px solid ${dc};background:var(--bg);border-radius:0 var(--radius) var(--radius) 0;cursor:pointer" onclick="closeModal();setTimeout(()=>{document.querySelector('.topnav-tab[data-view=projects]').click();document.getElementById('projSearch').value='${pr.name.replace(/'/g,"\\'")}';applyProjectFilters()},100)">
+          <span style="font-size:.8rem;font-weight:500;flex:1">${esc(pr.name)}</span>
+          ${roleStr?`<span style="font-size:.62rem;color:${dc};font-weight:600;text-transform:uppercase">${roleStr}</span>`:''}
+          ${pr.numWeeks?`<span style="font-size:.62rem;color:var(--fg3)">${pr.numWeeks}w</span>`:''}
+        </div>`}).join('')}
+      </div>
+    </div>
+    ${p.weeks_active.length>0?`<div class="modal-section"><h3>Activity Heatmap</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:2px">${(()=>{
+        const weeks=p.weeks_active;
+        const allW=DATA.all_weeks;
+        const activeSet=new Set(weeks);
+        const startI=allW.indexOf(weeks[0]);
+        const endI=allW.indexOf(weeks[weeks.length-1]);
+        if(startI<0||endI<0)return weeks.map(w=>'<span class="keyword">'+w+'</span>').join('');
+        return allW.slice(startI,endI+1).map(w=>{
+          const active=activeSet.has(w);
+          return'<div title="'+w+'" style="width:6px;height:6px;border-radius:1px;background:'+(active?'var(--accent)':'var(--border)')+';opacity:'+(active?1:.4)+'"></div>'
+        }).join('')
+      })()}</div>
+      <div style="display:flex;justify-content:space-between;margin-top:.2rem"><span style="font-size:.6rem;color:var(--fg3)">${p.weeks_active[0]}</span><span style="font-size:.6rem;color:var(--fg3)">${p.weeks_active[p.weeks_active.length-1]}</span></div>
+    </div>`:''}`;
+  openModal(col,html);
+}
+
+/* ── Finding Modal ──────────────────────────────── */
+function openFindingModal(fid){
+  const f=DATA.findings.find(x=>x.id===fid);if(!f)return;
+  const col=CAT_COLORS[f.category]||'#7f8c8d';
+  let html=`<h2>${esc(f.title)}</h2>
+    <div class="modal-badges"><span class="badge badge-domain" style="background:${col}">${f.category}</span><span class="badge badge-nature">${f.week_id}</span><span class="badge badge-nature">Excitement: ${f.excitement}/10</span></div>
+    <div class="modal-section"><h3>What Happened</h3><div class="modal-summary">${esc(f.description)}</div></div>
+    ${f.why_interesting?`<div class="modal-section"><h3>Why It's Interesting</h3><div class="finding-callout">${esc(f.why_interesting)}</div></div>`:''}
+    ${f.historical_context?`<div class="modal-section"><h3>Historical Context</h3><div class="finding-context">${esc(f.historical_context)}</div></div>`:''}
+    ${f.references.length?`<div class="modal-section"><h3>Email References (${f.references.length})</h3>${f.references.map(r=>
+      `<div class="email-ref"><div class="email-ref-header"><strong>${esc(r.subject||'(no subject)')}</strong><span>${esc(r.date||'')}</span><span>From: ${esc(r.from||'')}</span></div>
+      ${r.relevant_excerpt?`<div class="email-ref-excerpt">"${esc(r.relevant_excerpt)}"</div>`:''}</div>`).join('')}</div>`:''}`;
+  openModal(col,html);
+}
+
+/* ══════════════════════════════════════════════════════
+   INIT
+   ══════════════════════════════════════════════════════ */
+loadData();
+</script>
+</body>
+</html>

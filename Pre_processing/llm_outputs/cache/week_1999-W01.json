@@ -1,0 +1,328 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_deal_ormet",
+      "project_name": "Ormet Transaction",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jennifer Fraser",
+          "email_address": "jennifer.fraser@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeffrey Hodge",
+          "email_address": "jeffrey.hodge@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Drafting and reviewing the Strike Price Election Notice letter for the Ormet transaction.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting the Strike Price Election Notice letter",
+        "Reviewing the letter with involved parties"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "2143841.1075860047822.JavaMail.evans@thyme",
+        "26662595.1075859876811.JavaMail.evans@thyme",
+        "27645136.1075860047844.JavaMail.evans@thyme",
+        "32354960.1075859876834.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_brazil_tax",
+      "project_name": "Brazilian Transaction Taxes",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Don Black",
+          "email_address": "don.black@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Scott Neal",
+          "email_address": "scott.neal@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Beth Rosen",
+          "email_address": "beth.rosen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on the complexities of Brazilian transaction taxes and their implications for trading activities.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing tax implications for Brazilian trading",
+        "Discussing potential strategies for compliance"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "13004845.1075859980648.JavaMail.evans@thyme",
+        "6695596.1075859876858.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_london_meetings",
+      "project_name": "London Trading Meetings",
+      "project_domain": "trading",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Scott Sefton",
+          "email_address": "scott.sefton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning for a series of meetings in London to discuss US commodities law and trading strategies.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Scheduling meetings for discussions on US commodities law",
+        "Preparing materials for presentation"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "3589467.1075860047865.JavaMail.evans@thyme",
+        "24886497.1075859876880.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_process_improvement_sfa",
+      "project_name": "SFA Contents Requirements for Confirmations",
+      "project_domain": "finance",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Paul Simons",
+          "email_address": "paul.simons@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gail Hill",
+          "email_address": "gail.hill@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brigitta Millard",
+          "email_address": "brigitta.millard@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Paul Wallace",
+          "email_address": "paul.wallace@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Reviewing and ensuring compliance with SFA requirements for financial transaction confirmations.",
+      "progress_status": "active",
+      "key_activities": [
+        "Summarizing SFA contents requirements",
+        "Meeting to discuss compliance with confirmation templates"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "30256061.1075860086181.JavaMail.evans@thyme",
+        "11175001.1075859876927.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_jedi_ii",
+      "project_name": "JEDI II Asset Management",
+      "project_domain": "finance",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Carol St Clair",
+          "email_address": "carol.clair@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the management and transfer of assets from JEDI I to JEDI II.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing asset transfer agreements",
+        "Determining counterparty for swaps"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "2120264.1075860047999.JavaMail.evans@thyme",
+        "10300104.1075859877069.JavaMail.evans@thyme",
+        "27613482.1075860048069.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_jedi_ii",
+      "project_name": "JEDI II Counterparty Negotiation",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Carol St Clair",
+          "email_address": "carol.clair@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the appropriate counterparty for the JEDI II swap agreement.",
+      "progress_status": "active",
+      "key_activities": [
+        "Negotiating counterparty roles",
+        "Reviewing existing agreements"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "8591399.1075859877135.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_finance_cash_collateral_canada",
+      "project_name": "Cash Collateral Procedures in Canada",
+      "project_domain": "finance",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Peter Keohane",
+          "email_address": "peter.keohane@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Reviewing and revising cash collateral procedures based on legal advice.",
+      "progress_status": "active",
+      "key_activities": [
+        "Discussing legal advice with counsel",
+        "Revising ISDA forms"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "8455803.1075860048091.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_finance_uk_swap_agreements",
+      "project_name": "UK Swap Agreements Arbitration Review",
+      "project_domain": "finance",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Richard Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Paul Simons",
+          "email_address": "paul.simons@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Scott Sefton",
+          "email_address": "scott.sefton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Evaluating whether to switch from UK courts to arbitration for swap agreements.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing current practices",
+        "Consulting on arbitration usage in UK"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "13667607.1075860048113.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1999-W01",
+  "num_emails": 30
+}

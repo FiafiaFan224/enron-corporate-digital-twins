@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: enron-corporate-digital-twins
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./project_explorer
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*.json
+        name: Cache-Control
+        value: public, max-age=3600
+      - path: /index.html
+        name: Cache-Control
+        value: public, max-age=300

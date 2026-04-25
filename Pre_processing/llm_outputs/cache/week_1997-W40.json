@@ -1,0 +1,82 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_dc_meetings",
+      "project_name": "Washington DC Meetings",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Cynthia",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        },
+        {
+          "name": "Lou",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Meetings scheduled in Washington DC with various senators and stakeholders.",
+      "progress_status": "active",
+      "key_activities": [
+        "Schedule meetings with senators",
+        "Coordinate travel logistics"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "11925164.1075848071740.JavaMail.evans@thyme",
+        "3219739.1075846142252.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_weekly_meeting",
+      "project_name": "Weekly Retail Meeting",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Anderson",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        },
+        {
+          "name": "Brad Petzold",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Conducting the weekly retail meeting to discuss ongoing operations.",
+      "progress_status": "active",
+      "key_activities": [
+        "Discuss retail strategies",
+        "Review operational performance"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "5619347.1075848071763.JavaMail.evans@thyme",
+        "24422144.1075846142274.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W40",
+  "num_emails": 14
+}

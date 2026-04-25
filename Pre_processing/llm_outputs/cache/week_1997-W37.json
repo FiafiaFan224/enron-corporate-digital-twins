@@ -1,0 +1,78 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_meeting_budget",
+      "project_name": "EES Budget Meeting",
+      "project_domain": "finance",
+      "project_nature": "event",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning and holding meetings related to the EES budget.",
+      "progress_status": "active",
+      "key_activities": [
+        "Schedule EES budget meetings",
+        "Prepare for discussions on budget allocations"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "30052625.1075848071405.JavaMail.evans@thyme",
+        "4898418.1075846141917.JavaMail.evans@thyme",
+        "3648563.1075846141870.JavaMail.evans@thyme",
+        "22723210.1075848071359.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_meetings",
+      "project_name": "Congressional Meetings",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Cynthia",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        },
+        {
+          "name": "Jim",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        },
+        {
+          "name": "Rick",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Meetings scheduled with congressional representatives.",
+      "progress_status": "active",
+      "key_activities": [
+        "Meet with Dan Albert in Senator Bingaman's office",
+        "Meet with Representative Pallone"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "26001631.1075848071381.JavaMail.evans@thyme",
+        "17465286.1075846141892.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W37",
+  "num_emails": 10
+}

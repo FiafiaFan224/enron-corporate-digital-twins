@@ -1,0 +1,5730 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_event_department_meeting",
+      "project_name": "Department Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Schroeder",
+          "email_address": "mark.schroeder@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Pinnamaneni Krishnarao",
+          "email_address": "pinnamaneni.krishnarao@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shirley Crenshaw",
+          "email_address": "shirley.crenshaw@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kevin Moore",
+          "email_address": "kevin.moore@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Veronica Valdez",
+          "email_address": "veronica.valdez@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Vladimir Gorny",
+          "email_address": "vladimir.gorny@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tanya Tamarchenko",
+          "email_address": "tanya.tamarchenko@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jonathan Le",
+          "email_address": "jonathan.le@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Grant Masson",
+          "email_address": "grant.masson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dennis Benevides",
+          "email_address": "dennis.benevides@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ronnie Chahal",
+          "email_address": "ronnie.chahal@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "James D Steffes",
+          "email_address": "james.steffes@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rod Nelson",
+          "email_address": "rod.nelson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Carol Clair",
+          "email_address": "carol.clair@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Yvette G Connevey",
+          "email_address": "yvette.connevey@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steve Venturatos",
+          "email_address": "steve.venturatos@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mary M Smith",
+          "email_address": "mary.smith@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Rita Wynne",
+          "email_address": "rita.wynne@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Lisa Csikos",
+          "email_address": "lisa.csikos@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Daren J Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Pat Clynes",
+          "email_address": "pat.clynes@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Lisa B Cousino",
+          "email_address": "lisa.cousino@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Susan Scott",
+          "email_address": "susan.scott@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Thu Nguyen",
+          "email_address": "thu.nguyen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lynn Aven",
+          "email_address": "lynn.aven@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steve Young",
+          "email_address": "steve.young@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick Buy",
+          "email_address": "rick.buy@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Hardy",
+          "email_address": "david.hardy@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shari Stack",
+          "email_address": "shari.stack@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Vince J Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Clayton Vernon",
+          "email_address": "clayton.vernon@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Vasant Shanbhogue",
+          "email_address": "vasant.shanbhogue@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jennifer Rudolph",
+          "email_address": "jennifer.rudolph@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Randall Martin",
+          "email_address": "randall.martin@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bradley Stewart",
+          "email_address": "bradley.stewart@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "George Hope",
+          "email_address": "george.hope@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mike McConnell",
+          "email_address": "mike.mcconnell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sally Beck",
+          "email_address": "sally.beck@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bob Klein",
+          "email_address": "bob.klein@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Yvette Connevey",
+          "email_address": "yvette.connevey@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Heather Choate",
+          "email_address": "heather.choate@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Pamela Chambers",
+          "email_address": "pamela.chambers@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Eric Bass",
+          "email_address": "eric.bass@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kyle Lilly",
+          "email_address": "kyle.lilly@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joanie Ngo",
+          "email_address": "joanie.ngo@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Howard Camp",
+          "email_address": "howard.camp@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "George Grant",
+          "email_address": "george.grant@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Meyers",
+          "email_address": "julie.meyers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ami Chokshi",
+          "email_address": "ami.chokshi@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kristen Hanson",
+          "email_address": "kristen.hanson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Janet Wallis",
+          "email_address": "janet.wallis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shelley Corman",
+          "email_address": "shelley.corman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "James Steffes",
+          "email_address": "james.steffes@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Marcia Linton",
+          "email_address": "marcia.linton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daniel Allegretti",
+          "email_address": "daniel.allegretti@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shannon Rodgers",
+          "email_address": "shannon.rodgers@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Charlene Jackson",
+          "email_address": "charlene.jackson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Celeste Roberts",
+          "email_address": "celeste.roberts@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ginger Gamble",
+          "email_address": "ginger.gamble@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shelly Jones",
+          "email_address": "shelly.jones@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lynn Dunphy",
+          "email_address": "lynn.dunphy@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sarah Davis",
+          "email_address": "sarah.davis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Molly Magee",
+          "email_address": "molly.magee@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Benjamin Rogers",
+          "email_address": "benjamin.rogers@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Scot Chambers",
+          "email_address": "scot.chambers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Clement Lau",
+          "email_address": "clement.lau@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Russ Porter",
+          "email_address": "russ.porter@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "George McCormick",
+          "email_address": "george.mccormick@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Judy Hernandez",
+          "email_address": "judy.hernandez@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Leslie Smith",
+          "email_address": "leslie.smith@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dora Thurmond",
+          "email_address": "dora_thurmond@uniteddc.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Suhernan",
+          "email_address": "suhernan@llgm.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Randall Gay",
+          "email_address": "randall.gay@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Robert Superty",
+          "email_address": "robert.superty@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Alex Saldana",
+          "email_address": "alex.saldana@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gary Stadler",
+          "email_address": "gary.stadler@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Chris Abel",
+          "email_address": "chris.abel@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Tobin Carlson",
+          "email_address": "tobin.carlson@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Mary Smith",
+          "email_address": "mary.smith@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kim Melodick",
+          "email_address": "kim.melodick@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Alexus Rhone",
+          "email_address": "alexus.rhone@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Hal Elrod",
+          "email_address": "hal.elrod@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "Dave McMullan",
+          "email_address": "dave.mcmullan@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Anita Luong",
+          "email_address": "anita.luong@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Fred Boas",
+          "email_address": "fred.boas@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jackie Young",
+          "email_address": "jackie.young@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lauri Allen",
+          "email_address": "lauri.allen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Clem Cernosek",
+          "email_address": "clem.cernosek@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Edward Kao",
+          "email_address": "ekao@uh.edu",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Dasovich",
+          "email_address": "jeff.dasovich@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Edgard Capdevielle",
+          "email_address": "edgard@alumni.haas.org",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Scott Govenar",
+          "email_address": "sgovenar@govadv.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bruno Gaillard",
+          "email_address": "bruno.gaillard@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Lavorato",
+          "email_address": "john.lavorato@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rob Milnthorp",
+          "email_address": "rob.milnthorp@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kyle Kitagawa",
+          "email_address": "kyle.kitagawa@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding an MBA student's project on deregulation of power markets and potential collaboration.",
+      "progress_status": "active",
+      "key_activities": [
+        "Phone meeting scheduled to discuss project details",
+        "Review of student's CV and project proposal"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "10198205.1075856775973.JavaMail.evans@thyme",
+        "23556471.1075856800404.JavaMail.evans@thyme",
+        "28404139.1075857002413.JavaMail.evans@thyme",
+        "5550742.1075856800617.JavaMail.evans@thyme",
+        "12994369.1075856775923.JavaMail.evans@thyme",
+        "12153092.1075856800759.JavaMail.evans@thyme",
+        "12958193.1075856775621.JavaMail.evans@thyme",
+        "2854452.1075844538136.JavaMail.evans@thyme",
+        "33547936.1075844339220.JavaMail.evans@thyme",
+        "12544511.1075854051291.JavaMail.evans@thyme",
+        "18385522.1075854031255.JavaMail.evans@thyme",
+        "22982508.1075846683667.JavaMail.evans@thyme",
+        "19182529.1075846722140.JavaMail.evans@thyme",
+        "8096472.1075846739661.JavaMail.evans@thyme",
+        "7735204.1075846657975.JavaMail.evans@thyme",
+        "929429.1075854051446.JavaMail.evans@thyme",
+        "23710175.1075854031116.JavaMail.evans@thyme",
+        "18112834.1075854051467.JavaMail.evans@thyme",
+        "5071210.1075854160168.JavaMail.evans@thyme",
+        "23490339.1075854172693.JavaMail.evans@thyme",
+        "22755335.1075844538296.JavaMail.evans@thyme",
+        "26703791.1075844339455.JavaMail.evans@thyme",
+        "31356267.1075858303966.JavaMail.evans@thyme",
+        "22876149.1075858301988.JavaMail.evans@thyme",
+        "29060321.1075844538318.JavaMail.evans@thyme",
+        "20093586.1075844339477.JavaMail.evans@thyme",
+        "27739242.1075856801070.JavaMail.evans@thyme",
+        "79928.1075856945145.JavaMail.evans@thyme",
+        "7019909.1075857002014.JavaMail.evans@thyme",
+        "12215123.1075856775112.JavaMail.evans@thyme",
+        "8167292.1075856801094.JavaMail.evans@thyme",
+        "30580439.1075856775087.JavaMail.evans@thyme",
+        "23733796.1075846768371.JavaMail.evans@thyme",
+        "39889.1075846790345.JavaMail.evans@thyme",
+        "26181918.1075846765718.JavaMail.evans@thyme",
+        "4402128.1075855822904.JavaMail.evans@thyme",
+        "24392681.1075855809751.JavaMail.evans@thyme",
+        "22316022.1075855894947.JavaMail.evans@thyme",
+        "28239863.1075854051732.JavaMail.evans@thyme",
+        "27791482.1075854030820.JavaMail.evans@thyme",
+        "33496443.1075854051754.JavaMail.evans@thyme",
+        "1447996.1075854160059.JavaMail.evans@thyme",
+        "33283886.1075854030753.JavaMail.evans@thyme",
+        "4384734.1075854115506.JavaMail.evans@thyme",
+        "24220774.1075842494519.JavaMail.evans@thyme",
+        "20648436.1075848075822.JavaMail.evans@thyme",
+        "27902788.1075846393042.JavaMail.evans@thyme",
+        "12606482.1075850995690.JavaMail.evans@thyme",
+        "24665412.1075846146818.JavaMail.evans@thyme",
+        "31158904.1075855822950.JavaMail.evans@thyme",
+        "27176220.1075855882453.JavaMail.evans@thyme",
+        "17471645.1075855809705.JavaMail.evans@thyme",
+        "32670444.1075857243449.JavaMail.evans@thyme",
+        "7016248.1075857262422.JavaMail.evans@thyme",
+        "177366.1075857170434.JavaMail.evans@thyme",
+        "816746.1075855523443.JavaMail.evans@thyme",
+        "32244446.1075855567116.JavaMail.evans@thyme",
+        "29135929.1075855573559.JavaMail.evans@thyme",
+        "3300996.1075855523464.JavaMail.evans@thyme",
+        "20235997.1075855567093.JavaMail.evans@thyme",
+        "28025453.1075855567071.JavaMail.evans@thyme",
+        "5156742.1075855573515.JavaMail.evans@thyme",
+        "18863963.1075855521885.JavaMail.evans@thyme",
+        "8666876.1075855523513.JavaMail.evans@thyme",
+        "15735735.1075855567046.JavaMail.evans@thyme",
+        "23550498.1075855573490.JavaMail.evans@thyme",
+        "19632271.1075855521860.JavaMail.evans@thyme",
+        "4404879.1075855523537.JavaMail.evans@thyme",
+        "7683298.1075855567021.JavaMail.evans@thyme",
+        "23453767.1075855573466.JavaMail.evans@thyme",
+        "9809965.1075854051686.JavaMail.evans@thyme",
+        "29376690.1075854159994.JavaMail.evans@thyme",
+        "28070315.1075854172518.JavaMail.evans@thyme",
+        "6192342.1075854030044.JavaMail.evans@thyme",
+        "11727021.1075855523561.JavaMail.evans@thyme",
+        "19517335.1075855523607.JavaMail.evans@thyme",
+        "33406430.1075855566949.JavaMail.evans@thyme",
+        "24239199.1075854052398.JavaMail.evans@thyme",
+        "19019985.1075854159971.JavaMail.evans@thyme",
+        "31578309.1075854030022.JavaMail.evans@thyme",
+        "5651934.1075855739236.JavaMail.evans@thyme",
+        "18128316.1075855745864.JavaMail.evans@thyme",
+        "14913150.1075855749801.JavaMail.evans@thyme",
+        "25251180.1075855738039.JavaMail.evans@thyme",
+        "32382938.1075846768394.JavaMail.evans@thyme",
+        "9518227.1075846789127.JavaMail.evans@thyme",
+        "3436007.1075854052688.JavaMail.evans@thyme",
+        "20728890.1075854029815.JavaMail.evans@thyme",
+        "22134754.1075855823288.JavaMail.evans@thyme",
+        "22631443.1075855882430.JavaMail.evans@thyme",
+        "18665085.1075855809342.JavaMail.evans@thyme",
+        "13082387.1075854052820.JavaMail.evans@thyme",
+        "14701252.1075854113873.JavaMail.evans@thyme",
+        "3147752.1075854029701.JavaMail.evans@thyme",
+        "20111479.1075854052934.JavaMail.evans@thyme",
+        "17593111.1075854029606.JavaMail.evans@thyme",
+        "5765082.1075854029629.JavaMail.evans@thyme",
+        "31893222.1075854123121.JavaMail.evans@thyme",
+        "4148965.1075854053023.JavaMail.evans@thyme",
+        "30816393.1075854029537.JavaMail.evans@thyme",
+        "18866942.1075856801702.JavaMail.evans@thyme",
+        "8327471.1075856944782.JavaMail.evans@thyme",
+        "5411573.1075843088559.JavaMail.evans@thyme",
+        "26862510.1075842940746.JavaMail.evans@thyme",
+        "31412117.1075843082046.JavaMail.evans@thyme",
+        "31167782.1075842940813.JavaMail.evans@thyme",
+        "29789542.1075857722998.JavaMail.evans@thyme",
+        "8404619.1075845550815.JavaMail.evans@thyme",
+        "7168511.1075857723019.JavaMail.evans@thyme",
+        "25829936.1075845550837.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_weather_derivatives",
+      "project_name": "Weather Derivatives",
+      "project_domain": "trading",
+      "project_nature": "risk_mitigation",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jason Sokolov",
+          "email_address": "jason.sokolov@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shirley Crenshaw",
+          "email_address": "shirley.crenshaw@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mike Roberts",
+          "email_address": "mike.roberts@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joan Veselack",
+          "email_address": "joan.veselack@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joann Collins",
+          "email_address": "joann.collins@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Robert Allwein",
+          "email_address": "robert.allwein@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Victor Lamadrid",
+          "email_address": "victor.lamadrid@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Benjamin Rogers",
+          "email_address": "benjamin.rogers@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Doug Sewell",
+          "email_address": "doug.sewell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tanya Tamarchenko",
+          "email_address": "tanya.tamarchenko@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Grant Masson",
+          "email_address": "grant.masson@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Kevin Kindall",
+          "email_address": "kevin.kindall@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bob Shults",
+          "email_address": "bob.shults@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sheri Thomas",
+          "email_address": "sheri.thomas@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Beverly Beaty",
+          "email_address": "beverly.beaty@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Anita Patton",
+          "email_address": "anita.patton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brian Perron",
+          "email_address": "bperron@columbiaenergy.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Clement Lau",
+          "email_address": "clement.lau@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Yvette Connevey",
+          "email_address": "yvette.connevey@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steve Venturatos",
+          "email_address": "steve.venturatos@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Smith",
+          "email_address": "mary.smith@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lisa Csikos",
+          "email_address": "lisa.csikos@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rita Wynne",
+          "email_address": "rita.wynne@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Pat Clynes",
+          "email_address": "pat.clynes@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Larry W. Bass",
+          "email_address": "lwbthemarine@bigplanet.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daphne Co",
+          "email_address": "daphneco64@aol.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Eric Bass",
+          "email_address": "eric.bass@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Randall Gay",
+          "email_address": "randall.gay@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Robert Superty",
+          "email_address": "robert.superty@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Heather Choate",
+          "email_address": "heather.choate@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shari Stack",
+          "email_address": "shari.stack@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dan Peffley",
+          "email_address": "dpef@blakes.ca",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Molly Harris",
+          "email_address": "molly.harris@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Frank Davis",
+          "email_address": "frank.davis@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Karen Lambert",
+          "email_address": "karen.lambert@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Aimee Lannou",
+          "email_address": "aimee.lannou@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Leslie Hansen",
+          "email_address": "leslie.hansen@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Frank L Davis",
+          "email_address": "frank.davis@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "George Frumkin",
+          "email_address": "george.frumkin@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Clarissa Garcia",
+          "email_address": "clarissa.garcia@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Doug Kinney",
+          "email_address": "dkinney@columbiaenergygroup.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "M. Flewellyn",
+          "email_address": "mflewellyn@columbiaenergygroup.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Discussion regarding the approval of an additional Bloomberg terminal for the weather group.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review of security request for Bloomberg terminal",
+        "Approval process for additional resources"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "30319454.1075856945521.JavaMail.evans@thyme",
+        "31779276.1075857002391.JavaMail.evans@thyme",
+        "15845659.1075853741985.JavaMail.evans@thyme",
+        "4195344.1075853814616.JavaMail.evans@thyme",
+        "15069057.1075853849613.JavaMail.evans@thyme",
+        "1801611.1075853714726.JavaMail.evans@thyme",
+        "3824630.1075856800856.JavaMail.evans@thyme",
+        "11811506.1075857181662.JavaMail.evans@thyme",
+        "32366042.1075857243687.JavaMail.evans@thyme",
+        "16672954.1075857262659.JavaMail.evans@thyme",
+        "8573323.1075857170991.JavaMail.evans@thyme",
+        "4066641.1075856775263.JavaMail.evans@thyme",
+        "22209093.1075844538204.JavaMail.evans@thyme",
+        "11416117.1075844339341.JavaMail.evans@thyme",
+        "7506590.1075847150325.JavaMail.evans@thyme",
+        "1539191.1075846928372.JavaMail.evans@thyme",
+        "24165879.1075853742299.JavaMail.evans@thyme",
+        "25573362.1075853814438.JavaMail.evans@thyme",
+        "16866516.1075853849456.JavaMail.evans@thyme",
+        "6131868.1075853714408.JavaMail.evans@thyme",
+        "16839515.1075853742474.JavaMail.evans@thyme",
+        "20747822.1075853814372.JavaMail.evans@thyme",
+        "11331120.1075853814350.JavaMail.evans@thyme",
+        "3855103.1075857181819.JavaMail.evans@thyme",
+        "33190946.1075857178428.JavaMail.evans@thyme",
+        "26141671.1075857170787.JavaMail.evans@thyme",
+        "2659119.1075854052086.JavaMail.evans@thyme",
+        "32923028.1075854030475.JavaMail.evans@thyme",
+        "15607976.1075854122923.JavaMail.evans@thyme",
+        "12766215.1075854622168.JavaMail.evans@thyme",
+        "21242515.1075854660339.JavaMail.evans@thyme",
+        "17437297.1075854618051.JavaMail.evans@thyme",
+        "13207591.1075855739172.JavaMail.evans@thyme",
+        "3704482.1075855745928.JavaMail.evans@thyme",
+        "25294887.1075855749865.JavaMail.evans@thyme",
+        "17271734.1075855738103.JavaMail.evans@thyme",
+        "17415673.1075855739193.JavaMail.evans@thyme",
+        "2559565.1075844513352.JavaMail.evans@thyme",
+        "18123571.1075844339917.JavaMail.evans@thyme",
+        "27086064.1075844452588.JavaMail.evans@thyme",
+        "19854190.1075847150185.JavaMail.evans@thyme",
+        "5443190.1075846928965.JavaMail.evans@thyme",
+        "17875415.1075854052732.JavaMail.evans@thyme",
+        "16288061.1075854029769.JavaMail.evans@thyme",
+        "566803.1075854123055.JavaMail.evans@thyme",
+        "24877020.1075847150160.JavaMail.evans@thyme",
+        "31843315.1075846929057.JavaMail.evans@thyme",
+        "630107.1075847168605.JavaMail.evans@thyme",
+        "9210327.1075846929101.JavaMail.evans@thyme",
+        "32751197.1075860045702.JavaMail.evans@thyme",
+        "1707278.1075859905855.JavaMail.evans@thyme",
+        "11818098.1075853742809.JavaMail.evans@thyme",
+        "27973177.1075853731482.JavaMail.evans@thyme",
+        "6849644.1075853713790.JavaMail.evans@thyme",
+        "22958468.1075853731413.JavaMail.evans@thyme",
+        "683728.1075853713696.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_external_affairs_dinner",
+      "project_name": "External Affairs Dinner in New York",
+      "project_domain": "business_outreach",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Liz Taylor",
+          "email_address": "liz.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Greg Whalley",
+          "email_address": "greg.whalley@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Barbara Ostdiek",
+          "email_address": "ostdiek@rice.edu",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "George Hope",
+          "email_address": "george.hope@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Sally Beck",
+          "email_address": "sally.beck@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Ted K. Jacobs",
+          "email_address": "tjacobs@ou.edu",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Chris Gaffney",
+          "email_address": "chris.gaffney@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dan Fournier",
+          "email_address": "dan.fournier@blakes.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rosalee Fleming",
+          "email_address": "rosalee.fleming@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Elizabeth Lay",
+          "email_address": "lizard_ar@yahoo.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shelley Corman",
+          "email_address": "shelley.corman@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Stanley Horton",
+          "email_address": "stanley.horton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bill Cordes",
+          "email_address": "bill.cordes@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rockford Meyer",
+          "email_address": "rockford.meyer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Howard Volz",
+          "email_address": "howard.volz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mike Mauldin",
+          "email_address": "mam@teamlead.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "owner",
+          "confidence": 0.9
+        },
+        {
+          "name": "Martha Benner",
+          "email_address": "martha.benner@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Coordination of communication regarding an external affairs dinner.",
+      "progress_status": "active",
+      "key_activities": [
+        "Email communication to confirm attendance",
+        "Follow-up on scheduling"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "17006805.1075858011527.JavaMail.evans@thyme",
+        "9598477.1075858014392.JavaMail.evans@thyme",
+        "29413367.1075856945310.JavaMail.evans@thyme",
+        "9364663.1075857002179.JavaMail.evans@thyme",
+        "19755216.1075856775464.JavaMail.evans@thyme",
+        "25060922.1075857181728.JavaMail.evans@thyme",
+        "26744331.1075857243621.JavaMail.evans@thyme",
+        "22418072.1075855809887.JavaMail.evans@thyme",
+        "8037673.1075859984267.JavaMail.evans@thyme",
+        "23763240.1075859905459.JavaMail.evans@thyme",
+        "2156358.1075840283423.JavaMail.evans@thyme",
+        "22265879.1075840282868.JavaMail.evans@thyme",
+        "5783144.1075842521107.JavaMail.evans@thyme",
+        "10909333.1075842424483.JavaMail.evans@thyme",
+        "3337631.1075847168358.JavaMail.evans@thyme",
+        "13982275.1075846928734.JavaMail.evans@thyme",
+        "11367509.1075854145341.JavaMail.evans@thyme",
+        "15775844.1075854053155.JavaMail.evans@thyme",
+        "28343789.1075854145363.JavaMail.evans@thyme",
+        "5338831.1075854053198.JavaMail.evans@thyme",
+        "23486958.1075854029314.JavaMail.evans@thyme",
+        "1781025.1075842455229.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_bryan_seyfried_visit",
+      "project_name": "Bryan Seyfried Visit to Houston",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shirley Crenshaw",
+          "email_address": "shirley.crenshaw@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Danya Moody",
+          "email_address": "danya.moody@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bryan Seyfried",
+          "email_address": "bryan.seyfried@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Meeting scheduled for Bryan Seyfried's visit to discuss various topics.",
+      "progress_status": "active",
+      "key_activities": [
+        "Schedule meeting for February 11",
+        "Coordinate availability with Bryan Seyfried"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "10008806.1075856800640.JavaMail.evans@thyme",
+        "9637530.1075856800664.JavaMail.evans@thyme",
+        "29811008.1075856775721.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_master_derivatives_agreement",
+      "project_name": "Master Derivatives Agreement",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Patricia López Aufranc",
+          "email_address": "PLA@marval.com.ar",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Discussion regarding the Argentine Master Derivatives Agreement and its drafting.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review draft of the agreement",
+        "Coordinate with Patricia for further involvement"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "24296058.1075844538043.JavaMail.evans@thyme",
+        "19560585.1075844339103.JavaMail.evans@thyme",
+        "29330914.1075859984067.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_aerospace_defense_seminars",
+      "project_name": "Aerospace/Defense Applications Software Seminars",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shirley Crenshaw",
+          "email_address": "shirley.crenshaw@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Registration for free seminars on aerospace and defense applications.",
+      "progress_status": "active",
+      "key_activities": [
+        "Register for seminars in Dallas and Houston",
+        "Disseminate information to colleagues"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "27876299.1075856800711.JavaMail.evans@thyme",
+        "28828998.1075856945428.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_energy_services_briefing",
+      "project_name": "Energy Services Briefing",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Carol St Clair",
+          "email_address": "carol.clair@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shari Stack",
+          "email_address": "shari.stack@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Richard B Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Phillip Allen",
+          "email_address": "phillip.allen@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Gomez",
+          "email_address": "julie.gomez@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ami Chokshi",
+          "email_address": "ami.chokshi@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Meyers",
+          "email_address": "julie.meyers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brenda Herod",
+          "email_address": "brenda.herod@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Michelle Cash",
+          "email_address": "michelle.cash@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kate Cole",
+          "email_address": "kate.cole@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Robert H George",
+          "email_address": "robert.george@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Edson Pavao",
+          "email_address": "edson.pavao@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Mary Hain",
+          "email_address": "mary.hain@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Christian Yoder",
+          "email_address": "christian.yoder@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Richard Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Joe Hartsoe",
+          "email_address": "joe.hartsoe@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Ted K. Jacobs",
+          "email_address": "tjacobs@ou.edu",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shelly Jones",
+          "email_address": "shelly.jones@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "George Hope",
+          "email_address": "george.hope@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sally Beck",
+          "email_address": "sally.beck@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Scott Bolton",
+          "email_address": "scott.bolton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rosalee Fleming",
+          "email_address": "rosalee.fleming@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Donald Straszheim",
+          "email_address": "dstraszheim@milken-inst.org",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shirley Crenshaw",
+          "email_address": "shirley.crenshaw@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lou Pai",
+          "email_address": "press.release@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Liz Flynn",
+          "email_address": "press.release@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kathryn Cordes",
+          "email_address": "kathryn.cordes@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bruce McMills",
+          "email_address": "bmcmills@duke-energy.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brian Riley",
+          "email_address": "brian.riley@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "William E. Speckels",
+          "email_address": "wespeckels@duke-energy.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Chad W. Cass",
+          "email_address": "cwcass@duke-energy.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tim Belden",
+          "email_address": "tim.belden@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Richard Lewis",
+          "email_address": "richard.lewis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Gold",
+          "email_address": "joe.gold@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Thor Lien",
+          "email_address": "thor.lien@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Saeed Raja",
+          "email_address": "saeed.raja@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Stanley Horton",
+          "email_address": "stanley.horton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brian Redmond",
+          "email_address": "brian.redmond@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Molly Harris",
+          "email_address": "molly.harris@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Edward Kao",
+          "email_address": "ekao@uh.edu",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Martha Benner",
+          "email_address": "martha.benner@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rowena Mapile",
+          "email_address": "Rowena.Mapile@groupwise.swgas.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Enron Announcements",
+          "email_address": "enron.announcements@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on admissibility of tapes into evidence and potential language for agreements.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing admissibility of recordings",
+        "Drafting language for agreements"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "19971341.1075844538069.JavaMail.evans@thyme",
+        "11771816.1075844339149.JavaMail.evans@thyme",
+        "21110211.1075859984111.JavaMail.evans@thyme",
+        "21142534.1075859905120.JavaMail.evans@thyme",
+        "23953019.1075855673530.JavaMail.evans@thyme",
+        "20669015.1075855685955.JavaMail.evans@thyme",
+        "23985609.1075855692470.JavaMail.evans@thyme",
+        "24686087.1075855672797.JavaMail.evans@thyme",
+        "31309740.1075844538182.JavaMail.evans@thyme",
+        "15200969.1075844339265.JavaMail.evans@thyme",
+        "28310582.1075859984133.JavaMail.evans@thyme",
+        "2053418.1075854031322.JavaMail.evans@thyme",
+        "30059389.1075860495534.JavaMail.evans@thyme",
+        "20301922.1075860480695.JavaMail.evans@thyme",
+        "4807707.1075860568980.JavaMail.evans@thyme",
+        "23001647.1075860516234.JavaMail.evans@thyme",
+        "8048979.1075855822749.JavaMail.evans@thyme",
+        "31382186.1075855809909.JavaMail.evans@thyme",
+        "19427102.1075855895014.JavaMail.evans@thyme",
+        "18357333.1075843082208.JavaMail.evans@thyme",
+        "30694165.1075842940539.JavaMail.evans@thyme",
+        "32805889.1075840283398.JavaMail.evans@thyme",
+        "23603125.1075840282892.JavaMail.evans@thyme",
+        "29743132.1075840202080.JavaMail.evans@thyme",
+        "29446700.1075856944829.JavaMail.evans@thyme",
+        "4270340.1075856944806.JavaMail.evans@thyme",
+        "23665170.1075856774523.JavaMail.evans@thyme",
+        "14531271.1075855823028.JavaMail.evans@thyme",
+        "20703976.1075855809593.JavaMail.evans@thyme",
+        "5035377.1075855892379.JavaMail.evans@thyme",
+        "1504526.1075854052183.JavaMail.evans@thyme",
+        "10491105.1075854113987.JavaMail.evans@thyme",
+        "3237988.1075854030343.JavaMail.evans@thyme",
+        "8521136.1075857181971.JavaMail.evans@thyme",
+        "25920721.1075857268363.JavaMail.evans@thyme",
+        "14757695.1075857170549.JavaMail.evans@thyme",
+        "27782268.1075863596496.JavaMail.evans@thyme",
+        "13905547.1075863593967.JavaMail.evans@thyme",
+        "10522232.1075863606538.JavaMail.evans@thyme",
+        "17928845.1075855823088.JavaMail.evans@thyme",
+        "18039209.1075855809500.JavaMail.evans@thyme",
+        "17754780.1075855892277.JavaMail.evans@thyme",
+        "20092752.1075854052243.JavaMail.evans@thyme",
+        "22664390.1075854113897.JavaMail.evans@thyme",
+        "24348967.1075854030252.JavaMail.evans@thyme",
+        "4420719.1075857182032.JavaMail.evans@thyme",
+        "32051194.1075855823201.JavaMail.evans@thyme",
+        "599810.1075855910808.JavaMail.evans@thyme",
+        "11792461.1075855926402.JavaMail.evans@thyme",
+        "29382068.1075855809453.JavaMail.evans@thyme",
+        "30866162.1075854052108.JavaMail.evans@thyme",
+        "9398563.1075854144759.JavaMail.evans@thyme",
+        "19277739.1075854030452.JavaMail.evans@thyme",
+        "1099184.1075848075870.JavaMail.evans@thyme",
+        "29729963.1075846356018.JavaMail.evans@thyme",
+        "14763124.1075851020428.JavaMail.evans@thyme",
+        "22134601.1075844946068.JavaMail.evans@thyme",
+        "30240648.1075844933183.JavaMail.evans@thyme",
+        "18202102.1075847168784.JavaMail.evans@thyme",
+        "20664367.1075846929329.JavaMail.evans@thyme",
+        "1292317.1075856944713.JavaMail.evans@thyme",
+        "10017469.1075857001590.JavaMail.evans@thyme",
+        "16782091.1075856774069.JavaMail.evans@thyme",
+        "27618552.1075842494819.JavaMail.evans@thyme",
+        "155709.1075842520805.JavaMail.evans@thyme",
+        "18183366.1075842424808.JavaMail.evans@thyme",
+        "3138834.1075842455256.JavaMail.evans@thyme",
+        "26553439.1075842494842.JavaMail.evans@thyme",
+        "19972552.1075842520782.JavaMail.evans@thyme",
+        "27635511.1075842424831.JavaMail.evans@thyme",
+        "3007161.1075855823399.JavaMail.evans@thyme",
+        "4679019.1075855893014.JavaMail.evans@thyme",
+        "24447530.1075855809122.JavaMail.evans@thyme",
+        "5196722.1075854053221.JavaMail.evans@thyme",
+        "16429709.1075854113788.JavaMail.evans@thyme",
+        "31120153.1075854029230.JavaMail.evans@thyme",
+        "24327623.1075856802186.JavaMail.evans@thyme",
+        "12348280.1075856773633.JavaMail.evans@thyme",
+        "17008008.1075859984645.JavaMail.evans@thyme",
+        "22191235.1075859906080.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_enargas_expedientes",
+      "project_name": "ENARGAS Expedientes",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Lynn Aven",
+          "email_address": "lynn.aven@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Michael Guerriero",
+          "email_address": "michael.guerriero@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Donna Lowry",
+          "email_address": "donna.lowry@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ted Murphy",
+          "email_address": "ted.murphy@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Marie Heard",
+          "email_address": "marie.heard@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "John J Lavorato",
+          "email_address": "john.lavorato@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Cindy Adams",
+          "email_address": "cindy.adams@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Robert Hemstock",
+          "email_address": "robert.hemstock@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Aleck Dadson",
+          "email_address": "aleck.dadson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Schroeder",
+          "email_address": "mark.schroeder@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Pinnamaneni Krishnarao",
+          "email_address": "pinnamaneni.krishnarao@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Susan Scott",
+          "email_address": "susan.scott@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Molly LaFuze",
+          "email_address": "molly.lafuze@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Brenda H Fletcher",
+          "email_address": "brenda.fletcher@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Judy Townsend",
+          "email_address": "judy.townsend@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Christopher Spears",
+          "email_address": "christopher.spears@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Joe Belford",
+          "email_address": "joe.belford@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "David Oliver",
+          "email_address": "david.oliver@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Bruce McMills",
+          "email_address": "bmcmills@duke-energy.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Brian Riley",
+          "email_address": "brian.riley@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "William E. Speckels",
+          "email_address": "WESPECKELS@duke-energy.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Chad W. Cass",
+          "email_address": "CWCASS@duke-energy.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "John Harvey",
+          "email_address": "jharvey@duke-energy.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Michael R. Cherry",
+          "email_address": "mrcherry@duke-energy.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Maria Beccaccini",
+          "email_address": "maria.beccaccini@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark E Haedicke",
+          "email_address": "mark.e.haedicke@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Richard B Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ben Jacoby",
+          "email_address": "ben.jacoby@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Frank Smith",
+          "email_address": "frank.smith@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Hain",
+          "email_address": "mary.hain@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Richard Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Christian Yoder",
+          "email_address": "christian.yoder@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ellen B.",
+          "email_address": "ellen@tca-us.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joann Collins",
+          "email_address": "joann.collins@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Victor Lamadrid",
+          "email_address": "victor.lamadrid@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brian Perrone",
+          "email_address": "bperron@columbiaenergy.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Andrea Calo",
+          "email_address": "andrea.calo@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gabriela Aguilar",
+          "email_address": "gabriela.aguilar@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Robert Allwein",
+          "email_address": "robert.allwein@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joan Veselack",
+          "email_address": "joan.veselack@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Haedicke",
+          "email_address": "mark.haedicke@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Greg Whalley",
+          "email_address": "greg.whalley@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Hartsoe",
+          "email_address": "joe.hartsoe@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lindy Donoho",
+          "email_address": "lindy.donoho@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ramona Betancourt",
+          "email_address": "ramona.betancourt@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steven Harris",
+          "email_address": "steven.harris@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sheila Nacey",
+          "email_address": "sheila.nacey@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lynn Blair",
+          "email_address": "lynn.blair@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Darrell Schoolcraft",
+          "email_address": "darrell.schoolcraft@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Elizabeth Brown",
+          "email_address": "elizabeth.brown@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Cynthia Rivers",
+          "email_address": "cynthia.rivers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steven January",
+          "email_address": "steven.january@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julia White",
+          "email_address": "julia.white@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "TK Lohman",
+          "email_address": "tk.lohman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Eric Bass",
+          "email_address": "eric.bass@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Ami Chokshi",
+          "email_address": "ami.chokshi@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Rob Cone",
+          "email_address": "rob.cone@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dirk vanUlden",
+          "email_address": "dirk.vanulden@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Richard Crevelt",
+          "email_address": "richard.crevelt@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Jeff Dasovich",
+          "email_address": "jeff.dasovich@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Phillip Allen",
+          "email_address": "phillip.allen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Frank Davis",
+          "email_address": "frank.davis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bob Bowen",
+          "email_address": "bob.bowen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tom Moran",
+          "email_address": "tom.moran@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Molly Harris",
+          "email_address": "molly.harris@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ron Tapscott",
+          "email_address": "ron.tapscott@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Stanley Horton",
+          "email_address": "stanley.horton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brian Redmond",
+          "email_address": "brian.redmond@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rod Hayslett",
+          "email_address": "rod.hayslett@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Randal Maffett",
+          "email_address": "randal.maffett@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mitchell Taylor",
+          "email_address": "mitchell.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Goodpasture",
+          "email_address": "john.goodpasture@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dwight Larson",
+          "email_address": "dwight.larson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Michael Moran",
+          "email_address": "michael.moran@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Barbara Gray",
+          "email_address": "barbara.gray@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steve Van Hooser",
+          "email_address": "steve.hooser@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "George Wasaff",
+          "email_address": "office.chairman@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mike McConnell",
+          "email_address": "office.chairman@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "Colleen Sullivan",
+          "email_address": "colleen.sullivan@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Scott Neal",
+          "email_address": "scott.neal@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Dan Junek",
+          "email_address": "dan.junek@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Peter Keohane",
+          "email_address": "peter.keohane@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Vincent Kaminski",
+          "email_address": "kaminski-v@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Saeed Raja",
+          "email_address": "saeed.raja@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sally Beck",
+          "email_address": "sally.beck@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Benjamin Rogers",
+          "email_address": "benjamin.rogers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Paige Grumulaitis",
+          "email_address": "paige.grumulaitis@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Richard Lauer",
+          "email_address": "richard.lauer@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Wanda Curry",
+          "email_address": "wanda.curry@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Jackie Young",
+          "email_address": "jackie.young@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Paige B Grumulaitis",
+          "email_address": "paige.grumulaitis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ron Baker",
+          "email_address": "ron.baker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kimberly Watson",
+          "email_address": "kimberly.watson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lorna Brennan",
+          "email_address": "lorna.brennan@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Scott Govenar",
+          "email_address": "sgovenar@govadv.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Paul Kaufman",
+          "email_address": "paul.kaufman@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Susan Mara",
+          "email_address": "susan.mara@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Mona Petrochko",
+          "email_address": "mona.petrochko@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Sandra McCubbin",
+          "email_address": "sandra.mccubbin@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Bruno Gaillard",
+          "email_address": "bruno.gaillard@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Randy Young",
+          "email_address": "randy.young@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Diana Perez",
+          "email_address": "diana.perez@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Luis Juarros",
+          "email_address": "luis.juarros@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Miguel Padron",
+          "email_address": "miguel.padron@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Martha Benner",
+          "email_address": "martha.benner@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Janet Butler",
+          "email_address": "janet.butler@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on tax issues associated with Argentine financial trading activities.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing tax implications",
+        "Preparing matrix for decision-making"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "24144716.1075844513452.JavaMail.evans@thyme",
+        "21991660.1075844339126.JavaMail.evans@thyme",
+        "4598060.1075844448686.JavaMail.evans@thyme",
+        "32817739.1075844339195.JavaMail.evans@thyme",
+        "19406749.1075857722857.JavaMail.evans@thyme",
+        "820356.1075845550683.JavaMail.evans@thyme",
+        "20933042.1075857757288.JavaMail.evans@thyme",
+        "14162662.1075845529831.JavaMail.evans@thyme",
+        "4816866.1075856775490.JavaMail.evans@thyme",
+        "15200969.1075844339265.JavaMail.evans@thyme",
+        "29413367.1075856945310.JavaMail.evans@thyme",
+        "13537337.1075846683645.JavaMail.evans@thyme",
+        "2949565.1075846722096.JavaMail.evans@thyme",
+        "26640239.1075853858028.JavaMail.evans@thyme",
+        "16851843.1075853742165.JavaMail.evans@thyme",
+        "13560195.1075853714545.JavaMail.evans@thyme",
+        "29531958.1075853742188.JavaMail.evans@thyme",
+        "1448571.1075853814505.JavaMail.evans@thyme",
+        "1292812.1075853849523.JavaMail.evans@thyme",
+        "29504430.1075853714523.JavaMail.evans@thyme",
+        "32944233.1075853742255.JavaMail.evans@thyme",
+        "3465933.1075853814483.JavaMail.evans@thyme",
+        "7596591.1075853849501.JavaMail.evans@thyme",
+        "20872982.1075853714477.JavaMail.evans@thyme",
+        "26502842.1075854051115.JavaMail.evans@thyme",
+        "20936990.1075854144781.JavaMail.evans@thyme",
+        "5354709.1075854031434.JavaMail.evans@thyme",
+        "19528770.1075844513429.JavaMail.evans@thyme",
+        "4447343.1075844448353.JavaMail.evans@thyme",
+        "32797124.1075844339294.JavaMail.evans@thyme",
+        "13670989.1075860578643.JavaMail.evans@thyme",
+        "8081791.1075860516257.JavaMail.evans@thyme",
+        "4232844.1075860516484.JavaMail.evans@thyme",
+        "8701557.1075853849434.JavaMail.evans@thyme",
+        "1505692.1075853714386.JavaMail.evans@thyme",
+        "1009696.1075853742365.JavaMail.evans@thyme",
+        "10997676.1075853814394.JavaMail.evans@thyme",
+        "26184035.1075853849412.JavaMail.evans@thyme",
+        "1365665.1075853714363.JavaMail.evans@thyme",
+        "23735922.1075853742343.JavaMail.evans@thyme",
+        "2878349.1075853731856.JavaMail.evans@thyme",
+        "21801378.1075853714341.JavaMail.evans@thyme",
+        "30276607.1075847168088.JavaMail.evans@thyme",
+        "14261395.1075846928418.JavaMail.evans@thyme",
+        "5988299.1075847168110.JavaMail.evans@thyme",
+        "11972281.1075846928440.JavaMail.evans@thyme",
+        "3873955.1075853742518.JavaMail.evans@thyme",
+        "3985599.1075853814328.JavaMail.evans@thyme",
+        "1697276.1075853849346.JavaMail.evans@thyme",
+        "22408907.1075853714163.JavaMail.evans@thyme",
+        "10926044.1075860578822.JavaMail.evans@thyme",
+        "6016189.1075860516508.JavaMail.evans@thyme",
+        "7502373.1075846722207.JavaMail.evans@thyme",
+        "7201708.1075846739594.JavaMail.evans@thyme",
+        "5085888.1075846658044.JavaMail.evans@thyme",
+        "19781346.1075854706558.JavaMail.evans@thyme",
+        "14436266.1075854730984.JavaMail.evans@thyme",
+        "7202448.1075854618248.JavaMail.evans@thyme",
+        "13290048.1075853742562.JavaMail.evans@thyme",
+        "18120752.1075853731725.JavaMail.evans@thyme",
+        "29496901.1075843084902.JavaMail.evans@thyme",
+        "4150177.1075842940631.JavaMail.evans@thyme",
+        "7574360.1075846928577.JavaMail.evans@thyme",
+        "11500429.1075855685891.JavaMail.evans@thyme",
+        "26630499.1075855692407.JavaMail.evans@thyme",
+        "17809956.1075855672733.JavaMail.evans@thyme",
+        "10209109.1075847168291.JavaMail.evans@thyme",
+        "26002531.1075846928667.JavaMail.evans@thyme",
+        "10033946.1075844945962.JavaMail.evans@thyme",
+        "5038449.1075844933078.JavaMail.evans@thyme",
+        "12271256.1075855809655.JavaMail.evans@thyme",
+        "16077547.1075854052132.JavaMail.evans@thyme",
+        "29032633.1075854114049.JavaMail.evans@thyme",
+        "29137422.1075854030403.JavaMail.evans@thyme",
+        "16375865.1075856801452.JavaMail.evans@thyme",
+        "22033526.1075856774446.JavaMail.evans@thyme",
+        "30746936.1075853857982.JavaMail.evans@thyme",
+        "11565568.1075853742743.JavaMail.evans@thyme",
+        "16644293.1075853713858.JavaMail.evans@thyme",
+        "1679779.1075853742765.JavaMail.evans@thyme",
+        "8210109.1075853731526.JavaMail.evans@thyme",
+        "7781178.1075853713834.JavaMail.evans@thyme",
+        "15569475.1075847168448.JavaMail.evans@thyme",
+        "14133633.1075846928894.JavaMail.evans@thyme",
+        "12263869.1075853742878.JavaMail.evans@thyme",
+        "14973295.1075853814262.JavaMail.evans@thyme",
+        "5690393.1075853849260.JavaMail.evans@thyme",
+        "15802595.1075853713720.JavaMail.evans@thyme",
+        "14024349.1075856801656.JavaMail.evans@thyme",
+        "7575753.1075856774195.JavaMail.evans@thyme",
+        "4305710.1075844516905.JavaMail.evans@thyme",
+        "27348166.1075844340012.JavaMail.evans@thyme",
+        "12322498.1075855823332.JavaMail.evans@thyme",
+        "1709502.1075855869196.JavaMail.evans@thyme",
+        "31171576.1075855809254.JavaMail.evans@thyme",
+        "22799771.1075854053001.JavaMail.evans@thyme",
+        "19688562.1075854159839.JavaMail.evans@thyme",
+        "27682960.1075854172365.JavaMail.evans@thyme",
+        "12954819.1075854029471.JavaMail.evans@thyme",
+        "6270203.1075855823354.JavaMail.evans@thyme",
+        "30746898.1075855869153.JavaMail.evans@thyme",
+        "15633343.1075855809209.JavaMail.evans@thyme",
+        "12058190.1075856802090.JavaMail.evans@thyme",
+        "27946573.1075856944402.JavaMail.evans@thyme",
+        "30692010.1075857001282.JavaMail.evans@thyme",
+        "19957872.1075856773748.JavaMail.evans@thyme",
+        "10882552.1075843082024.JavaMail.evans@thyme",
+        "18690910.1075842940837.JavaMail.evans@thyme",
+        "5048052.1075859984622.JavaMail.evans@thyme",
+        "16058814.1075859906056.JavaMail.evans@thyme",
+        "3138834.1075842455256.JavaMail.evans@thyme",
+        "26553439.1075842494842.JavaMail.evans@thyme",
+        "19972552.1075842520782.JavaMail.evans@thyme",
+        "27635511.1075842424831.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_baby_shower_dorothy_dalton",
+      "project_name": "Baby Shower for Dorothy Dalton",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shirley Crenshaw",
+          "email_address": "shirley.crenshaw@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning for a baby shower for Dorothy Dalton.",
+      "progress_status": "active",
+      "key_activities": [
+        "calendar scheduling",
+        "gift selection"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "14787502.1075856800810.JavaMail.evans@thyme",
+        "2072050.1075856945358.JavaMail.evans@thyme",
+        "11764128.1075857002228.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_copano_nomination",
+      "project_name": "Revised Nomination for Copano",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Ami Chokshi",
+          "email_address": "ami.chokshi@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "George Grant",
+          "email_address": "george.grant@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kyle Lilly",
+          "email_address": "kyle.lilly@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Carlos Rodriguez",
+          "email_address": "carlos.rodriguez@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Thu Nguyen",
+          "email_address": "thu.nguyen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Reviewing and revising nominations for Copano's operations.",
+      "progress_status": "active",
+      "key_activities": [
+        "nomination review",
+        "weather monitoring"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "32761419.1075854051093.JavaMail.evans@thyme",
+        "3612570.1075854031457.JavaMail.evans@thyme",
+        "16350599.1075854115572.JavaMail.evans@thyme",
+        "13594840.1075854115550.JavaMail.evans@thyme",
+        "30603988.1075854031411.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_phone_tapes_review",
+      "project_name": "Phone Tapes Review for Ed Baughman",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Richard B Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Laura Gibson",
+          "email_address": "lgibson@ogwb.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Reviewing phone tapes for compliance and operational insights.",
+      "progress_status": "active",
+      "key_activities": [
+        "tape retrieval",
+        "tape review"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "1344108.1075860516005.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_buenos_aires_bonus",
+      "project_name": "Buenos Aires Bonus Administration",
+      "project_domain": "HR",
+      "project_nature": "process_improvement",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Michael Guerriero",
+          "email_address": "michael.guerriero@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Miguel Padron",
+          "email_address": "miguel.padron@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jose Bestard",
+          "email_address": "jose.bestard@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kent Castleman",
+          "email_address": "kent.castleman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sue Frusco",
+          "email_address": "sue.frusco@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Ramos",
+          "email_address": "julie.ramos@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Coordinating the administration of bonuses for direct reports in Buenos Aires.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting letters of appreciation and recognition",
+        "Coordinating with managers on bonus distribution"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4068525.1075859984045.JavaMail.evans@thyme",
+        "27589225.1075859905053.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_global_risk_management_operations",
+      "project_name": "Global Risk Management Operations",
+      "project_domain": "other",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sally Beck",
+          "email_address": "sally.beck@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Laura Luce",
+          "email_address": "laura.luce@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick Causey",
+          "email_address": "rick.causey@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Establishing a global risk management operations function to enhance internal controls.",
+      "progress_status": "active",
+      "key_activities": [
+        "Creating a global internal control audit plan",
+        "Enhancing communication among risk management professionals"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "22642988.1075855822668.JavaMail.evans@thyme",
+        "8008211.1075855809956.JavaMail.evans@thyme",
+        "27426847.1075855816965.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_london_trading_meetings",
+      "project_name": "London Trading Meetings",
+      "project_domain": "trading",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Elliott",
+          "email_address": "mark.elliott@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bob Crane",
+          "email_address": "bob.crane@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for ECTRI to become a proprietary trader member on the Exchange.",
+      "progress_status": "active",
+      "key_activities": [
+        "Ordering necessary documents",
+        "Clarifying order placement responsibilities"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "19559094.1075856800502.JavaMail.evans@thyme",
+        "16511535.1075859904981.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_finance_master_swap_agreement",
+      "project_name": "Master Swap Agreement for HL&P",
+      "project_domain": "finance",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Eric Bass",
+          "email_address": "eric.bass@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brenda Herod",
+          "email_address": "brenda.herod@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bryan Hull",
+          "email_address": "bryan.hull@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Baumbach",
+          "email_address": "david.baumbach@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "O'Neal Winfree",
+          "email_address": "o'neal.winfree@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Michael Walters",
+          "email_address": "michael.walters@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Phillip Love",
+          "email_address": "phillip.love@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Knippa",
+          "email_address": "mark.knippa@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Peter Keohane",
+          "email_address": "peter.keohane@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Alan Aronowitz",
+          "email_address": "alan.aronowitz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Minns",
+          "email_address": "david.minns@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Frank Davis",
+          "email_address": "frank.davis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sheri Thomas",
+          "email_address": "sheri.thomas@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Anthony Campos",
+          "email_address": "anthony.campos@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeffrey Hodge",
+          "email_address": "jeffrey.hodge@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on PMA's and their impact on the final P&L.",
+      "progress_status": "active",
+      "key_activities": [
+        "Analyzing PMA's",
+        "Reviewing P&L impact"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "14914.1075854621988.JavaMail.evans@thyme",
+        "18321336.1075854706712.JavaMail.evans@thyme",
+        "20070752.1075854731138.JavaMail.evans@thyme",
+        "3021262.1075854618401.JavaMail.evans@thyme",
+        "26801664.1075842494401.JavaMail.evans@thyme",
+        "22881668.1075842521224.JavaMail.evans@thyme",
+        "4255922.1075842424368.JavaMail.evans@thyme",
+        "23082746.1075847168201.JavaMail.evans@thyme",
+        "1436589.1075844538660.JavaMail.evans@thyme",
+        "18099203.1075844339871.JavaMail.evans@thyme",
+        "23177775.1075859984504.JavaMail.evans@thyme",
+        "2695350.1075859905698.JavaMail.evans@thyme",
+        "26842461.1075847168493.JavaMail.evans@thyme",
+        "32758170.1075846928940.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_project_tornado",
+      "project_name": "Project Tornado Conference Call",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Eric Bass",
+          "email_address": "eric.bass@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mballases",
+          "email_address": "mballases@hotmail.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Follow-up communication regarding attendance at a social event.",
+      "progress_status": "active",
+      "key_activities": [
+        "Thanking attendees for participation",
+        "Engaging in social networking"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "15786977.1075854622011.JavaMail.evans@thyme",
+        "31147796.1075854706690.JavaMail.evans@thyme",
+        "16539833.1075854731116.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_spring_flag_football",
+      "project_name": "Spring Flag Football League",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Eric Bass",
+          "email_address": "eric.bass@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brian Hoskins",
+          "email_address": "brian.hoskins@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Timothy Blanchard",
+          "email_address": "timothy.blanchard@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Matthew Lenhart",
+          "email_address": "matthew.lenhart@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bryan Hull",
+          "email_address": "bryan.hull@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Baumbach",
+          "email_address": "david.baumbach@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Amir Ahanchian",
+          "email_address": "amir.ahanchian@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Luis Mena",
+          "email_address": "luis.mena@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeffrey Gossett",
+          "email_address": "jeffrey.gossett@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kenneth Shulklapper",
+          "email_address": "kenneth.shulklapper@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Phillip Love",
+          "email_address": "phillip.love@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "O'Neal Winfree",
+          "email_address": "o'neal.winfree@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Nick Hiemstra",
+          "email_address": "nick.hiemstra@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Organizing a flag football league for team members to participate in starting March.",
+      "progress_status": "active",
+      "key_activities": [
+        "Identifying interested participants",
+        "Scheduling games"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "16838980.1075854622033.JavaMail.evans@thyme",
+        "4961049.1075854706668.JavaMail.evans@thyme",
+        "15753020.1075854731094.JavaMail.evans@thyme",
+        "5314931.1075854618357.JavaMail.evans@thyme",
+        "14662755.1075854622055.JavaMail.evans@thyme",
+        "21162726.1075854706646.JavaMail.evans@thyme",
+        "17008743.1075854731072.JavaMail.evans@thyme",
+        "24315150.1075854618335.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_sunniland_pipeline",
+      "project_name": "Sunniland Pipeline Buyers Meeting",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sarita Garza",
+          "email_address": "sarita.garza@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lou",
+          "email_address": "",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Rescheduling a meeting with potential buyers of the Sunniland oil fields.",
+      "progress_status": "active",
+      "key_activities": [
+        "Scheduling meeting with buyers",
+        "Preparing for discussion on oil fields"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "13644368.1075844289413.JavaMail.evans@thyme",
+        "30950649.1075844276814.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_counterparty_approval",
+      "project_name": "Counterparty Approval Process",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Frank Davis",
+          "email_address": "frank.davis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bob Shults",
+          "email_address": "bob.shults@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Reviewing and updating the counterparty approval list.",
+      "progress_status": "active",
+      "key_activities": [
+        "Updating counterparty approval list",
+        "Communicating changes to relevant parties"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "29198675.1075847167997.JavaMail.evans@thyme",
+        "18007095.1075846928278.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_project_pueblo",
+      "project_name": "Project Pueblo",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lorraine Lindberg",
+          "email_address": "lorraine.lindberg@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tim Aron",
+          "email_address": "tim.aron@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steven Harris",
+          "email_address": "steven.harris@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kevin Hyatt",
+          "email_address": "kevin.hyatt@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Susan Scott",
+          "email_address": "susan.scott@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Kay Miller",
+          "email_address": "mary.miller@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Keith Petersen",
+          "email_address": "keith.petersen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Meeting to discuss regulatory structure and market research for Project Pueblo.",
+      "progress_status": "active",
+      "key_activities": [
+        "Meeting on regulatory structure",
+        "Discussing market research issues"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "10278094.1075842494333.JavaMail.evans@thyme",
+        "11141388.1075842521294.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_chicago_partners",
+      "project_name": "Consulting Engagement with Chicago Partners",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Haedicke",
+          "email_address": "mark.haedicke@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julia Murray",
+          "email_address": "julia.murray@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jordan Mintz",
+          "email_address": "jordan.mintz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Inquiry received from Chicago Partners regarding regulatory economics expertise for discussions with government and regulatory agencies.",
+      "progress_status": "active",
+      "key_activities": [
+        "Engaging Chicago Partners for regulatory discussions",
+        "Identifying experts for compliance matters"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "3203444.1075857059418.JavaMail.evans@thyme",
+        "23827826.1075856800879.JavaMail.evans@thyme",
+        "4715860.1075856945241.JavaMail.evans@thyme",
+        "318741.1075857002109.JavaMail.evans@thyme",
+        "25561911.1075856775340.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_gallup_project",
+      "project_name": "Gallup Project Compliance Filing",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Courtney",
+          "email_address": "mark.courtney@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Knippa",
+          "email_address": "mark.knippa@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Kay Miller",
+          "email_address": "mary.miller@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Susan Scott",
+          "email_address": "susan.scott@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Keith Petersen",
+          "email_address": "keith.petersen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Foti",
+          "email_address": "david.foti@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Draft of an operational control agreement prepared to address FERC's order regarding the Gallup project.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting operational control agreement",
+        "Preparing compliance filing for FERC"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "18368663.1075842455003.JavaMail.evans@thyme",
+        "5720769.1075842494356.JavaMail.evans@thyme",
+        "5742469.1075842521270.JavaMail.evans@thyme",
+        "21947442.1075842424323.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_online_trading",
+      "project_name": "Online Trading HelpDesk Initiative",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Molly Harris",
+          "email_address": "molly.harris@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Frank Davis",
+          "email_address": "frank.davis@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Karen Lambert",
+          "email_address": "karen.lambert@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Chris Dorland",
+          "email_address": "chris.dorland@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dianne Seib",
+          "email_address": "dianne.seib@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tara Sweitzer",
+          "email_address": "tara.sweitzer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "Louise Kitchen",
+          "email_address": "louise.kitchen@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Harry Collins",
+          "email_address": "harry.collins@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Samuel Schott",
+          "email_address": "samuel.schott@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Development of databases for online trading and jurisdictional swap laws.",
+      "progress_status": "active",
+      "key_activities": [
+        "Database development",
+        "System design"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "8579497.1075847168020.JavaMail.evans@thyme",
+        "17831738.1075846928301.JavaMail.evans@thyme",
+        "32150139.1075847150351.JavaMail.evans@thyme",
+        "23402169.1075846928327.JavaMail.evans@thyme",
+        "12227073.1075847168043.JavaMail.evans@thyme",
+        "28761033.1075846928350.JavaMail.evans@thyme",
+        "13581525.1075857321179.JavaMail.evans@thyme",
+        "4539939.1075857305812.JavaMail.evans@thyme",
+        "4166729.1075847150229.JavaMail.evans@thyme",
+        "12532868.1075846928828.JavaMail.evans@thyme",
+        "24065044.1075860067204.JavaMail.evans@thyme",
+        "4379182.1075859906033.JavaMail.evans@thyme",
+        "26262116.1075847150112.JavaMail.evans@thyme",
+        "29111550.1075846929306.JavaMail.evans@thyme",
+        "30792195.1075856801850.JavaMail.evans@thyme",
+        "4098559.1075856801794.JavaMail.evans@thyme",
+        "14431313.1075856801914.JavaMail.evans@thyme",
+        "14408202.1075856944546.JavaMail.evans@thyme",
+        "14067104.1075856944658.JavaMail.evans@thyme",
+        "17169518.1075857001425.JavaMail.evans@thyme",
+        "262131.1075857001535.JavaMail.evans@thyme",
+        "33540472.1075857001471.JavaMail.evans@thyme",
+        "18929839.1075856773898.JavaMail.evans@thyme",
+        "5796709.1075856774013.JavaMail.evans@thyme",
+        "24237317.1075856773946.JavaMail.evans@thyme",
+        "15651611.1075856801960.JavaMail.evans@thyme",
+        "23441104.1075856802058.JavaMail.evans@thyme",
+        "30211494.1075856773800.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_helsinki_presentation",
+      "project_name": "Helsinki Presentation",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Fernley Dyson",
+          "email_address": "fernley.dyson@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sally Beck",
+          "email_address": "sally.beck@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ted Murphy",
+          "email_address": "ted.murphy@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Wes Colwell",
+          "email_address": "wes.colwell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Sorrells",
+          "email_address": "john.sorrells@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steve Young",
+          "email_address": "steve.young@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Richard Causey",
+          "email_address": "richard.causey@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick Buy",
+          "email_address": "rick.buy@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Sherriff",
+          "email_address": "john.sherriff@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Frevert",
+          "email_address": "mark.frevert@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Nowlan",
+          "email_address": "john.nowlan@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for the Helsinki presentation to Joe Sutton, focusing on expected loss calculations and maximum exposure analysis.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting presentation document",
+        "Calculating expected loss",
+        "Reviewing with stakeholders"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "19901149.1075855822727.JavaMail.evans@thyme",
+        "4838268.1075855876277.JavaMail.evans@thyme",
+        "31853928.1075855809933.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_storage_ticket_update",
+      "project_name": "Storage Ticket Update",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "David Baumbach",
+          "email_address": "david.baumbach@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kenneth Seaman",
+          "email_address": "kenneth.seaman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Stacey Neuweiler",
+          "email_address": "stacey.neuweiler@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Updating storage tickets for February and creating an injection ticket.",
+      "progress_status": "active",
+      "key_activities": [
+        "Updating storage ticket",
+        "Creating injection ticket"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "32944692.1075854051379.JavaMail.evans@thyme",
+        "13616339.1075854031208.JavaMail.evans@thyme",
+        "1693973.1075854122704.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_guaranty_form_development",
+      "project_name": "Form of Guaranty Development",
+      "project_domain": "finance",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Clement Abrams",
+          "email_address": "clement.abrams@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Development of a form of payment guaranty for debt obligations of ENE subsidiaries.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting payment guaranty form",
+        "Reviewing with legal"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "1833978.1075844513375.JavaMail.evans@thyme",
+        "6451301.1075844339363.JavaMail.evans@thyme",
+        "24133083.1075844460474.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_penalty_for_gas_cut",
+      "project_name": "Penalty Assessment for Gas Cut",
+      "project_domain": "operations",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Brian Perrone",
+          "email_address": "bperron@columbiaenergygroup.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joanne Swogger",
+          "email_address": "Joanne Swogger/CES/ColumbiaGas@ColumbiaGas",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Assessment of potential penalties for a gas cut that occurred on January 29th.",
+      "progress_status": "active",
+      "key_activities": [
+        "Evaluating penalty implications",
+        "Communicating with stakeholders"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "9296817.1075853742098.JavaMail.evans@thyme",
+        "1427520.1075853731923.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_california_iso_capacity",
+      "project_name": "California ISO Capacity Management",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Dan Minter",
+          "email_address": "dan.minter@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "Jeff Dasovich",
+          "email_address": "jeff.dasovich@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Follow-up on the California ISO's desire to lay off OC-48 capacity, gathering necessary information for potential negotiations.",
+      "progress_status": "active",
+      "key_activities": [
+        "Gathering route map and capacity details",
+        "Preparing for a call with California ISO"
+      ],
+      "confidence": 0.85,
+      "evidence_email_ids": [
+        "31203147.1075843082159.JavaMail.evans@thyme",
+        "30422702.1075842940585.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_calp_transport_setup",
+      "project_name": "Calp Transport Setup Meeting",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "Victor Lamadrid",
+          "email_address": "victor.lamadrid@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Joan Veselack",
+          "email_address": "joan.veselack@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Meeting scheduled to discuss the setup of Calp Transport.",
+      "progress_status": "active",
+      "key_activities": [
+        "Discussing transport setup details",
+        "Coordinating with team members"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "12056037.1075853742277.JavaMail.evans@thyme",
+        "12789501.1075853814460.JavaMail.evans@thyme",
+        "7698785.1075853849478.JavaMail.evans@thyme",
+        "12656144.1075853714430.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_finance_master_netting_agreements",
+      "project_name": "Master Netting Agreements Review",
+      "project_domain": "finance",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Lisa Mellencamp",
+          "email_address": "lisa.mellencamp@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Jeffrey Hodge",
+          "email_address": "jeffrey.hodge@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Carol St Clair",
+          "email_address": "carol.clair@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Elizabeth Sager",
+          "email_address": "elizabeth.sager@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Revisiting the use of master netting agreements and gathering current contract versions for review.",
+      "progress_status": "active",
+      "key_activities": [
+        "Collecting existing financial trading contracts",
+        "Discussing potential improvements with legal and trading teams"
+      ],
+      "confidence": 0.85,
+      "evidence_email_ids": [
+        "12779287.1075859984222.JavaMail.evans@thyme",
+        "25613996.1075859905392.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_california_power_exchange",
+      "project_name": "California Power Exchange Overscheduling Response",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mary Hain",
+          "email_address": "mary.hain@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "Mark Palmer",
+          "email_address": "mark.palmer@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Richard Shapiro",
+          "email_address": "richard.shapiro@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Richard Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Christian Yoder",
+          "email_address": "christian.yoder@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Tim Belden",
+          "email_address": "tim.belden@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Preparing a response to the California Power Exchange regarding allegations of overscheduling and potential legal implications.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting a complaint to FERC",
+        "Planning a public relations strategy"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "31464451.1075860568931.JavaMail.evans@thyme",
+        "2018668.1075860516462.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_hki_meeting",
+      "project_name": "Helsinki Meeting Preparation",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Fernley Dyson",
+          "email_address": "fernley.dyson@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sharron Westbrook",
+          "email_address": "sharron.westbrook@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sally Beck",
+          "email_address": "sally.beck@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ted Murphy",
+          "email_address": "ted.murphy@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Wes Colwell",
+          "email_address": "wes.colwell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for the meeting on Helsinki with Joe Sutton, including printing presentations and supplementary documents.",
+      "progress_status": "active",
+      "key_activities": [
+        "Prepare presentation for meeting",
+        "Print color copies for attendees",
+        "Distribute supplementary documents"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "27944602.1075855822815.JavaMail.evans@thyme",
+        "14460616.1075855876254.JavaMail.evans@thyme",
+        "27890958.1075855809843.JavaMail.evans@thyme",
+        "3548156.1075855822837.JavaMail.evans@thyme",
+        "22361164.1075855876232.JavaMail.evans@thyme",
+        "28562955.1075855809820.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_reliant_energy_services",
+      "project_name": "Reliant Energy Services, Inc.",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tanya Rohauer",
+          "email_address": "tanya.rohauer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Inquiry regarding the status of Reliant Energy Services, Inc. compliance issues.",
+      "progress_status": "unknown",
+      "key_activities": [
+        "Follow up on compliance issues",
+        "Determine if anyone is addressing the matter"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4419332.1075844538366.JavaMail.evans@thyme",
+        "17090982.1075844339548.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_cfe_bidder",
+      "project_name": "CFE Bidder Communication",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Jaime Williams",
+          "email_address": "jaime.williams@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Dasovich",
+          "email_address": "jeff.dasovich@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Communication regarding the need to talk to the CFE Bidder by Monday.",
+      "progress_status": "active",
+      "key_activities": [
+        "Send address details",
+        "Coordinate communication with CFE Bidder"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "1580065.1075843092695.JavaMail.evans@thyme",
+        "11931066.1075842940608.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_hlp_january_numbers",
+      "project_name": "HL&P January 2000 Reporting",
+      "project_domain": "finance",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Kimberly Vaughn",
+          "email_address": "kimberly.vaughn@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Janet Wallis",
+          "email_address": "janet.wallis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Howard Camp",
+          "email_address": "howard.camp@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Anita Luong",
+          "email_address": "anita.luong@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Distribution of January numbers for HL&P.",
+      "progress_status": "active",
+      "key_activities": [
+        "Compile January financial numbers",
+        "Distribute reports to relevant stakeholders"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "29665816.1075854051576.JavaMail.evans@thyme",
+        "29875981.1075854030979.JavaMail.evans@thyme",
+        "12955195.1075854122814.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_genco_map",
+      "project_name": "Genco Mapping",
+      "project_domain": "other",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Benjamin Rogers",
+          "email_address": "benjamin.rogers@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jason Wiesepape",
+          "email_address": "jason.wiesepape@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Creation of a map for Genco and gathering additional summary information.",
+      "progress_status": "active",
+      "key_activities": [
+        "Develop Genco map",
+        "Collect summary information"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4785325.1075863708188.JavaMail.evans@thyme",
+        "22018369.1075863708708.JavaMail.evans@thyme",
+        "26839421.1075863708858.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_ba_project_report",
+      "project_name": "Brazil Deal Flow Reporting",
+      "project_domain": "other",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sami Arap",
+          "email_address": "sami.arap@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Frank Davis",
+          "email_address": "frank.davis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sheri Thomas",
+          "email_address": "sheri.thomas@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Doug Paterson",
+          "email_address": "doug.paterson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shari Stack",
+          "email_address": "shari.stack@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Saeed Raja",
+          "email_address": "saeed.raja@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Stanley Horton",
+          "email_address": "stanley.horton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Molly Harris",
+          "email_address": "molly.harris@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Regina Perkins",
+          "email_address": "regina.perkins@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "Edward Terry",
+          "email_address": "edward.terry@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Katherine Kelly",
+          "email_address": "katherine.kelly@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "George Smith",
+          "email_address": "george.smith@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Establishing a deal flow report for Brazil similar to those in Houston and Argentina.",
+      "progress_status": "active",
+      "key_activities": [
+        "Requesting inclusion in deal report circulation",
+        "Coordinating for a seminar on deal policies"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "19769911.1075844538389.JavaMail.evans@thyme",
+        "22205353.1075844339571.JavaMail.evans@thyme",
+        "20696044.1075847168313.JavaMail.evans@thyme",
+        "11619241.1075846928689.JavaMail.evans@thyme",
+        "13174810.1075847168336.JavaMail.evans@thyme",
+        "31347183.1075846928711.JavaMail.evans@thyme",
+        "29516528.1075844946018.JavaMail.evans@thyme",
+        "23395940.1075844933135.JavaMail.evans@thyme",
+        "1914501.1075847168516.JavaMail.evans@thyme",
+        "14319043.1075846928988.JavaMail.evans@thyme",
+        "4381176.1075854052866.JavaMail.evans@thyme",
+        "9788139.1075854183826.JavaMail.evans@thyme",
+        "22088035.1075854029655.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_internal_pool_meeting",
+      "project_name": "Internal Pool Meeting",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Scotty Gilbert",
+          "email_address": "scotty.gilbert@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Heather Choate",
+          "email_address": "heather.choate@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Randall Gay",
+          "email_address": "randall.gay@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Katherine Kelly",
+          "email_address": "katherine.kelly@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "George Smith",
+          "email_address": "george.smith@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Edward Terry",
+          "email_address": "edward.terry@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Pat Clynes",
+          "email_address": "pat.clynes@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Meeting scheduled to discuss the transition from internal pools to service contract pools.",
+      "progress_status": "planning",
+      "key_activities": [
+        "schedule meeting",
+        "discuss transition"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "8067019.1075854051599.JavaMail.evans@thyme",
+        "5114700.1075854030957.JavaMail.evans@thyme",
+        "23160567.1075854051710",
+        "13745801.1075854030845"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_midtex_pipeline_deals",
+      "project_name": "MidTex Pipeline Purchase Deals",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Thu Nguyen",
+          "email_address": "thu.nguyen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on scheduling purchase deals on MidTex Pipeline at specific meters.",
+      "progress_status": "active",
+      "key_activities": [
+        "schedule deals",
+        "discuss meter allocations"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "5381022.1075854051510.JavaMail.evans@thyme",
+        "6888074.1075854160147.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_ces_sale_mainline",
+      "project_name": "CES Sale at Mainline",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Chris Germany",
+          "email_address": "chris.germany@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Cynthia Franklin",
+          "email_address": "cynthia.franklin@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Victor Lamadrid",
+          "email_address": "victor.lamadrid@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Sale of CES gas at CGLF Mainline with details on customer and deal specifics.",
+      "progress_status": "active",
+      "key_activities": [
+        "Confirm sale details",
+        "Coordinate with customer"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "30725559.1075853731635",
+        "12194593.1075853714005"
+      ]
+    },
+    {
+      "project_id": "proj_event_kellogg_class_real_options",
+      "project_name": "Kellogg Class on Real Options",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Vince J Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jodi Coulter",
+          "email_address": "jodi.coulter@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Christopher P. Swenson",
+          "email_address": "c-swenson@kellogg.nwu.edu",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Shirley Crenshaw",
+          "email_address": "shirley.crenshaw@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion about the Kellogg class focusing on real options and potential collaboration with Enron.",
+      "progress_status": "active",
+      "key_activities": [
+        "Setting up a conference call to discuss real options applications",
+        "Providing Enron's insights on real options for the class"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "29651169.1075857059374.JavaMail.evans@thyme",
+        "32653427.1075856945047.JavaMail.evans@thyme",
+        "14477786.1075857001921.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_power_transmission_workshop",
+      "project_name": "Power Transmission Workshop",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Vince J Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Peter Augustini",
+          "email_address": "paugustini@CERA.com",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Invitation to participate in a workshop on power transmission as part of CERA's study.",
+      "progress_status": "active",
+      "key_activities": [
+        "Enrollment in the workshop for a special fee",
+        "Discussion on key issues and uncertainties in the electric transmission business"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "31725029.1075856801280.JavaMail.evans@thyme",
+        "8210220.1075856944975.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_grms_project",
+      "project_name": "Global Risk Monitoring System (GRMS)",
+      "project_domain": "other",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Vince J Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ted Murphy",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Bjorn Hagelmann",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "William S Bradford",
+          "email_address": "william.bradford@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Jonathan Le",
+          "email_address": "jonathan.le@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Gary Hickerson",
+          "email_address": "gary.hickerson@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Philippe A Bibi",
+          "email_address": "philippe.bibi@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Rick Buy",
+          "email_address": "rick.buy@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mike McConnell",
+          "email_address": "mike.mcconnell@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Discussion regarding the GRMS project and concerns about resource allocation.",
+      "progress_status": "active",
+      "key_activities": [
+        "Addressing resource allocation issues",
+        "Updating on project progress and challenges"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "22646049.1075856801303.JavaMail.evans@thyme",
+        "17818856.1075856944951.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_lsu_seminar_visit",
+      "project_name": "LSU Seminar Visit",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jim Garven",
+          "email_address": "jgarven@lsu.edu",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Vince Kaminski is preparing for a seminar visit at LSU, coordinating materials and presentations.",
+      "progress_status": "active",
+      "key_activities": [
+        "Preparing article reprints for seminar",
+        "Creating PowerPoint presentations for student and faculty meetings"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "13973055.1075856774761.JavaMail.evans@thyme",
+        "5578961.1075856944901.JavaMail.evans@thyme",
+        "9431007.1075857001778.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_energy_derivatives_courses",
+      "project_name": "Energy Derivatives Courses",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Brennan",
+          "email_address": "Lacima@compuserve.com",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Coordination for upcoming energy derivatives courses in Houston and London.",
+      "progress_status": "active",
+      "key_activities": [
+        "Discussing course details and participant reservations",
+        "Planning meetings with relevant Enron personnel"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "4232998.1075856801329.JavaMail.evans@thyme",
+        "14529268.1075856944927.JavaMail.evans@thyme",
+        "29358164.1075857001804.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_cove_point_open_season",
+      "project_name": "Cove Point Open Season",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Shelley Corman",
+          "email_address": "shelley.corman@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Doug Arnell",
+          "email_address": "doug.arnell@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Discussion regarding regulatory background for the Cove Point Open Season.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing regulatory issues",
+        "Preparing documentation for compliance"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "25280645.1075844933031.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_risk_book",
+      "project_name": "Regulatory Risk Book",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Benjamin Rogers",
+          "email_address": "benjamin.rogers@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rodney Malcolm",
+          "email_address": "rodney.malcolm@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the Regulatory Risk Book and information gathering.",
+      "progress_status": "active",
+      "key_activities": [
+        "Information gathering",
+        "Coordination with structuring team"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "26620597.1075857243556.JavaMail.evans@thyme",
+        "28950257.1075857262529.JavaMail.evans@thyme",
+        "29716804.1075857170744.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_midcon_volume_increase",
+      "project_name": "Increase Volume into Midcon",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Ami Chokshi",
+          "email_address": "ami.chokshi@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "George Grant",
+          "email_address": "george.grant@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kyle Lilly",
+          "email_address": "kyle.lilly@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Carlos Rodriguez",
+          "email_address": "carlos.rodriguez@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Thu Nguyen",
+          "email_address": "thu.nguyen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on increasing volume into the Midcon market.",
+      "progress_status": "active",
+      "key_activities": [
+        "Volume increase planning",
+        "Coordination with Reliant Energy"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11006396.1075854051864.JavaMail.evans@thyme",
+        "8330593.1075854030684.JavaMail.evans@thyme",
+        "20020193.1075854115462.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_personal_days_policy",
+      "project_name": "Personal Days Policy Implementation",
+      "project_domain": "HR",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Shirley Crenshaw",
+          "email_address": "shirley.crenshaw@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Vince Kaminski",
+          "email_address": "vince.kaminski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Stinson Gibner",
+          "email_address": "stinson.gibner@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Implementation of a new policy allowing personal days for employees.",
+      "progress_status": "active",
+      "key_activities": [
+        "Policy communication",
+        "Employee notification"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "21497591.1075856801403.JavaMail.evans@thyme",
+        "3684645.1075856774656.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_kerr_mcgee_meeting",
+      "project_name": "Kerr McGee Meeting",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Tricia Bowen",
+          "email_address": "tricia.bowen@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "George Smith",
+          "email_address": "george.smith@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Ami Chokshi",
+          "email_address": "ami.chokshi@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Meeting to discuss roles and responsibilities in maintaining Kerr McGee tickets in Sitara.",
+      "progress_status": "active",
+      "key_activities": [
+        "discuss roles",
+        "clarify responsibilities"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "28417219.1075854051998.JavaMail.evans@thyme",
+        "3165672.1075854030565.JavaMail.evans@thyme",
+        "7097356.1075854052042.JavaMail.evans@thyme",
+        "14118712.1075854160016.JavaMail.evans@thyme",
+        "2482584.1075854172541.JavaMail.evans@thyme",
+        "30052791.1075854030521.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_well_head_follow_up_meeting",
+      "project_name": "Well-Head Nomination Process Follow-up Meeting",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Ragayle Pellum",
+          "email_address": "ragayle.pellum@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tom Acton",
+          "email_address": "tom.acton@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Julie Meyers",
+          "email_address": "julie.meyers@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Pat Clynes",
+          "email_address": "pat.clynes@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Follow-up meeting to discuss the Well-Head Nomination Process.",
+      "progress_status": "active",
+      "key_activities": [
+        "discuss nomination process",
+        "address issues"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "26154593.1075854051953.JavaMail.evans@thyme",
+        "3187419.1075854030611.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_finance_weekly_cost_summary",
+      "project_name": "Weekly Cost Summary",
+      "project_domain": "finance",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Amy Copeland",
+          "email_address": "amy.copeland@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Delainey",
+          "email_address": "david.delainey@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Mike Miller",
+          "email_address": "mike.miller@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Ozzie Pagan",
+          "email_address": "ozzie.pagan@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Distribution of the weekly cost reports for review.",
+      "progress_status": "active",
+      "key_activities": [
+        "compile cost reports",
+        "distribute to stakeholders"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "12472015.1075857269423.JavaMail.evans@thyme",
+        "28275997.1075857181884.JavaMail.evans@thyme",
+        "19373378.1075857170722.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_union_gas_thamm",
+      "project_name": "Union Gas - Thamm #1",
+      "project_domain": "operations",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Vance Taylor",
+          "email_address": "vance.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tom Acton",
+          "email_address": "tom.acton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bryan Hull",
+          "email_address": "bryan.hull@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Meyers",
+          "email_address": "julie.meyers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Creation of a deal ticket for the Thamm #1 well based on first delivery.",
+      "progress_status": "active",
+      "key_activities": [
+        "Creating a baseload firm deal ticket",
+        "Gathering data for forecasting reserves"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "32823887.1075854052065.JavaMail.evans@thyme",
+        "33078156.1075854189162.JavaMail.evans@thyme",
+        "24751850.1075854030498.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_bankruptcy_code_revisions",
+      "project_name": "Bankruptcy Code Revisions",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Carol St Clair",
+          "email_address": "carol.clair@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Jeffrey Keeler",
+          "email_address": "jeffrey.keeler@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Update on the status of proposed changes to the derivatives section of the bankruptcy code amendments.",
+      "progress_status": "active",
+      "key_activities": [
+        "Senate moving forward with bankruptcy legislation",
+        "Technical corrections on production payments included",
+        "Discussions with House Judiciary Committee on amendments"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "6751120.1075859984413.JavaMail.evans@thyme",
+        "33046593.1075859905607.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_pge_sampling_report",
+      "project_name": "Puget Sound Energy, Inc.",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rod Nelson",
+          "email_address": "rod.nelson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tanya Rohauer",
+          "email_address": "tanya.rohauer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tracy Ngo",
+          "email_address": "tracy.ngo@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Negotiated Annex A with the counterparty and its lawyer for an 8-month financial deal effective 2/1/00. The counterparty is eager to receive an ISDA to govern this transaction and future transactions.",
+      "progress_status": "active",
+      "key_activities": [
+        "Negotiated terms with counterparty",
+        "Prepared ISDA documentation"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "24260312.1075844538570.JavaMail.evans@thyme",
+        "9671369.1075844339777.JavaMail.evans@thyme",
+        "1984174.1075844538615.JavaMail.evans@thyme",
+        "17915985.1075844339825.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_puget_sound_energy",
+      "project_name": "Puget Sound Energy, Inc.",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Rod Nelson",
+          "email_address": "rod.nelson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Negotiation of Annex A for an 8-month financial deal with Puget Sound Energy, including preparation of ISDA documentation.",
+      "progress_status": "active",
+      "key_activities": [
+        "Negotiated Annex A",
+        "Prepared ISDA documentation"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "30998064.1075844457652.JavaMail.evans@thyme",
+        "22393326.1075844339894.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_wall_street_journal_subscription",
+      "project_name": "Wall Street Journal Subscription",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Shirley Crenshaw",
+          "email_address": "shirley.crenshaw@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Sue Rose",
+          "email_address": "mary.rose@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Request for Wall Street Journal subscription for Kevin Kindall.",
+      "progress_status": "active",
+      "key_activities": [
+        "Requested subscription",
+        "Coordinated delivery"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "18913920.1075856801525.JavaMail.evans@thyme",
+        "27129887.1075856774394.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_top_ten_revenues",
+      "project_name": "Top Ten Revenues",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Martha Benner",
+          "email_address": "martha.benner@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Distribution of the 1999 Top Ten customers by revenue for NNG and TW.",
+      "progress_status": "active",
+      "key_activities": [
+        "Compiled revenue data",
+        "Distributed information to relevant parties"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "26370445.1075842455138.JavaMail.evans@thyme",
+        "10747135.1075842494609.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_midtex_meeting",
+      "project_name": "MidTex Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Thu Nguyen",
+          "email_address": "thu.nguyen@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Aimee Lannou",
+          "email_address": "aimee.lannou@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "George Grant",
+          "email_address": "george.grant@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Robert Lloyd",
+          "email_address": "robert.lloyd@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Clem Cernosek",
+          "email_address": "clem.cernosek@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Jennifer Pattison",
+          "email_address": "jennifer.pattison@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "O'Neal Winfree",
+          "email_address": "o'neal.winfree@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Scheduling a meeting for the MidTex team to discuss ongoing activities.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Scheduling meeting for team discussion",
+        "Confirming availability of team members"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "9296940.1075854052376.JavaMail.evans@thyme",
+        "3284220.1075854030159.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_transwestern_facilities",
+      "project_name": "Transwestern's Facilities List",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Larry Campbell",
+          "email_address": "larry.campbell@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Bret Reich",
+          "email_address": "bret.reich@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Butch Russell",
+          "email_address": "butch.russell@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Arnie Bailey",
+          "email_address": "arnie.bailey@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Steve SanMiguel",
+          "email_address": "steve.sanmiguel@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Rich Jolly",
+          "email_address": "rich.jolly@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "William Kendrick",
+          "email_address": "william.kendrick@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Gary Maestas",
+          "email_address": "gary.maestas@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Providing a list of priority sites with running horsepower and emissions data.",
+      "progress_status": "active",
+      "key_activities": [
+        "Compiling facilities list",
+        "Identifying emissions data"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "8549390.1075851896105.JavaMail.evans@thyme",
+        "31632992.1075851918758.JavaMail.evans@thyme",
+        "6267932.1075851879768.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_tva_letter",
+      "project_name": "TVA Energy Purchase Position",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Elizabeth Sager",
+          "email_address": "elizabeth.sager@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brenda Whitehead",
+          "email_address": "brenda.whitehead@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Christi Nicolay",
+          "email_address": "christi.nicolay@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Cynthia Sandherr",
+          "email_address": "cynthia.sandherr@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Hartsoe",
+          "email_address": "joe.hartsoe@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Richard Shapiro",
+          "email_address": "richard.shapiro@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kathleen Magruder",
+          "email_address": "kathleen.magruder@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Leslie Lawner",
+          "email_address": "leslie.lawner@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Richard Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Delainey",
+          "email_address": "david.delainey@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ben Jacoby",
+          "email_address": "ben.jacoby@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeffrey Keeler",
+          "email_address": "jeffrey.keeler@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation and review of TVA letter related to energy purchase position.",
+      "progress_status": "active",
+      "key_activities": [
+        "drafting TVA letter",
+        "reviewing compliance requirements"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "13304813.1075859550207.JavaMail.evans@thyme",
+        "18569974.1075859515634.JavaMail.evans@thyme",
+        "18343500.1075848075846.JavaMail.evans@thyme",
+        "1311715.1075846391007.JavaMail.evans@thyme",
+        "7593047.1075851051053.JavaMail.evans@thyme",
+        "20140929.1075846146841.JavaMail.evans@thyme",
+        "19049997.1075848075893.JavaMail.evans@thyme",
+        "2958825.1075846390983.JavaMail.evans@thyme",
+        "19714350.1075851051006.JavaMail.evans@thyme",
+        "268928.1075846146889.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_market_affiliate_presentation",
+      "project_name": "Market Affiliate Presentation",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Virginia O'Neill",
+          "email_address": "virginia.o'neill@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Planning for a make-up session for the Market Affiliate presentation.",
+      "progress_status": "planning",
+      "key_activities": [
+        "schedule make-up session",
+        "confirm attendance"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "4407488.1075842494653.JavaMail.evans@thyme",
+        "16792315.1075842520966.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_bridgeback_error",
+      "project_name": "Bridgeback Error Resolution",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Aimee Lannou",
+          "email_address": "aimee.lannou@enron.com",
+          "role": "owner",
+          "confidence": 0.9
+        },
+        {
+          "name": "Daren Farmer",
+          "email_address": "daren.farmer@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Fred Boas",
+          "email_address": "fred.boas@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Addressing a bridgeback error at Meter 1450 due to an expired deal.",
+      "progress_status": "active",
+      "key_activities": [
+        "extend deal",
+        "create new deal"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "1976085.1075854052528.JavaMail.evans@thyme",
+        "14518624.1075854029976.JavaMail.evans@thyme",
+        "13481195.1075854123011.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_bnsf_negotiation",
+      "project_name": "BNSF Right of Way Negotiation",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "owner",
+          "confidence": 0.9
+        },
+        {
+          "name": "Kevin Hyatt",
+          "email_address": "kevin.hyatt@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Lorraine Lindberg",
+          "email_address": "lorraine.lindberg@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Discussing the challenges and strategies for negotiating a right of way deal with BNSF railroad.",
+      "progress_status": "active",
+      "key_activities": [
+        "evaluate negotiation strategies",
+        "assess ROW options"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "21140656.1075842455161.JavaMail.evans@thyme",
+        "22022840.1075842494678.JavaMail.evans@thyme",
+        "30584704.1075842520944.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_flag_football_roster",
+      "project_name": "Flag Football Roster",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Eric Bass",
+          "email_address": "eric.bass@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Danny Campbell",
+          "email_address": "danny.campbell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brian Hoskins",
+          "email_address": "brian.hoskins@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Compilation of a prospective roster for a flag football team involving Enron employees.",
+      "progress_status": "active",
+      "key_activities": [
+        "Creating roster",
+        "Coordinating game schedule"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "18138740.1075854622219.JavaMail.evans@thyme",
+        "27468245.1075854706336.JavaMail.evans@thyme",
+        "24917643.1075854730762.JavaMail.evans@thyme",
+        "20239487.1075854617994.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_gallup_request_rehearing",
+      "project_name": "Gallup Request for Rehearing",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Martha Benner",
+          "email_address": "martha.benner@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Susan Scott",
+          "email_address": "susan.scott@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steven Harris",
+          "email_address": "steven.harris@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kevin Hyatt",
+          "email_address": "kevin.hyatt@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lorraine Lindberg",
+          "email_address": "lorraine.lindberg@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Donna Martens",
+          "email_address": "donna.martens@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Kay Miller",
+          "email_address": "mary.kay.miller@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Keith Petersen",
+          "email_address": "keith.petersen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Drafting a request for rehearing related to Gallup, incorporating comments from various contributors.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting request",
+        "Incorporating comments"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "3136926.1075842455184.JavaMail.evans@thyme",
+        "32493920.1075842494701.JavaMail.evans@thyme",
+        "29573322.1075842520921.JavaMail.evans@thyme",
+        "32470155.1075842424691.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_gallup_rehearing",
+      "project_name": "Gallup Request for Rehearing",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Susan Scott",
+          "email_address": "susan.scott@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Steven Harris",
+          "email_address": "steven.harris@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kevin Hyatt",
+          "email_address": "kevin.hyatt@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lorraine Lindberg",
+          "email_address": "lorraine.lindberg@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Donna Martens",
+          "email_address": "donna.martens@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Kay Miller",
+          "email_address": "mary.miller@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Keith Petersen",
+          "email_address": "keith.petersen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Srdjan Stojic",
+          "email_address": "sstojic@gbmdc.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Frank Kelly",
+          "email_address": "fkelly@gbmdc.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion and drafting of a request for rehearing regarding the Gallup case, focusing on confidentiality of agreements.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing Susan's draft",
+        "Researching confidentiality cases",
+        "Drafting a revised request for rehearing"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "26936045.1075842494726.JavaMail.evans@thyme",
+        "19247593.1075842520898.JavaMail.evans@thyme",
+        "30181904.1075842424716.JavaMail.evans@thyme",
+        "28389661.1075846722232.JavaMail.evans@thyme",
+        "21206781.1075846739570.JavaMail.evans@thyme",
+        "15391856.1075846658069.JavaMail.evans@thyme",
+        "3018571.1075842494772.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_safety_coordinators_workshop",
+      "project_name": "Safety Coordinators Workshop",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Drew Fossum",
+          "email_address": "drew.fossum@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Michel Nelson",
+          "email_address": "michel.nelson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jim Talcott",
+          "email_address": "jim.talcott@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Presentation and discussion of the Oelwein Incident at the Safety Coordinators Workshop.",
+      "progress_status": "completed",
+      "key_activities": [
+        "Conducting the workshop",
+        "Presenting the Oelwein Incident",
+        "Gathering feedback from attendees"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "31276655.1075842494748.JavaMail.evans@thyme",
+        "22036027.1075842520874.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_translation_policy",
+      "project_name": "Compliance with Translation Policy for Trading",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "reviewer",
+          "confidence": 0.9
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "reviewer",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Translation of the Argentine Derivatives Association draft document for compliance review.",
+      "progress_status": "active",
+      "key_activities": [
+        "Translating draft documents",
+        "Reviewing translations for compliance"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "323578.1075844513327.JavaMail.evans@thyme",
+        "10652158.1075844447184.JavaMail.evans@thyme",
+        "29284452.1075844339940.JavaMail.evans@thyme",
+        "22471484.1075860045760.JavaMail.evans@thyme",
+        "2849043.1075859905831.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "2000-W05",
+  "num_emails": 1701
+}

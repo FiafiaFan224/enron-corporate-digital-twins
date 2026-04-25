@@ -1,0 +1,1792 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Draft Products Activation Request",
+      "description": "Mike Grigsby requests the activation of multiple draft products, including restricted items, showcasing the complexity of financial operations at Enron.",
+      "why_interesting": "This email highlights the intricate nature of financial products and the urgency in activating them, reflecting the high-stakes environment of Enron's trading operations.",
+      "historical_context": "This was during a time when Enron was heavily involved in innovative financial products, which later became a focal point in discussions about their business practices.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "4807828.1075855619845.JavaMail.evans@thyme",
+          "date": "Mon, 1 Jan 2001 12:35:00 -0800 (PST)",
+          "from": "mike.grigsby@enron.com",
+          "subject": "Activate products",
+          "relevant_excerpt": "Please activate all draft products in finswaps, and nontx phys and phys index (all terms) including restricted SJ.",
+          "relevance": "This excerpt shows the operational complexity and urgency in Enron's trading environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Internal Debate on Research Sharing",
+      "description": "An internal discussion reveals concerns about sharing proprietary research with hedge funds, indicating a tension between collaboration and confidentiality.",
+      "why_interesting": "This reflects the competitive nature of the financial industry and the challenges companies face in balancing transparency with proprietary information.",
+      "historical_context": "This was a period when financial firms were increasingly scrutinized for their research practices, leading to tighter regulations in the industry.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "17586663.1075847454664.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 09:00:00 -0800 (PST)",
+          "from": "hunter.shively@enron.com",
+          "subject": "RE: New York Office Requests",
+          "relevant_excerpt": "Do we want to keep sending her the information or limit it to certain pieces of research?",
+          "relevance": "This excerpt highlights the internal debate about the value and risks of sharing internal research."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "prediction",
+      "title": "Market Trends and Stock Predictions",
+      "description": "Jeff Dasovich shares a concerning stock trend regarding Edison, hinting at broader market implications.",
+      "why_interesting": "This email indicates a level of foresight regarding market movements, which is crucial for investment strategies.",
+      "historical_context": "This was shortly before the dot-com bubble burst, and such insights were critical for navigating turbulent markets.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "33416179.1075843838256.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 07:26:00 -0800 (PST)",
+          "from": "jeff.dasovich@enron.com",
+          "subject": "Re: PUC DRAFT Decision",
+          "relevant_excerpt": "If it's any indication, Edison was down 2.75 today. Not pretty.",
+          "relevance": "This excerpt shows a real-time reaction to market trends, reflecting the urgency and stakes involved."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "innovation",
+      "title": "Regulatory Win for Enron",
+      "description": "Mark Schroeder announces a regulatory win regarding the Skagerrak cable, which enhances trading capabilities for Enron.",
+      "why_interesting": "This reflects Enron's proactive approach to regulatory changes and their strategic advantage in energy trading.",
+      "historical_context": "This was a time when regulatory changes were pivotal in shaping the energy market landscape.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "19884100.1075848203816.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 01:59:00 -0800 (PST)",
+          "from": "mark.schroeder@enron.com",
+          "subject": "Skagerrak/D-G border",
+          "relevant_excerpt": "A regulatory 'win' for Enron, for those keeping score.",
+          "relevance": "This excerpt highlights a significant achievement in regulatory navigation, showcasing Enron's strategic operations."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "humor",
+      "title": "College Football Banter",
+      "description": "Darron Giron humorously reflects on college football, showcasing a lighter side amidst serious business discussions.",
+      "why_interesting": "This email provides a glimpse into the personal interests of employees, revealing a more relatable side of corporate culture.",
+      "historical_context": "This was during a time when college football was a significant cultural phenomenon in the U.S.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "6270292.1075854366967.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 03:56:00 -0800 (PST)",
+          "from": "darron.giron@enron.com",
+          "subject": "Re: Pressure",
+          "relevant_excerpt": "You had to love OSU kicking the shit out of the domers.",
+          "relevance": "This excerpt showcases the camaraderie and humor among employees, making the corporate environment more relatable."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Drafting Agreements with Caution",
+      "description": "Gerald Nemec shares a rough draft of an O&M Agreement, highlighting the importance of clarity and caution in legal documents. He notes that there are several blanks and questions that need clarification before sending it to the operator.",
+      "why_interesting": "This reflects a meticulous approach to business agreements, emphasizing the need for thoroughness in legal matters, which is crucial in corporate environments.",
+      "historical_context": "In the early 2000s, the importance of clear legal documentation was becoming increasingly recognized in corporate America, especially in the wake of financial scandals.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "10470936.1075842901180.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 06:51:00 -0800 (PST)",
+          "from": "gerald.nemec@enron.com",
+          "subject": "O&M Agreement Draft",
+          "relevant_excerpt": "Attached is a very rough draft of the O&M Agreement based on our discussions. There are several blanks concerning the numbers and I have noted several questions throughout the agreement that need further clarification.",
+          "relevance": "This excerpt shows the careful consideration taken in drafting legal agreements, which is vital in business practices."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Sports Rivalry Humor",
+      "description": "Eric Bass humorously argues for Texas's claim to a national championship based on convoluted logic involving past game outcomes, showcasing the playful banter among colleagues.",
+      "why_interesting": "This exchange highlights the light-hearted culture within the company, where sports rivalries can lead to humorous debates among employees.",
+      "historical_context": "Sports rivalries are a common cultural phenomenon, and this email captures the spirit of friendly competition that can exist in workplaces.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "32899573.1075854739751.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 08:29:00 -0800 (PST)",
+          "from": "eric.bass@enron.com",
+          "subject": "Re: FW: Big commitment",
+          "relevant_excerpt": "get real . . . one 8-4 season after a decade of failure does not a championship caliber program make.",
+          "relevance": "This humorous take on sports rivalry reflects the camaraderie and banter that can exist in corporate environments."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "personal",
+      "title": "Office Outing for the Orange Bowl",
+      "description": "Sally Beck announces her absence from the office due to attending the Orange Bowl, revealing a personal connection to sports and the culture of taking time off for events.",
+      "why_interesting": "This shows the blend of personal life and work culture, where employees feel comfortable sharing their plans and taking time off for significant events.",
+      "historical_context": "In the early 2000s, attending major sports events was a common practice, reflecting a culture that valued work-life balance.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "7048016.1075856027177.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 01:55:00 -0800 (PST)",
+          "from": "sally.beck@enron.com",
+          "subject": "Orange Bowl Bound on Wednesday, January 3",
+          "relevant_excerpt": "I will be out of the office on Wednesday, January 3. I am married to an OU graduate, so we are headed to the Orange Bowl to hopefully see Oklahoma hang onto their number 1 ranking.",
+          "relevance": "This excerpt illustrates the personal lives of employees and how they integrate their passions into their work schedules."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Legal Documentation in Corporate America",
+      "description": "Sara Shackleton discusses the amendment to a security agreement, emphasizing the importance of proper documentation and communication with legal teams.",
+      "why_interesting": "This highlights the critical role of legal agreements in corporate operations and the necessity for clear communication in business transactions.",
+      "historical_context": "The early 2000s saw an increased focus on legal compliance and documentation following various corporate scandals.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "15873082.1075844676069.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 10:09:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Amendment to Security Agreement to ISDA Agreement between ENAC and Chase",
+          "relevant_excerpt": "I have reviewed the attachment and it is correct. We should attach and return one to Phil.",
+          "relevance": "This shows the diligence required in legal processes, which is essential for corporate governance."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Daily EOL Summary Review",
+      "description": "Kate Symes sends out a detailed request for her team to review a new version of the EOL Report, emphasizing the importance of accuracy in data reporting. This reflects a culture of accountability and precision within the company.",
+      "why_interesting": "It's fascinating to see how meticulous companies were about data accuracy even in 2001, highlighting a culture of responsibility that is crucial in today's data-driven world.",
+      "historical_context": "This was a time when data analytics was just beginning to gain traction in corporate environments, setting the stage for the big data revolution.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "8852252.1075841886449.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 10:36:00 -0800 (PST)",
+          "from": "kate.symes@enron.com",
+          "subject": "Daily EOL Summary 1/4",
+          "relevant_excerpt": "Please look them over briefly and determine whether or not the data this report pulled in is correct.",
+          "relevance": "This excerpt shows the emphasis on accuracy and the proactive approach to data management."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Happy Hour Plans",
+      "description": "Eric Bass organizes a casual happy hour for colleagues, showcasing a workplace culture that values social interactions among employees.",
+      "why_interesting": "It’s a reminder that even in high-stakes corporate environments, employees prioritize camaraderie and relaxation, which is essential for team bonding.",
+      "historical_context": "In the early 2000s, such informal gatherings were common in corporate culture, fostering relationships that could enhance collaboration.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "11613602.1075854739705.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 08:49:00 -0800 (PST)",
+          "from": "eric.bass@enron.com",
+          "subject": "Happy Hour Friday",
+          "relevant_excerpt": "So, I guess we will plan on meeting at Kenneally's on Friday after work (say 4:30 - 5).",
+          "relevance": "This shows the informal social culture that existed, which is often overlooked in corporate settings."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Early Non-Disclosure Agreements",
+      "description": "Tana Jones sends a proposed Non-Disclosure Agreement (NDA) to Allegro Development Corporation, indicating the importance of confidentiality in business transactions.",
+      "why_interesting": "This reflects the growing trend of protecting intellectual property and sensitive information, which is now a standard practice in business.",
+      "historical_context": "The use of NDAs has become commonplace in the tech and business sectors, but in 2001, it was still gaining traction as companies began to realize the value of their proprietary information.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "30917458.1075857539571.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 07:40:00 -0800 (PST)",
+          "from": "tana.jones@enron.com",
+          "subject": "NDA - Allegro Development Corporation",
+          "relevant_excerpt": "I am attaching our proposed form of Non-Disclosure Agreement.",
+          "relevance": "This highlights the proactive approach to safeguarding business interests, which is crucial in competitive industries."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "personal",
+      "title": "Heart Attack Survival Tips",
+      "description": "Vince Kaminski forwards an email about how to survive a heart attack when alone, showcasing a personal concern for health and safety.",
+      "why_interesting": "This email reveals a human side of corporate professionals, emphasizing the importance of health awareness even amidst busy work schedules.",
+      "historical_context": "Health awareness and emergency preparedness have become increasingly important in corporate culture, reflecting a shift towards employee well-being.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "29740434.1075856462324.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 00:07:00 -0800 (PST)",
+          "from": "vince.kaminski@enron.com",
+          "subject": "FW: HOW TO SURVIVE A HEART ATTACK WHEN ALONE",
+          "relevant_excerpt": "Hopefully, you will never need to USE this information, but it looks like something vital to KNOW.",
+          "relevance": "This excerpt highlights the importance of health education, even in a corporate environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "humor",
+      "title": "Energy Humor Email",
+      "description": "Daniel Casse shares a humorous take on energy news, showing that even in serious industries, humor plays a role in workplace culture.",
+      "why_interesting": "This reflects how humor can be a coping mechanism and a way to build camaraderie among colleagues in high-pressure environments.",
+      "historical_context": "In the early 2000s, the energy sector was facing significant challenges, and humor was a way to lighten the mood.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "14848768.1075848123927.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 10:01:00 -0800 (PST)",
+          "from": "dcasse@whwg.com",
+          "subject": "FW: energy humor",
+          "relevant_excerpt": "I thought I should run it by you before we get our cartoonist working on it.",
+          "relevance": "This shows the creative and humorous side of employees, which is often overlooked in corporate communications."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Drafting a Response to California's Gas Crisis",
+      "description": "Enron was actively preparing a narrative to address the California gas market crisis in early 2001, showcasing their strategic communication efforts with regulators and legislators.",
+      "why_interesting": "This highlights how corporations engage with government entities during crises, emphasizing the importance of public relations and lobbying in the energy sector.",
+      "historical_context": "The California energy crisis of 2000-2001 was a significant event that led to widespread scrutiny of energy companies and regulatory practices.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "3776025.1075843316818.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001",
+          "from": "shelley.corman@enron.com",
+          "subject": "DRAFT Enron California Gas Response",
+          "relevant_excerpt": "Please take a look at the attached draft explanation of recent events in the California gas market.",
+          "relevance": "This email illustrates Enron's proactive approach to addressing regulatory concerns during a critical time."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Internal Communication on Sports and Fun",
+      "description": "An employee email exchange reveals a light-hearted discussion about organizing a happy hour for colleagues, reflecting a culture of camaraderie and socializing within the company.",
+      "why_interesting": "It shows that even in a high-pressure corporate environment, employees valued social interactions and team bonding.",
+      "historical_context": "This kind of informal communication is often overlooked in corporate settings but is essential for building workplace relationships.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "17284288.1075844802185.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001",
+          "from": "eric.bass@enron.com",
+          "subject": "Re: Bouche",
+          "relevant_excerpt": "I was wondering if ya'll wanted to have a happy hour on Friday for Tim and Louise in honor of their recent engagement.",
+          "relevance": "This email highlights the social culture at Enron, emphasizing the importance of celebrating personal milestones."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Early Adoption of Environmental Assessments",
+      "description": "Enron was discussing environmental assessments for properties, indicating an early recognition of the importance of environmental due diligence in business transactions.",
+      "why_interesting": "This foresight into environmental considerations in business practices was ahead of its time, especially considering today's focus on sustainability.",
+      "historical_context": "The early 2000s were a time when corporate responsibility regarding environmental issues was just beginning to gain traction.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "28458001.1075842841326.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001",
+          "from": "steve.hooser@enron.com",
+          "subject": "Alamac Environmental Assessment Meeting",
+          "relevant_excerpt": "Can you or your environmental guy attend this meeting? I'm concerned about what the recommendation of installing monitoring wells...",
+          "relevance": "This email shows Enron's proactive approach to environmental risk management, which is crucial in today's business landscape."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "irony or humor",
+      "title": "Game Day Disappointment",
+      "description": "An employee humorously reflects on a disappointing football game experience, revealing a lighter side of corporate communication amidst serious business discussions.",
+      "why_interesting": "It shows that employees shared personal experiences and humor, making the corporate environment more relatable and human.",
+      "historical_context": "Sports have always been a bonding activity in corporate culture, and this exchange illustrates that even in high-stakes environments, employees find time to connect over shared interests.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "17284288.1075844802185.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001",
+          "from": "eric.bass@enron.com",
+          "subject": "Re: Bouche",
+          "relevant_excerpt": "great game . . . terrible result. i can't really be disappointed the play of simms or the WRs (dropped passes).",
+          "relevance": "This email captures a humorous take on a sports event, showcasing the lighter side of employee interactions."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Proactive Legal Communication",
+      "description": "Enron's legal team was actively communicating about changes in registered agents, reflecting the importance of legal diligence in corporate operations.",
+      "why_interesting": "This highlights the behind-the-scenes work that ensures compliance and operational integrity within a large corporation.",
+      "historical_context": "Legal and compliance issues have become increasingly important in corporate governance, especially following the Enron scandal.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "29786755.1075842555548.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001",
+          "from": "drew.fossum@enron.com",
+          "subject": "Change of registered agent",
+          "relevant_excerpt": "pls forward to all TW and NN legal attorneys and staff--Hou and OMa.",
+          "relevance": "This email emphasizes the importance of legal communication and the proactive measures taken by Enron's legal team."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Urgent Amendments in Energy Agreements",
+      "description": "Emails reveal a frantic push to finalize amendments to energy agreements, showcasing the high-stakes nature of the energy market in California during a crisis.",
+      "why_interesting": "The urgency and complexity of these agreements highlight the intense pressure companies faced during California's energy crisis, making it a fascinating insight into corporate operations under stress.",
+      "historical_context": "This was during a time when California was grappling with severe electricity shortages, leading to significant financial and operational challenges for energy companies.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "10457728.1075845804856.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 00:30:00 -0800 (PST)",
+          "from": "kay.mann@enron.com",
+          "subject": "ENA/Sweetgum Amendment Letters",
+          "relevant_excerpt": "We really need to get this amendment signed today. Please do what you can to expedite.",
+          "relevance": "This email illustrates the urgency and importance of finalizing amendments in a critical business environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "technology",
+      "title": "Early Adoption of Online Resources",
+      "description": "An employee shared a link to a gas fundamentals website, indicating early recognition of the importance of online resources for industry knowledge.",
+      "why_interesting": "This shows how even in 2001, companies were starting to leverage the internet for information sharing, a practice that is now ubiquitous in business.",
+      "historical_context": "This was a time when the internet was still relatively new in the corporate world, making this email a glimpse into the future of business communication.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "8212454.1075851679720.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 02:49:00 -0800 (PST)",
+          "from": "v.weldon@enron.com",
+          "subject": "Link to Gas Fundamentals Website",
+          "relevant_excerpt": "Here's the link to the gas fundamentals website that I mentioned. It has a wealth of information on it.",
+          "relevance": "This email highlights the proactive approach to utilizing online resources for business intelligence."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "Casual Office Interactions",
+      "description": "An employee casually asks about picking up a jacket, revealing a relaxed office culture amidst serious business dealings.",
+      "why_interesting": "This snippet provides a humanizing glimpse into the everyday interactions of employees, contrasting with the high-pressure environment of the energy crisis.",
+      "historical_context": "In the midst of corporate turmoil, it's refreshing to see employees maintaining personal connections and casual communication.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "32224829.1075849771085.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 07:36:00 -0800 (PST)",
+          "from": "matthew.lenhart@enron.com",
+          "subject": "Re:",
+          "relevant_excerpt": "i need to pick up my jacket tonight. will you be there around 7?",
+          "relevance": "This email showcases the lighter side of office life, making it relatable and engaging."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "innovation",
+      "title": "Proactive Crisis Communication",
+      "description": "A statement regarding California's electricity situation emphasizes the need for better regulatory practices, showcasing a proactive approach to crisis communication.",
+      "why_interesting": "The foresight in addressing regulatory failures reflects a deeper understanding of the market dynamics, which is crucial for stakeholders.",
+      "historical_context": "This was during a pivotal moment in California's energy history, where lessons learned could shape future policies.",
+      "excitement_level": 9,
+      "references": [
+        {
+          "email_id": "10166212.1075844255439.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 09:10:00 -0800 (PST)",
+          "from": "cynthia.sandherr@enron.com",
+          "subject": "Barton Statement on CA Electricity Situation, 01/05/01",
+          "relevant_excerpt": "California did not deregulate properly, nor did it ensure a sufficient power supply.",
+          "relevance": "This email captures critical insights into the failures of deregulation, highlighting the importance of effective governance."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Confusion Over EOL Language",
+      "description": "Internal emails reveal a significant communication breakdown regarding the 'oops trade' language for EOL deals, highlighting the complexities of legal and operational interactions within Enron.",
+      "why_interesting": "This showcases how even large corporations like Enron faced challenges in internal communication, which can lead to operational delays and confusion.",
+      "historical_context": "This was during a time when Enron was rapidly expanding its trading operations, and such miscommunications could have serious implications.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "27773205.1075847538659.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001",
+          "from": "tana.jones@enron.com",
+          "subject": "Re: EOL revision language",
+          "relevant_excerpt": "it appears the Confirmation Desk people are still waiting for the 'oops trade' language.",
+          "relevance": "This excerpt highlights the ongoing confusion and lack of clarity regarding important operational language."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "humor",
+      "title": "Friendly Rivalry in College Football",
+      "description": "A light-hearted exchange between colleagues about college football rivalries shows the personal side of employees amidst corporate discussions.",
+      "why_interesting": "This email exchange adds a humorous touch to the corporate environment, showing that employees engage in friendly banter about sports.",
+      "historical_context": "College football rivalries are a significant cultural aspect in the U.S., and this exchange reflects the camaraderie among employees.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "5033493.1075849742664.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001",
+          "from": "matthew.lenhart@enron.com",
+          "subject": "Re: The Big 12 - Dominating Like Usual",
+          "relevant_excerpt": "you must be on this 'best conference' kick b/c your team lost.",
+          "relevance": "This excerpt showcases the playful teasing between colleagues about their college football teams."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "personal",
+      "title": "Family Connections in Corporate Emails",
+      "description": "An email from John Arnold to his mother reveals personal family dynamics and the blending of work and personal life.",
+      "why_interesting": "This personal touch in a corporate email highlights how employees maintain family connections even while discussing work-related matters.",
+      "historical_context": "This reflects a time when work-life balance was becoming a more prominent topic in corporate culture.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "30396882.1075857640937.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001",
+          "from": "john.arnold@enron.com",
+          "subject": "Re:",
+          "relevant_excerpt": "glad you enjoyed yourself even though you didnt get to go to ny.",
+          "relevance": "This excerpt shows a personal connection and family communication that transcends the corporate environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Urgency in Confirming Deals",
+      "description": "Audrey Cook's email emphasizes the urgency in confirming deals to meet accounting deadlines, showcasing the pressure within the corporate structure.",
+      "why_interesting": "This highlights the fast-paced nature of corporate finance and the importance of timely communication in deal-making.",
+      "historical_context": "During this period, Enron was heavily involved in trading and financial transactions, making timely confirmations critical.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "27134440.1075840618529.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001",
+          "from": "audrey.cook@enron.com",
+          "subject": "Please Confirm Deals - EnPower",
+          "relevant_excerpt": "If the deal does require a price, please ensure that the price is entered into EnPower by 12:00 P.M. (CST) Wednesday, January 3 due to our accounting close deadlines.",
+          "relevance": "This excerpt illustrates the urgency and pressure to confirm deals within a tight deadline."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "innovation",
+      "title": "Early Adoption of E-Billing",
+      "description": "A reminder email from Reliant Energy about eBill statements indicates early adoption of digital billing solutions.",
+      "why_interesting": "This reflects a significant shift towards digital solutions in billing, which has become standard practice today.",
+      "historical_context": "This was a time when many companies were transitioning to online services, making this email a glimpse into the future of billing.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "27937745.1075860258600.JavaMail.evans@thyme",
+          "date": "Sat, 6 Jan 2001",
+          "from": "reliantenergy@ebillcare.com",
+          "subject": "Reliant Energy eBill Statement",
+          "relevant_excerpt": "Just a reminder that your current Reliant Energy Entex statement is ready for you to review at https://ebill.reliantenergy.com/logon/",
+          "relevance": "This excerpt highlights the early implementation of eBilling, which is now commonplace."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Changing Collateral Thresholds",
+      "description": "An internal email reveals a change in collateral thresholds from $10 million to $15 million, showcasing the evolving risk management strategies within Enron's credit group.",
+      "why_interesting": "This reflects the company's proactive approach to managing financial risk, which is crucial in the volatile energy market. It highlights the internal dynamics of financial decision-making.",
+      "historical_context": "This was during a time when Enron was expanding aggressively, and managing financial risk was critical to its operations.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "4500984.1075842229925.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 09:46:00 -0800 (PST)",
+          "from": "dan.hyvl@enron.com",
+          "subject": "Re: FW: FW: FW: Enfolio Contract with CPS",
+          "relevant_excerpt": "Our Credit group has agreed to changing the collateral threshold from 10MM to 15MM for both parties.",
+          "relevance": "This email shows a significant internal decision that impacts financial agreements and risk management."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "humor",
+      "title": "A $20 Dispute",
+      "description": "A light-hearted exchange about a missing $20 payment reveals a humorous side to office interactions.",
+      "why_interesting": "It shows that even in a high-stakes corporate environment, employees engage in playful banter about trivial matters, making the workplace relatable.",
+      "historical_context": "In the midst of serious corporate dealings, this exchange provides a glimpse into the everyday humor that can exist in corporate life.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "787673.1075849770815.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 02:11:00 -0800 (PST)",
+          "from": "matthew.lenhart@enron.com",
+          "subject": "Re: Where's My $20",
+          "relevant_excerpt": "you forgot to add stanford to your list.  i think they worked you over too.",
+          "relevance": "This humorous remark adds a light-hearted touch to the otherwise serious business environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Escrow Agreements Finalized",
+      "description": "The finalization of escrow agreements indicates a sophisticated level of financial management and legal structuring within Enron's operations.",
+      "why_interesting": "This reflects the complexity of financial transactions and the importance of legal frameworks in corporate dealings, showcasing Enron's advanced operational strategies.",
+      "historical_context": "During this period, Enron was heavily involved in complex financial instruments, and escrow agreements were a key part of securing transactions.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "26790516.1075845803317.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 02:52:00 -0800 (PST)",
+          "from": "ccampbell@kslaw.com",
+          "subject": "FW: Escrow Agreements",
+          "relevant_excerpt": "The escrow agreements and fee schedule appear fine to me.",
+          "relevance": "This email indicates the complexity and importance of escrow agreements in Enron's financial dealings."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "culture",
+      "title": "Network Testing Notifications",
+      "description": "An email about network testing highlights the importance of technology in Enron's operations and the ongoing efforts to maintain system reliability.",
+      "why_interesting": "This shows the behind-the-scenes efforts to ensure that technology infrastructure is robust, which is crucial for a company heavily reliant on data and communication.",
+      "historical_context": "In the early 2000s, technology was becoming increasingly integral to business operations, and Enron was no exception.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "27828643.1075840617861.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 04:38:00 -0800 (PST)",
+          "from": "diana.willigerod@enron.com",
+          "subject": "Network Testing Again Tonight",
+          "relevant_excerpt": "The Networking team will be testing the connection again this evening starting at 7:30 PM.",
+          "relevance": "This email reflects the ongoing commitment to maintaining technology systems, which is vital for operational success."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Natural Gas Deliveries Agreement",
+      "description": "A memo confirming natural gas deliveries to National Steel illustrates Enron's role in the energy supply chain and its operational agreements.",
+      "why_interesting": "This highlights the logistical and contractual complexities involved in energy trading and supply, showcasing Enron's operational capabilities.",
+      "historical_context": "During this time, Enron was a major player in the energy market, and such agreements were crucial for its business model.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "12421450.1075858215488.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 05:10:00 -0800 (PST)",
+          "from": "patrice.mims@enron.com",
+          "subject": "January 6-12, 2001 Natural Gas Deliveries to NGPL Nipsco",
+          "relevant_excerpt": "This memo shall confirm our agreement to deliver 3,000 MMBtu's per day to National Steel for the above referenced time period.",
+          "relevance": "This email confirms a significant operational agreement that showcases Enron's role in the energy market."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "personal",
+      "title": "A Nostalgic Reunion Proposal",
+      "description": "Patrice Mims expresses a heartfelt desire to reconnect with Hope Frelix, reminiscing about their weekly meetings and suggesting a family outing. This personal touch highlights the importance of relationships in the workplace.",
+      "why_interesting": "This email showcases the human side of corporate life, emphasizing friendships that extend beyond professional boundaries.",
+      "historical_context": "In a time when corporate culture often prioritized productivity over personal connections, this email reflects a more personal approach to workplace relationships.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "24370256.1075858204769.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 05:07:00 -0800 (PST)",
+          "from": "patrice.mims@enron.com",
+          "subject": "Re: Happy New Year",
+          "relevant_excerpt": "I miss not seeing you every Tuesday! Are you considering coming back any time soon?",
+          "relevance": "This excerpt highlights the personal connection and longing for friendship in a corporate environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Innovative E-Billing Service",
+      "description": "Reliant Energy thanks Mark Taylor for using their eBill service, showcasing early adoption of digital payment systems in the early 2000s.",
+      "why_interesting": "This email reflects the transition to digital services that have since become standard practice, highlighting how companies were beginning to embrace technology for customer convenience.",
+      "historical_context": "This was during a period when online banking and e-commerce were just starting to gain traction, making it a forward-thinking move.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "26542100.1075860328005.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 06:01:00 -0800 (PST)",
+          "from": "reliantenergy@ebillcare.com",
+          "subject": "Reliant Energy eBill Payment",
+          "relevant_excerpt": "Thank you for submitting your payment for your Reliant Energy bill through our eBill service.",
+          "relevance": "This excerpt highlights the early implementation of eBill services, a precursor to the widespread digital payment systems we use today."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "A Unique Company Event",
+      "description": "Enron announces a special presentation celebrating Martin Luther King Jr. Day, showcasing the company's commitment to diversity and cultural awareness.",
+      "why_interesting": "This email indicates an effort to promote inclusivity and celebrate cultural heritage within the corporate environment, which is often overlooked in business settings.",
+      "historical_context": "This reflects a growing awareness of corporate social responsibility and diversity initiatives that have become more prominent in recent years.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "33372063.1075842751332.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 11:12:00 -0800 (PST)",
+          "from": "enron.announcements@enron.com",
+          "subject": "Enron In Action 01.08.01",
+          "relevant_excerpt": "In anticipation of Black History Month and to celebrate MLK Day, come enjoy the Alley Theatre's exclusive presentation of 'Barbara Jordan: Texas Treasure' for Enron employees!",
+          "relevance": "This excerpt highlights Enron's initiative to celebrate diversity and cultural events, which is significant in corporate culture."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "innovation",
+      "title": "Early Adoption of Online Services",
+      "description": "Mark Taylor receives a welcome email from Jaguar X-TYPE after registering for their site, showcasing early engagement with online customer service.",
+      "why_interesting": "This email reflects the early stages of online customer engagement and marketing strategies that are now commonplace in the automotive industry.",
+      "historical_context": "This was a time when companies were just beginning to explore the potential of the internet for customer interaction and brand loyalty.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "25662484.1075860258678.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 17:07:00 -0800 (PST)",
+          "from": "x-type@globalbeach.com",
+          "subject": "Welcome to Jaguar X-TYPE",
+          "relevant_excerpt": "Thanks for registering for the Jaguar X-TYPE site.",
+          "relevance": "This excerpt highlights the early adoption of online customer engagement strategies in the automotive sector."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "humor",
+      "title": "A Lighthearted Inquiry",
+      "description": "V. Charles Weldon casually asks Mark Schlueter about a lunch with Juan Verde, showcasing a humorous and informal side of corporate communication.",
+      "why_interesting": "This email brings a light-hearted moment into the often serious corporate environment, reminding us that personal interactions can be fun.",
+      "historical_context": "In a corporate culture often focused on productivity, this casual inquiry adds a refreshing touch to workplace interactions.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "28997218.1075851696100.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 05:44:00 -0800 (PST)",
+          "from": "v.weldon@enron.com",
+          "subject": "Re:",
+          "relevant_excerpt": "Oh yeah. Did you go to lunch with Juan Verde?",
+          "relevance": "This excerpt captures a humorous and informal moment in the midst of corporate communications."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Concerns Over Customer Switching in California",
+      "description": "An internal email highlights the significant challenges Enron faced with customer switching back to utilities in California, emphasizing the utilities' resistance and potential roadblocks.",
+      "why_interesting": "This reveals the intense competition and regulatory challenges in the energy market during a critical time, showcasing the complexities of market dynamics.",
+      "historical_context": "This was during California's energy crisis, where deregulation led to significant market volatility and customer dissatisfaction.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "25289587.1075843839451.JavaMail.evans@thyme",
+          "date": "Sun, 7 Jan 2001",
+          "from": "jeff.dasovich@enron.com",
+          "subject": "Re:",
+          "relevant_excerpt": "Switching would certainly reduce EES' going-forward exposure to 1) growing 'credit receivables' that the utilities refuse to pay...",
+          "relevance": "This excerpt underscores the strategic concerns Enron had regarding customer retention and the operational risks involved."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "innovation",
+      "title": "Legal Risk Ratings Proposal",
+      "description": "Mark Haedicke forwarded a proposal for adopting a standard legal risk rating system from 1 to 10, focusing on its applicability to international transactions.",
+      "why_interesting": "The idea of quantifying legal risk in such a structured way is a precursor to modern risk management practices in corporate environments.",
+      "historical_context": "This was before risk management became a standardized practice in many corporations, highlighting Enron's forward-thinking approach.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "27056932.1075845017616.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001",
+          "from": "mark.haedicke@enron.com",
+          "subject": "Legal Risk Ratings",
+          "relevant_excerpt": "Please review and give me your comments on the attached proposal re adopting a standard from 1 to 10 on legal risk ratings.",
+          "relevance": "This shows Enron's initiative to implement structured risk assessment, which is crucial in today's corporate governance."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "Internal Communication on Meter Maintenance",
+      "description": "An email discusses maintenance work on specific gas meters, indicating the operational intricacies involved in energy distribution.",
+      "why_interesting": "It sheds light on the behind-the-scenes operations of energy companies, which are often overlooked by the public.",
+      "historical_context": "This reflects the technical and logistical challenges faced by energy companies in maintaining infrastructure.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "8686789.1075854283173.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001",
+          "from": "sabrae.zajac@enron.com",
+          "subject": "Maintenance Work at Meters 584 & 6040",
+          "relevant_excerpt": "This will affect meters 6040 PG&E Riverside and 584 PG&E Agua Dulce, beginning at 11:59 P.M. on January 8, 2001...",
+          "relevance": "This highlights the operational details that are crucial for maintaining service continuity in energy distribution."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "innovation",
+      "title": "Training Course on PJM Basics",
+      "description": "An email confirms enrollment in a training course on PJM (Pennsylvania-New Jersey-Maryland Interconnection), indicating a focus on understanding regional electricity markets.",
+      "why_interesting": "This reflects the proactive approach of Enron employees to stay informed about market structures, which is essential for strategic planning.",
+      "historical_context": "Understanding regional electricity markets was crucial as deregulation was becoming more prevalent in the early 2000s.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "12804735.1075856616207.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001",
+          "from": "mullenc@pjm.com",
+          "subject": "PJM101: The Basics - January 16, 2001",
+          "relevant_excerpt": "You are confirmed for the following course: 'PJM 101: The Basics' Training Course on Tuesday, February 27, 2001...",
+          "relevance": "This shows Enron's commitment to employee education and understanding of the evolving energy market landscape."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Concerns Over Dynegy Stock Performance",
+      "description": "An email exchange discusses the unexpected decline in Dynegy's stock price despite positive earnings news, indicating market volatility.",
+      "why_interesting": "This reflects the unpredictable nature of stock markets and investor sentiment, which can diverge from company performance.",
+      "historical_context": "This was during a time when energy stocks were highly volatile, influenced by broader market trends and regulatory changes.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "20637141.1075851696194.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001",
+          "from": "v.weldon@enron.com",
+          "subject": "Re: dynegy stock",
+          "relevant_excerpt": "Hard to believe that its' still falling after today's news: Dynegy Inc. announced that the company will significantly exceed previously forecasted fourth quarter recurring earnings...",
+          "relevance": "This highlights the disconnect between company performance and stock market reactions, a common theme in financial markets."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Significant Changes in Power Volume",
+      "description": "An email reveals a major change in power volume that would impact the company's profit and loss statement significantly. The volume on deal 549411 was changed from 72,000 to 106,000 per day, indicating a substantial adjustment in operations.",
+      "why_interesting": "This highlights the dynamic nature of energy trading and how quickly decisions can affect financial outcomes, showcasing the fast-paced environment of the energy sector.",
+      "historical_context": "This was during a time when energy markets were volatile, and such changes could have dramatic effects on profitability.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "720828.1075853903690.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 06:29:00 -0800 (PST)",
+          "from": "chris.germany@enron.com",
+          "subject": "New Power Volume changes",
+          "relevant_excerpt": "We made 1 big change that will impact tonights P&L. We chanbed the volume on deal 549411 from 72,000 per day to 106,000 per day.",
+          "relevance": "This email shows a critical operational decision that directly affects financial performance."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "A Personal Touch in Professional Communication",
+      "description": "An employee expresses excitement about meeting a colleague for lunch or dinner, showcasing a personal connection in a corporate environment.",
+      "why_interesting": "This reflects a culture of camaraderie and personal relationships within the corporate structure, which is often overlooked in discussions about corporate environments.",
+      "historical_context": "In the early 2000s, such personal interactions were more common in corporate communications compared to today's more digital and less personal interactions.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "11917126.1075856620766.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 07:20:00 -0800 (PST)",
+          "from": "vkholod1@txu.com",
+          "subject": "Re: My model for spikes",
+          "relevant_excerpt": "I am very excited about the opportunity to see you soon in Dallas. Any week day, in general, and Fridays, in particular, is convenient for me.",
+          "relevance": "This email illustrates the importance of personal relationships in business."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Outsourcing Benefits Services",
+      "description": "Enron announced the outsourcing of its benefits customer service functions to improve efficiency and customer satisfaction.",
+      "why_interesting": "This move reflects early adoption of outsourcing strategies that have since become commonplace in corporate America, showing Enron's forward-thinking approach.",
+      "historical_context": "Outsourcing was gaining traction in the early 2000s, and Enron's decision to adopt this strategy highlights its innovative business practices.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "25890294.1075841786354.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 11:09:00 -0800 (PST)",
+          "from": "enron.announcements@enron.com",
+          "subject": "Outsourcing Communication",
+          "relevant_excerpt": "Starting 01.01.2001, this service was outsourced to vendors offering the latest in technology and the best in customer service.",
+          "relevance": "This email indicates a significant shift in how Enron managed its employee services."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "humor",
+      "title": "Bookie Services and Sports Betting",
+      "description": "A humorous exchange about sports betting reveals a light-hearted side of corporate life, with one employee joking about his 'bookie services.'",
+      "why_interesting": "This shows that even in a high-stakes corporate environment, employees engage in playful banter, highlighting the human side of business.",
+      "historical_context": "This reflects a time when workplace humor was more openly shared, contrasting with today's more cautious corporate communications.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "18627096.1075857658610.JavaMail.evans@thyme",
+          "date": "Mon, 1 Jan 2001 08:36:00 -0800 (PST)",
+          "from": "john.arnold@enron.com",
+          "subject": "Re:",
+          "relevant_excerpt": "i would have paid you in full Tueday morning and resigned my bookie services...",
+          "relevance": "This email captures a humorous moment that adds a personal touch to the corporate environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "First Retail Transaction in Canada!",
+      "description": "Enron successfully closed its first retail transaction in Canada, marking a significant milestone in its expansion efforts. This deal involved a five-year exclusive gas supply arrangement with Boardwalk Equities, serving 20,000 apartment suites.",
+      "why_interesting": "This highlights Enron's aggressive expansion into new markets and its innovative approach to retail energy supply, which was relatively new at the time.",
+      "historical_context": "This was during a time when the retail energy market was just beginning to take shape, and Enron was at the forefront of this transformation.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "23592446.1075854529895.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 13:46:00 -0800 (PST)",
+          "from": "david.delainey@enron.com",
+          "subject": "Enron Direct Canada-First Deal",
+          "relevant_excerpt": "We have today closed our first retail transaction that is a five year exclusive gas supply arrangement with Boardwalk Equities...",
+          "relevance": "This excerpt shows the achievement of closing a significant deal in a new market."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "innovation",
+      "title": "Automated Workstation Inventory for Windows 2000 Rollout",
+      "description": "Enron was preparing for the rollout of Windows 2000 by automating the inventory process of workstations, showcasing an early adoption of technology to streamline operations.",
+      "why_interesting": "This reflects Enron's forward-thinking approach to technology and its commitment to ensuring a smooth transition during major IT upgrades.",
+      "historical_context": "Windows 2000 was a significant update at the time, and many companies struggled with the transition; Enron's proactive measures were notable.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "26002826.1075851700230.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 07:00:00 -0800 (PST)",
+          "from": "jose.favela@enron.com",
+          "subject": "- Inventory Collected from CN=Eric Saibi/OU=Corp/O=Enron -",
+          "relevant_excerpt": "In preparation for this rollout, it is imperative that we gather information about your workstation and the applications you use.",
+          "relevance": "This shows Enron's innovative approach to managing technology upgrades."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "Employee Engagement in Benchmarking Study",
+      "description": "An internal email reveals a debate about participating in a benchmarking study, with one employee recommending against it due to concerns over information sharing.",
+      "why_interesting": "This highlights the internal discussions about transparency and competitive advantage within the company, showcasing a culture of caution and strategic thinking.",
+      "historical_context": "Benchmarking studies were becoming popular in the early 2000s as companies sought to improve performance through comparative analysis.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "14276722.1075856528707.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 07:29:00 -0800 (PST)",
+          "from": "vince.kaminski@enron.com",
+          "subject": "Benchmarking Study",
+          "relevant_excerpt": "My recommendation is to forget it.",
+          "relevance": "This reflects the internal skepticism about sharing sensitive information."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Outsourcing Benefits Customer Service",
+      "description": "Enron announced the outsourcing of its Benefits Customer Service, aiming to enhance service quality through external vendors.",
+      "why_interesting": "This move indicates a shift towards leveraging external expertise to improve internal processes, a trend that has become common in many industries today.",
+      "historical_context": "Outsourcing was gaining traction in the early 2000s as companies sought to cut costs and improve efficiency.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "21746909.1075851679971.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 11:09:00 -0800 (PST)",
+          "from": "enron.announcements@enron.com",
+          "subject": "Outsourcing Communication",
+          "relevant_excerpt": "Starting 01.01.2001, this service was outsourced to vendors offering the latest in technology and the best in customer service.",
+          "relevance": "This shows Enron's strategic decision to enhance customer service through outsourcing."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "humor",
+      "title": "Casual Plans Among Colleagues",
+      "description": "An informal email exchange discusses weekend plans, including snowshoeing, showcasing a light-hearted and personal side of employee interactions.",
+      "why_interesting": "This adds a human touch to the corporate environment, highlighting the camaraderie and personal relationships among employees.",
+      "historical_context": "Such casual interactions are often overlooked in corporate communications but are essential for team bonding.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "14894962.1075840651898.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 23:10:00 -0800 (PST)",
+          "from": "dave.guzman@fluor.com",
+          "subject": "Re: plans",
+          "relevant_excerpt": "I talked to Jorge last night and we thought we'd just hang out at his place or see a movie on Saturday night.",
+          "relevance": "This shows the friendly and casual nature of employee interactions outside of work."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Force Majeure Claims in Gas Shut-Ins",
+      "description": "Drew Fossum discusses the implications of claiming force majeure for gas shut-ins, highlighting potential financial consequences and legal exposure. This reflects the complexities of energy trading and the legal frameworks that govern it.",
+      "why_interesting": "The discussion reveals the intricate legal and financial considerations involved in energy trading, which may surprise those unfamiliar with the industry.",
+      "historical_context": "This email showcases the operational challenges faced by energy companies during a time of market volatility in the early 2000s.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "31351204.1075842569014.JavaMail.evans@thyme",
+          "date": "Mon, 1 Jan 2001 12:25:00 -0800 (PST)",
+          "from": "drew.fossum@enron.com",
+          "subject": "Re: FM",
+          "relevant_excerpt": "We have claimed force majeure for any gas shut ins that actually happened for the 1st. ... Does that have any financial consequences or other consequences for us?",
+          "relevance": "This excerpt highlights the serious implications of force majeure claims in the energy sector."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "New Year's Kickoff Reception",
+      "description": "John Lavorato's email reveals that he is scheduled to be out of the country during a New Year's kickoff reception, indicating the importance of such events in corporate culture.",
+      "why_interesting": "The emphasis on social events like a New Year's reception shows how companies foster relationships and team spirit, which is often overlooked in corporate communications.",
+      "historical_context": "This reflects the corporate culture of the early 2000s, where social gatherings were pivotal for networking and team cohesion.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "17320932.1075857683948.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 17:11:00 -0800 (PST)",
+          "from": "john.lavorato@enron.com",
+          "subject": "Re: Associate and Analyst Programs New Year's Kickoff Reception",
+          "relevant_excerpt": "John is currently scheduled to be out of the country on January 11.",
+          "relevance": "This shows the importance of the event and the impact of scheduling on participation."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Complexities of Energy Pricing",
+      "description": "Richard Shapiro discusses a panel at the Utility M&A Symposium, focusing on price volatility and strategies to manage it, including the California energy crisis.",
+      "why_interesting": "The email highlights the ongoing concerns about energy pricing and market stability, which remain relevant today.",
+      "historical_context": "This discussion occurred during a turbulent period in California's energy market, foreshadowing future regulatory changes.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "11855509.1075843766228.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 02:59:00 -0800 (PST)",
+          "from": "richard.shapiro@enron.com",
+          "subject": "Re: Utility M&A Seminar",
+          "relevant_excerpt": "I thought it would be great if you could address the California situation and your thoughts on why it occurred and what the causes are.",
+          "relevance": "This excerpt emphasizes the relevance of California's energy crisis in discussions of market strategies."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "personal",
+      "title": "Traveling for Business on a Budget",
+      "description": "Jane Tholt explains her travel plans to San Diego, emphasizing the need to stay over the weekend to save on airfare.",
+      "why_interesting": "This reflects the practical challenges employees face when balancing travel costs with business obligations, a relatable scenario for many.",
+      "historical_context": "Traveling for business was often constrained by budget considerations, a practice still relevant today.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "33390186.1075857504080.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 03:03:00 -0800 (PST)",
+          "from": "jane.tholt@enron.com",
+          "subject": "visit",
+          "relevant_excerpt": "I have to come in on the week-end because air-fares are horrible without a Saturday night stay.",
+          "relevance": "This highlights the lengths employees go to manage travel expenses effectively."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "technology",
+      "title": "Early Adoption of Electronic Trading Systems",
+      "description": "Sara Shackleton discusses the Goldman Sachs Client Access Agreement, which involves electronic trading systems, showcasing the early adoption of technology in finance.",
+      "why_interesting": "This email illustrates how financial institutions were beginning to embrace electronic systems, a trend that has since transformed the industry.",
+      "historical_context": "This was a time when electronic trading was just starting to gain traction, setting the stage for the future of finance.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "16426099.1075844676741.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 01:49:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Goldman, Sachs & Co",
+          "relevant_excerpt": "You only need the 'authorized user annex'.",
+          "relevance": "This highlights the importance of secure access to electronic trading platforms."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Desk-to-Desk Trade Confusion",
+      "description": "An internal discussion reveals confusion over a trade that was supposed to be desk-to-desk but involved a third party, Bonneville Power Administration (BPA). This highlights the complexities and potential miscommunications in trading practices at Enron.",
+      "why_interesting": "This showcases the intricacies of trading operations and how easily misunderstandings can arise, which is critical in high-stakes environments like energy trading.",
+      "historical_context": "Such operational challenges were common in the early 2000s as companies were still adapting to rapid changes in the energy market.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "22704261.1075841634701.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 01:05:00 -0800 (PST)",
+          "from": "kimberly.allen@enron.com",
+          "subject": "Re: #486435",
+          "relevant_excerpt": "Matt Motley and Mike Swerzbin both said this trade should be desk-to-desk and has nothing to do with Bonneville.",
+          "relevance": "This excerpt illustrates the confusion surrounding the trade and the need for clarity in trading operations."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Performance Feedback Training Strategy",
+      "description": "An email outlines a comprehensive strategy for Performance Feedback Training, emphasizing the importance of HR training and communication within the company.",
+      "why_interesting": "This reflects a proactive approach to employee development and the emphasis on performance management, which is crucial in corporate culture.",
+      "historical_context": "During this period, many companies were beginning to recognize the value of structured performance feedback systems.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "1904703.1075845017735.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 16:19:00 -0800 (PST)",
+          "from": "andrea.yowman@enron.com",
+          "subject": "Re: Follow-up on Performance Feedback Training",
+          "relevant_excerpt": "A 'Mandatory' global HR training/meeting should be held Tuesday January 16th and kicked off by Steve Kean and Cindy Olson.",
+          "relevance": "This shows the company's commitment to enhancing employee performance through structured training."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "irony or humor",
+      "title": "E-SCRIPT Security Audit Mishap",
+      "description": "A humorous incident where an employee jokingly claims to have used a document to start a fire, showcasing a light-hearted moment amidst serious corporate communications.",
+      "why_interesting": "This adds a human element to the corporate environment, showing that employees can maintain humor even in stressful situations.",
+      "historical_context": "Such informal communications were common in corporate settings, providing a glimpse into employee morale.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "20588838.1075853870148.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 03:46:00 -0800 (PST)",
+          "from": "chris.germany@enron.com",
+          "subject": "Re: E-SCRIPT Security Audit",
+          "relevant_excerpt": "Oops. I took it home to read and I think I used it to start a fire and reduce my energy cost.",
+          "relevance": "This light-hearted comment provides a humorous take on a serious audit process."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Gas Trading Opportunities",
+      "description": "An email discusses a potential gas trading opportunity with National Fuel, indicating the dynamic nature of gas trading and the eagerness to explore new markets.",
+      "why_interesting": "This reflects the competitive and opportunistic mindset prevalent in the energy sector, where traders are constantly seeking new avenues for profit.",
+      "historical_context": "Gas trading was becoming increasingly competitive in the early 2000s, with companies looking for innovative ways to leverage market conditions.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "23311298.1075853870170.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 01:58:00 -0800 (PST)",
+          "from": "chris.germany@enron.com",
+          "subject": "National Fuel",
+          "relevant_excerpt": "You guys may see an opportunity for this gas sometime. I have gas on National Fuel that I could deliver into CGAS at Ellwood City.",
+          "relevance": "This excerpt highlights the proactive approach to identifying and capitalizing on trading opportunities."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "culture",
+      "title": "Flat Computer Screen Request",
+      "description": "A simple request for a flat computer screen reveals the everyday needs and requests of employees, showcasing the human side of corporate life.",
+      "why_interesting": "This highlights the mundane yet relatable aspects of office life, reminding us that employees have basic needs and preferences.",
+      "historical_context": "As technology evolved, employees began to request more ergonomic and efficient office equipment.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "27107676.1075860320087.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 08:45:00 -0800 (PST)",
+          "from": "mark.taylor@enron.com",
+          "subject": "Flat Computer Screen",
+          "relevant_excerpt": "Please let me know if it would be possible to get a flat computer screen for my office.",
+          "relevance": "This request reflects the common office culture and the importance of comfortable work environments."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Naphtha Hedge Strategy in 2001",
+      "description": "In an email, Sandeep Kohli discusses the urgent need for a hedging strategy related to naphtha, highlighting the volatility of the market and the company's risk management policies. This foresight into fuel price dependency shows a proactive approach to market fluctuations.",
+      "why_interesting": "It's fascinating to see how early Enron was thinking about fuel risk management, especially considering the later energy crises that would affect the market.",
+      "historical_context": "This was during a time when energy markets were becoming increasingly volatile, and companies were just beginning to adopt sophisticated risk management strategies.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "15958575.1075856238930.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 14:40:00 -0800 (PST)",
+          "from": "sandeep.kohli@enron.com",
+          "subject": "Naphtha hedge for 2001",
+          "relevant_excerpt": "The naphtha market is more volatile than the crude market, and is not as deep, hence we need to take small positions early on to test the market.",
+          "relevance": "This email highlights the company's strategic thinking regarding fuel hedging, showcasing their awareness of market dynamics."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Casual Conversations Amidst Corporate Life",
+      "description": "Matthew Lenhart shares a light-hearted exchange about New Year's celebrations, indicating a more personal side of corporate communication.",
+      "why_interesting": "This shows that even in a high-stakes corporate environment, employees engaged in casual, friendly banter, reflecting a culture that valued personal connections.",
+      "historical_context": "During this period, corporate cultures were often more formal, making such casual exchanges noteworthy.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "20793436.1075849770592.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 04:47:00 -0800 (PST)",
+          "from": "matthew.lenhart@enron.com",
+          "subject": "Re: It could happen!",
+          "relevant_excerpt": "what did you do on new years? i wasn't that excited for it this year.",
+          "relevance": "This snippet captures a relatable moment, showing the human side of employees amidst their corporate roles."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Drafting Legal Documents for Energy Development",
+      "description": "Kay Mann shares drafts of critical legal documents related to energy development agreements, showing the complexity and seriousness of the business dealings at Enron.",
+      "why_interesting": "The meticulous nature of these documents illustrates the legal intricacies involved in energy projects, which are often overlooked by the general public.",
+      "historical_context": "This reflects the growing importance of legal frameworks in energy transactions during a time of rapid market changes.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "21204350.1075845972083.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 09:30:00 -0800 (PST)",
+          "from": "kay.mann@enron.com",
+          "subject": "CA Development agreements",
+          "relevant_excerpt": "Attached please find drafts of the following: Notice, Assignment and assumption agreement (with GE acknowledgement), Bill of sale.",
+          "relevance": "This email highlights the formal processes involved in energy development, showcasing the legal diligence required."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "innovation",
+      "title": "Early Adoption of Risk Management Policies",
+      "description": "Sandeep Kohli mentions that the DPC Board has approved a Risk Management Policy that allows for hedging, indicating an early recognition of the need for structured risk management in energy markets.",
+      "why_interesting": "This foresight into risk management practices is significant, especially considering the later financial challenges faced by the industry.",
+      "historical_context": "This was before risk management became a standard practice in many industries, making Enron's early adoption noteworthy.",
+      "excitement_level": 9,
+      "references": [
+        {
+          "email_id": "15958575.1075856238930.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 14:40:00 -0800 (PST)",
+          "from": "sandeep.kohli@enron.com",
+          "subject": "Naphtha hedge for 2001",
+          "relevant_excerpt": "DPC Board has already approved a Risk Management Policy that allows for hedging.",
+          "relevance": "This statement underscores the company's proactive approach to managing financial risks in a volatile market."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "personal",
+      "title": "Friendly New Year Wishes",
+      "description": "Sara Shackleton sends a friendly New Year message to Philip Levy while discussing business, blending personal greetings with corporate communication.",
+      "why_interesting": "This shows how personal relationships were valued in business communications, making the corporate environment more relatable.",
+      "historical_context": "At a time when corporate interactions were often strictly professional, this blend of personal and business communication is refreshing.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "2536443.1075854418119.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 07:18:00 -0800 (PST)",
+          "from": "sara.shackleton@enron.com",
+          "subject": "Amendment of Chase/ERMS ISDA dated April 5, 1994",
+          "relevant_excerpt": "Happy New Year! And back to old business.",
+          "relevance": "This snippet illustrates the personal touch in corporate emails, making the workplace feel more human."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Dhabol Power Plant Controversy",
+      "description": "An internal email discusses the significant power outages in northern India and highlights the economic implications of the Dhabol power plant. It suggests that the value of lost production due to power shortages exceeds the cost of power produced by the plant.",
+      "why_interesting": "This finding illustrates the complex relationship between energy production and economic impact, showing how a single power plant can be pivotal in a country's energy crisis.",
+      "historical_context": "The Dhabol power plant was a controversial project involving Enron and faced numerous challenges, including political and operational issues, which ultimately contributed to Enron's downfall.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "<5234074.1075856462211.JavaMail.evans@thyme>",
+          "date": "Thu, 4 Jan 2001 07:30:00 -0800 (PST)",
+          "from": "vince.kaminski@enron.com",
+          "subject": "Dhabol",
+          "relevant_excerpt": "One possible line of defense is pointing out to the value of output lost due to power shortages. It is obvious that the value of lost production exceeds the cost of power produced by the Dhabol plant.",
+          "relevance": "This excerpt highlights the economic rationale behind the Dhabol project amidst the power crisis."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Lunch Coordination Among Executives",
+      "description": "An email exchange between Eric Bass and Brenda Herod shows the casual nature of lunch planning among executives, emphasizing the importance of networking and relationship building within the company.",
+      "why_interesting": "This reflects a corporate culture where informal gatherings are valued and highlights the human side of business interactions.",
+      "historical_context": "Networking and personal relationships have always been crucial in corporate environments, especially in high-stakes industries like energy.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<21706890.1075854739570.JavaMail.evans@thyme>",
+          "date": "Thu, 4 Jan 2001 07:20:00 -0800 (PST)",
+          "from": "eric.bass@enron.com",
+          "subject": "Re: Lunch",
+          "relevant_excerpt": "It looks like Thursday is fine. So, how about we meet in the lobby at 11:30.",
+          "relevance": "This shows the informal and friendly nature of executive interactions at Enron."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Early Adoption of Online Benefits Management",
+      "description": "An announcement email reveals that Enron outsourced its benefits customer service to improve technology and customer service, showcasing an early move towards online benefits management.",
+      "why_interesting": "This is fascinating as it demonstrates Enron's forward-thinking approach to employee benefits, which is now commonplace in many organizations.",
+      "historical_context": "This occurred at a time when many companies were still relying on traditional methods for employee benefits management.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<9233876.1075844137217.JavaMail.evans@thyme>",
+          "date": "Fri, 5 Jan 2001 11:09:00 -0800 (PST)",
+          "from": "enron.announcements@enron.com",
+          "subject": "Outsourcing Communication",
+          "relevant_excerpt": "Starting 01.01.2001, this service was outsourced to vendors offering the latest in technology and the best in customer service.",
+          "relevance": "This excerpt highlights Enron's commitment to leveraging technology for employee services."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "irony or humor",
+      "title": "Testing the Email System",
+      "description": "A simple email marked as 'test' between two colleagues shows the mundane yet humorous side of corporate communication.",
+      "why_interesting": "It's amusing to see that even in a high-stakes environment like Enron, employees engaged in simple, everyday tasks like testing email functionality.",
+      "historical_context": "In the early 2000s, email was becoming increasingly important in corporate communication, and testing systems was a common practice.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<30640037.1075851679809.JavaMail.evans@thyme>",
+          "date": "Wed, 3 Jan 2001 06:12:00 -0800 (PST)",
+          "from": "v.weldon@enron.com",
+          "subject": "test",
+          "relevant_excerpt": "test",
+          "relevance": "This shows the light-hearted, informal side of communication in a corporate setting."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Missing Positive Spin in Crisis Communication",
+      "description": "Internal emails reveal a lack of positive framing in communications regarding California's energy crisis. Scott Stoness highlighted the need for a more optimistic approach, suggesting that the Governor's commitment to solving the crisis should be emphasized.",
+      "why_interesting": "This reflects a common challenge in crisis management where the tone of communication can significantly impact public perception. The struggle to balance transparency with optimism is a timeless issue in corporate communications.",
+      "historical_context": "This was during a critical period of California's energy crisis, which would later lead to significant regulatory changes.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "7059934.1075843765944.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 10:18:00 -0800 (PST)",
+          "from": "scott.stoness@enron.com",
+          "subject": "Re: DRAFT of materials for Governor",
+          "relevant_excerpt": "We are missing: Positive spin at front... Governor Davis is committed to solving the California energy crisis by...",
+          "relevance": "This email shows the internal acknowledgment of the need for a more positive narrative in the face of a crisis."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Humorous Take on Sports Rivalries",
+      "description": "Eric Bass humorously argues about college football rivalries, using a convoluted logic to claim Texas should be national champions based on a series of improbable connections between teams.",
+      "why_interesting": "This light-hearted banter showcases the camaraderie and competitive spirit among employees, reflecting how sports can serve as a bonding topic in corporate environments.",
+      "historical_context": "This playful exchange occurred during a time when college football rivalries were a significant part of American culture, especially in Texas.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "18626727.1075854802050.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 08:29:00 -0800 (PST)",
+          "from": "eric.bass@enron.com",
+          "subject": "Re: FW: Big commitment",
+          "relevant_excerpt": "i am going to use a matt lenhart argument - alla texas lost to arkansas last year who lost to lsu...",
+          "relevance": "This email illustrates the humorous and absurd lengths employees go to in defending their teams, highlighting the lighter side of corporate life."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Early Adoption of Email Communication",
+      "description": "The use of email for formal communication regarding legal documents and contracts shows an early embrace of digital communication in corporate settings.",
+      "why_interesting": "This reflects the transition from traditional mail to email, highlighting how companies were beginning to leverage technology for efficiency.",
+      "historical_context": "In the early 2000s, email was becoming a standard communication tool, paving the way for the digital communication landscape we see today.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "20497466.1075845751534.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 02:07:00 -0800 (PST)",
+          "from": "ccampbell@kslaw.com",
+          "subject": "RE: CA Energy Development LLC documents",
+          "relevant_excerpt": "Electronic copies of execution drafts of the following documents are attached...",
+          "relevance": "This email demonstrates the early adoption of electronic communication for legal and formal business processes."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "personal",
+      "title": "Casual Workplace Conversations",
+      "description": "Emails reveal casual exchanges about personal matters, such as a request for a colleague's home address and wife's name, indicating a friendly workplace culture.",
+      "why_interesting": "This highlights the personal relationships that can develop in corporate settings, showing that employees often share personal details and support each other.",
+      "historical_context": "In the early 2000s, workplace cultures were often more informal, allowing for personal connections among colleagues.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "24865881.1075857683809.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 13:16:00 -0800 (PST)",
+          "from": "john.lavorato@enron.com",
+          "subject": "Re: Baby Belden Is Born!",
+          "relevant_excerpt": "Can send me Tim's home adress and wife's name.",
+          "relevance": "This email reflects the personal connections and informal communication that can exist in a corporate environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Internal Coordination for Office Moves",
+      "description": "An email from Kimberly Brown reveals the meticulous planning involved in coordinating office moves within Enron. It highlights the attention to employee needs during transitions, showing a level of care for staff comfort.",
+      "why_interesting": "It's fascinating to see how companies manage logistics and employee welfare, especially in a high-pressure environment like Enron's.",
+      "historical_context": "This reflects a corporate culture that values employee comfort, which can be surprising given the intense scrutiny Enron faced later.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "23547271.1075858417845.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 23:28:00 -0800 (PST)",
+          "from": "kimberly.brown@enron.com",
+          "subject": "Re: Churn for Market Intelligence - Adam Plager",
+          "relevant_excerpt": "I will coordinate the move as soon as I have a space. Meanwhile, I am checking with the guys periodically to meet their needs while they are on the 31st floor.",
+          "relevance": "This shows the proactive approach taken by management to ensure employee needs are met during office transitions."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Secret Birthday Celebrations",
+      "description": "Sally Beck's email about Rick's birthday hints at a fun office culture where employees keep celebrations under wraps until the event.",
+      "why_interesting": "It's amusing to see how employees create a sense of camaraderie and surprise, reflecting a light-hearted workplace atmosphere.",
+      "historical_context": "This contrasts sharply with the later corporate culture at Enron, which became infamous for its toxic environment.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "2373348.1075855955595.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 09:12:00 -0800 (PST)",
+          "from": "sally.beck@enron.com",
+          "subject": "Re: Rick's Birthday",
+          "relevant_excerpt": "I will be there at 8:40 on Monday -- not a word until then...",
+          "relevance": "This playful secrecy adds a humorous touch to office interactions, showcasing a fun side of corporate life."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Hedging Strategies for Gas Contributions",
+      "description": "Jean Mrha's email discusses hedging strategies for a significant gas capital contribution, showcasing the complexity of financial operations at Enron.",
+      "why_interesting": "The detailed financial strategies reveal the sophisticated level of planning and risk management in the energy sector.",
+      "historical_context": "This reflects the high-stakes environment of the energy market in the early 2000s, which would later be scrutinized during Enron's collapse.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "11225467.1075847703171.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 14:12:00 -0800 (PST)",
+          "from": "jean.mrha@enron.com",
+          "subject": "Hedging for Pad Gas in 2001",
+          "relevant_excerpt": "Please find the attached memorandum which outlines the relevant information to hedge the financial payment to satisfy Enron's 3.85 BCF pad gas capital contribution.",
+          "relevance": "This highlights the intricate financial maneuvers companies engage in to manage large-scale energy projects."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "innovation",
+      "title": "Early Discussions on Energy Market Models",
+      "description": "Jeff Dasovich's email about Nord Pool discusses energy market models that differ from California's, indicating early strategic thinking about market structures.",
+      "why_interesting": "This shows foresight in energy market dynamics and the importance of learning from global models, which is crucial for future strategies.",
+      "historical_context": "This was before the California energy crisis, making it intriguing to see how Enron was already considering alternatives.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "19299807.1075843314810.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 01:43:00 -0800 (PST)",
+          "from": "jeff.dasovich@enron.com",
+          "subject": "Nord Pool",
+          "relevant_excerpt": "If you want to take a wack at putting together a few bullets on what Nord Pool is, how it differs from Cal model and why it's preferable...",
+          "relevance": "This indicates a proactive approach to understanding and adapting to different energy market models."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "personal",
+      "title": "Office Pranks and Humor",
+      "description": "Mark Guzman's email hints at a personal connection and humor in the workplace, as he questions why a colleague hasn't responded to his attempts to reach out.",
+      "why_interesting": "This adds a relatable human element to the corporate environment, showing that employees value personal connections.",
+      "historical_context": "In the context of Enron's later reputation, this light-hearted exchange provides a glimpse into a more personable office culture.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "5740480.1075840618035.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 16:51:00 -0800 (PST)",
+          "from": "mark.guzman@enron.com",
+          "subject": "Hi",
+          "relevant_excerpt": "So are you not talking to me anymore or something? I emailed once and called twice in the past week and a half and haven't heard back from you?",
+          "relevance": "This humorous nudge reflects the importance of communication and camaraderie among colleagues."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Hedging Strategies in 2001",
+      "description": "In an email discussing California's QF issues, David Parquet suggests a shift back to a hedgeable basis for energy pricing, highlighting the financial strategies companies were considering at the time.",
+      "why_interesting": "This reflects early strategic thinking about energy markets and hedging, which is crucial for financial stability in volatile markets.",
+      "historical_context": "This was during a period of significant energy market changes in California, leading to the 2000-2001 energy crisis.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "6800996.1075843313063.JavaMail.evans@thyme",
+          "date": "Mon, 1 Jan 2001 11:02:00 -0800 (PST)",
+          "from": "david.parquet@enron.com",
+          "subject": "Re: Response",
+          "relevant_excerpt": "Specifically, get them off of WACOG and back to a border index. That would allow the least expensive hedges.",
+          "relevance": "This excerpt shows proactive financial strategy discussions that are relevant to modern energy trading."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "A Lighthearted Take on Fantasy Sports",
+      "description": "Eric Bass humorously accuses his colleagues of cheating in their fantasy sports league, pointing out the rules about injured reserve players.",
+      "why_interesting": "This adds a fun, competitive element to the workplace culture, showcasing how employees engaged in lighthearted banter.",
+      "historical_context": "Fantasy sports were gaining popularity in the early 2000s, reflecting a growing trend in workplace culture.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "7246807.1075854769384.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 03:54:00 -0800 (PST)",
+          "from": "eric.bass@enron.com",
+          "subject": "IR Moves",
+          "relevant_excerpt": "Now I see how you guys have been winning all of your games - through cheating.",
+          "relevance": "This excerpt highlights the playful competition among colleagues, making the workplace more relatable."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "UK's Competitive Electricity Market Success",
+      "description": "Mark Schroeder shares a report from the UK's National Audit Office, highlighting significant savings for consumers due to competition in the electricity market.",
+      "why_interesting": "This serves as a counterpoint to the struggles in California's energy market, showcasing successful deregulation elsewhere.",
+      "historical_context": "The early 2000s were marked by debates on energy deregulation, making this insight particularly relevant.",
+      "excitement_level": 9,
+      "references": [
+        {
+          "email_id": "30988171.1075847650719.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 05:56:00 -0800 (PST)",
+          "from": "mark.schroeder@enron.com",
+          "subject": "Benefits of competition in electricity",
+          "relevant_excerpt": "household electricity bills had been cut by 750 million pounds since the industry was opened to competition.",
+          "relevance": "This excerpt illustrates the tangible benefits of competition in energy markets, relevant to ongoing discussions."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "personal",
+      "title": "A Heartfelt Thank You",
+      "description": "Sandra Brawner expresses gratitude to Jeffrey Shankman for his support, showcasing a warm and personal side of corporate communication.",
+      "why_interesting": "This highlights the importance of personal connections and support in a corporate environment, making it relatable.",
+      "historical_context": "Such expressions of gratitude can foster a positive workplace culture, which is often overlooked in corporate settings.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "21988637.1075856129934.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 08:43:00 -0800 (PST)",
+          "from": "sandra.brawner@enron.com",
+          "subject": "\"Thank You !!\"",
+          "relevant_excerpt": "I sincerely appreciated your comments and support.",
+          "relevance": "This excerpt shows the value of interpersonal relationships in a corporate context."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Internal Discussions on Energy Pricing",
+      "description": "Jeff Dasovich discusses the need for a comparative analysis of the Nord Pool market versus California's energy model.",
+      "why_interesting": "This reflects strategic thinking about energy markets and the importance of learning from global models.",
+      "historical_context": "The Nord Pool market was a pioneering model for energy trading, making this analysis forward-thinking.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "2356167.1075843837747.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 01:43:00 -0800 (PST)",
+          "from": "jeff.dasovich@enron.com",
+          "subject": "Nord Pool",
+          "relevant_excerpt": "If you want to take a wack at putting together a few bullets on what Nord Pool is, how it differs from Cal model and why it's preferable.",
+          "relevance": "This excerpt shows proactive engagement with global energy market strategies."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Backdating Deals in 2001!",
+      "description": "An internal email reveals that Enron employees were backdating trades, a practice that raises ethical concerns and foreshadows future scandals. Kate Symes mentions backdating a deal to '1/4/01'.",
+      "why_interesting": "This is fascinating as it highlights questionable business practices that were occurring at Enron long before the company's infamous collapse. It raises questions about the integrity of financial reporting.",
+      "historical_context": "This was a time when corporate governance was under scrutiny, and such practices would later contribute to the downfall of Enron.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "15915500.1075841932863.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 04:58:00 -0800 (PST)",
+          "from": "kate.symes@enron.com",
+          "subject": "Re: MISSING DEAL?",
+          "relevant_excerpt": "We just entered it and backdated it for 1/4/01.",
+          "relevance": "This excerpt shows the practice of backdating trades, which raises ethical concerns."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "A Fiesta Bowl Fiasco!",
+      "description": "An employee shares a humorous article about the Fiesta Bowl, calling it a 'Fiasco Bowl'. The light-hearted tone contrasts sharply with the serious business environment of Enron.",
+      "why_interesting": "This adds a humorous touch to the corporate culture at Enron, showing that employees engaged in light banter despite the high-stakes environment.",
+      "historical_context": "This was during a time when sports and entertainment were often used as a distraction from corporate pressures.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "1494777.1075840617774.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 07:05:00 -0800 (PST)",
+          "from": "mleslie@amgen.com",
+          "subject": "Fiesta bowl story",
+          "relevant_excerpt": "Entertaining article from the source...",
+          "relevance": "This email shares a humorous article, showcasing a lighter side of the corporate culture."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Video On Demand Insights!",
+      "description": "An email discusses a memo about Video On Demand (VOD) licensing in Canada, indicating that Enron was exploring digital content distribution as early as 2000.",
+      "why_interesting": "This is significant because it shows Enron's early interest in digital media, a field that has exploded in the years since.",
+      "historical_context": "This was before streaming services became mainstream, highlighting Enron's forward-thinking approach.",
+      "excitement_level": 9,
+      "references": [
+        {
+          "email_id": "32538763.1075843765097.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 08:06:00 -0800 (PST)",
+          "from": "xi.xi@enron.com",
+          "subject": "Video On Demand in Canada",
+          "relevant_excerpt": "Below is a memo concerning the framework of VOD license in Canada.",
+          "relevance": "This excerpt indicates Enron's engagement with emerging digital technologies."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "irony or humor",
+      "title": "Confidentiality Gone Awry!",
+      "description": "An email reveals that Jeff Dasovich was sending confidential information, but the subject line was simply 'Mime-Version: 1.0', which is humorous and ironic.",
+      "why_interesting": "This highlights a mix-up in corporate communication that could lead to serious breaches of confidentiality, showcasing the human aspect of corporate life.",
+      "historical_context": "In an era where email was becoming the primary mode of communication, such errors were common and often led to significant issues.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "5882945.1075843837772.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 02:58:00 -0800 (PST)",
+          "from": "jeff.dasovich@enron.com",
+          "subject": "Mime-Version: 1.0",
+          "relevant_excerpt": "Joseph: please forward this to Scott Govenar and let him know that it's confidential...",
+          "relevance": "The subject line is a technical detail, contrasting with the serious nature of the email's content."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Formation of 20 LLCs!",
+      "description": "An email details the formation of 20 limited liability companies (LLCs) by Enron, indicating a strategic move to manage financial positions.",
+      "why_interesting": "This reflects the complexity of Enron's business structure and its strategies for risk management.",
+      "historical_context": "At this time, LLCs were becoming a popular way for companies to limit liability while maximizing flexibility.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "28515376.1075845460019.JavaMail.evans@thyme",
+          "date": "Thu, 4 Jan 2001 02:32:00 -0800 (PST)",
+          "from": "lillian.bailey@enron.com",
+          "subject": "ENA Group - New Formations (20 Chiricahua LLCs)",
+          "relevant_excerpt": "These limited liability companies were formed in Delaware on December 20, 2000.",
+          "relevance": "This email outlines a significant business maneuver that reflects Enron's operational strategies."
+        }
+      ]
+    },
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Confusion Over Money Transfers",
+      "description": "An email exchange reveals a mix-up regarding a wire transfer, highlighting the complexities of financial transactions within the company. Kay Mann clarifies that they are receiving money, not sending it, which is a crucial detail.",
+      "why_interesting": "This showcases the often chaotic nature of corporate finance and how easily misunderstandings can arise, even at a high level.",
+      "historical_context": "In the early 2000s, financial transactions were becoming increasingly complex, and such confusion could have significant implications.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "4889747.1075845971437.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 04:09:00 -0800 (PST)",
+          "from": "kay.mann@enron.com",
+          "subject": "Re: Escrow Agreement",
+          "relevant_excerpt": "WHOA. We are not wiring money, we are receiving money. This should occur either Jan 12 or 15.",
+          "relevance": "This email highlights a critical misunderstanding about the financial transaction process."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Orange Bowl Excitement",
+      "description": "Sally Beck shares her plans to attend the Orange Bowl, showing a personal side of employees amidst corporate life. Her excitement about the game reflects a cultural moment where sports and work intersect.",
+      "why_interesting": "It humanizes the corporate environment, reminding us that employees have lives outside of work and enjoy celebrating events like sports games.",
+      "historical_context": "The early 2000s were a vibrant time for college football, with the Orange Bowl being a significant event for fans.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "16683772.1075855955967.JavaMail.evans@thyme",
+          "date": "Tue, 2 Jan 2001 01:55:00 -0800 (PST)",
+          "from": "sally.beck@enron.com",
+          "subject": "Orange Bowl Bound on Wednesday, January 3",
+          "relevant_excerpt": "I am married to an OU graduate, so we are headed to the Orange Bowl to hopefully see Oklahoma hang onto their number 1 ranking.",
+          "relevance": "This email captures the excitement of employees engaging in personal interests, reflecting a vibrant company culture."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "innovation",
+      "title": "Digital Divide Strategy Discussion",
+      "description": "Stephen Burns discusses a proposed strategy to consolidate funding for telecommunications infrastructure, indicating early recognition of the digital divide issue.",
+      "why_interesting": "This foresight into the digital divide shows how companies were beginning to think about technology access and infrastructure long before it became a mainstream concern.",
+      "historical_context": "The concept of the digital divide gained traction in the late 1990s and early 2000s as the internet became integral to business and personal life.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "14251232.1075844227777.JavaMail.evans@thyme",
+          "date": "Wed, 3 Jan 2001 00:52:00 -0800 (PST)",
+          "from": "stephen.burns@enron.com",
+          "subject": "Digital Divide thoughts",
+          "relevant_excerpt": "We would propose consolidating the funding of high-cost telecommunications infrastructure within NTIA at Commerce.",
+          "relevance": "This email reveals an early corporate strategy aimed at addressing the digital divide, showcasing innovative thinking."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "business_practice",
+      "title": "Hiring Practices Under Scrutiny",
+      "description": "Kirk McDaniel expresses a desire to aggressively recruit summer interns, emphasizing a proactive approach to talent acquisition that reflects the competitive nature of the industry.",
+      "why_interesting": "This highlights the importance of recruitment strategies in corporate culture and the lengths companies will go to secure top talent.",
+      "historical_context": "During the early 2000s, companies were increasingly focused on attracting young talent, especially from prestigious universities.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "319075.1075848123670.JavaMail.evans@thyme",
+          "date": "Fri, 5 Jan 2001 01:41:00 -0800 (PST)",
+          "from": "kirk.mcdaniel@enron.com",
+          "subject": "Enron's Vision",
+          "relevant_excerpt": "I do not want to limit the number of people we hire for the summer. In fact, I'd like to be as aggressive as possible.",
+          "relevance": "This email reveals a strong commitment to recruitment, showcasing the competitive hiring landscape of the time."
+        }
+      ]
+    }
+  ],
+  "week_id": "2001-W01",
+  "num_emails": 500
+}

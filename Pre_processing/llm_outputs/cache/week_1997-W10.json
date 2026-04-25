@@ -1,0 +1,90 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_murkowski_workshop",
+      "project_name": "Murkowski Workshop Testimony",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "unknown",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Skilling",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Jeff Skilling is scheduled to testify at the Murkowski workshop.",
+      "progress_status": "active",
+      "key_activities": [
+        "Preparation for testimony",
+        "Coordination with Jeff Skilling"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "33217339.1075848069424.JavaMail.evans@thyme",
+        "5027747.1075846139908.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_energy_services_briefing",
+      "project_name": "Energy Services Briefing",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "unknown",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Energy Services briefing scheduled at the Hyatt.",
+      "progress_status": "active",
+      "key_activities": [
+        "Conducting briefing",
+        "Engaging with attendees"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "13767538.1075848069402.JavaMail.evans@thyme",
+        "9780935.1075846139886.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_meeting_external_affairs",
+      "project_name": "External Affairs Meeting",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "unknown",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "External Affairs meeting scheduled with a conference bridge.",
+      "progress_status": "active",
+      "key_activities": [
+        "Hosting meeting",
+        "Managing conference call"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "5191660.1075848069446.JavaMail.evans@thyme",
+        "11292495.1075846139930.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W10",
+  "num_emails": 10
+}

@@ -1,0 +1,680 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_tech_auto_download",
+      "project_name": "Auto-Download Tool Deployment",
+      "project_domain": "technology",
+      "project_nature": "build",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Kim Nguyen",
+          "email_address": "kim.nguyen@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ronald Brzezinski",
+          "email_address": "ronald.brzezinski@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Patricia Hunter",
+          "email_address": "patricia.hunter@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "The auto-download program has been deployed to all sites, with field operators expected to receive it.",
+      "progress_status": "active",
+      "key_activities": [
+        "Deployment of auto-download tool",
+        "Monitoring for issues"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "17518647.1075840460837.JavaMail.evans@thyme",
+        "15324060.1075840457821.JavaMail.evans@thyme",
+        "21942248.1075840449494.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_network_upgrade",
+      "project_name": "Network Wiring Upgrade in Tehachapi",
+      "project_domain": "operations",
+      "project_nature": "build",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Robert Grant",
+          "email_address": "robert.grant@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "GE Benefits",
+          "email_address": "ge_benefits@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Crews will be working on network wiring upgrades in the North and South buildings, expected to complete by July 24.",
+      "progress_status": "active",
+      "key_activities": [
+        "Installation of new computer and telephone network wiring",
+        "Access to offices and conference rooms for installation"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "18873538.1075840460813.JavaMail.evans@thyme",
+        "21214616.1075840457844.JavaMail.evans@thyme",
+        "20161192.1075840449517.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_meeting_qfd",
+      "project_name": "QFD Meeting for Customer Requirements",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Julie Johnson",
+          "email_address": "julie.johnson@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Matthew Meyers",
+          "email_address": "matthew.meyers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Meeting scheduled to define customer requirements and prioritize them.",
+      "progress_status": "active",
+      "key_activities": [
+        "Define customers and their requirements",
+        "Prioritize customer wants and how to meet them"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "32073467.1075840460766.JavaMail.evans@thyme",
+        "12454728.1075840457891.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_analysis_wr613",
+      "project_name": "WR613 Pitch System Performance Analysis",
+      "project_domain": "other",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tom Nemila",
+          "email_address": "tom.nemila@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of site performance with new graphs and estimated energy loss.",
+      "progress_status": "active",
+      "key_activities": [
+        "Generate performance graphs",
+        "Estimate energy loss"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "20196938.1075840469176.JavaMail.evans@thyme",
+        "13303012.1075840469199.JavaMail.evans@thyme",
+        "27698004.1075840470100.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_curtailment",
+      "project_name": "Curtailment Program Analysis",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Matt Allsup",
+          "email_address": "matt.allsup@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bo Thisted",
+          "email_address": "bo.thisted@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis and reprocessing of curtailment data for June, including verification of existing spreadsheets and historical data.",
+      "progress_status": "active",
+      "key_activities": [
+        "Download CURTAIL200206.DB file",
+        "Verify existing spreadsheets with 10% correction",
+        "Reprocess figures for AEP"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "20316696.1075840460673.JavaMail.evans@thyme",
+        "10307467.1075840458007.JavaMail.evans@thyme",
+        "21447406.1075840460627.JavaMail.evans@thyme",
+        "27432382.1075840449802.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_wind_test",
+      "project_name": "Windsystem Full Power Test",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Compiling data for the windsystem full power test using SCADA 10-average data and grouping turbines into bus-groups.",
+      "progress_status": "active",
+      "key_activities": [
+        "Aggregate turbines on the bus",
+        "Run full power test"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "12814788.1075840460697.JavaMail.evans@thyme",
+        "1264369.1075840457982.JavaMail.evans@thyme",
+        "14562017.1075840449688.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_minana_files",
+      "project_name": "Minana Files Review",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Flemming Pedersen",
+          "email_address": "flemming.pedersen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark V Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Nemila",
+          "email_address": "john.nemila@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Review of missing minana.db files for processing June records.",
+      "progress_status": "active",
+      "key_activities": [
+        "Request missing minana.db files",
+        "Review Klondike visupro files"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "25647746.1075840460605.JavaMail.evans@thyme",
+        "16310858.1075840458075.JavaMail.evans@thyme",
+        "18160626.1075840449825.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_compliance_geps_safety_month",
+      "project_name": "GEPS Safety Month",
+      "project_domain": "HR",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Shannon Daffern",
+          "email_address": "shannon.daffern@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rich Lubert",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "July is designated as GEPS Safety Month, focusing on employee training and awareness initiatives related to EHS and security.",
+      "progress_status": "active",
+      "key_activities": [
+        "Create and present safety meetings",
+        "Distribute fast fact sheets",
+        "Conduct EHS kickoff meetings"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "6810629.1075840460502.JavaMail.evans@thyme",
+        "21178698.1075840458144.JavaMail.evans@thyme",
+        "17744291.1075840449894.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_data_uploads_star",
+      "project_name": "STAR Data Uploads",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "John Ruiz",
+          "email_address": "john.ruiz@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Completion of data uploads for various projects to the STAR system, with ongoing efforts to ensure all necessary data is collected.",
+      "progress_status": "active",
+      "key_activities": [
+        "Upload data for Lake Benton 1, Strom Lake 2, and VGR",
+        "Complete weekly reports for posting"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "8076068.1075840460479.JavaMail.evans@thyme",
+        "4971724.1075840458203.JavaMail.evans@thyme",
+        "30069670.1075840449952.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_download_tool_training",
+      "project_name": "New Download Tool Implementation",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ronald Brzezinski",
+          "email_address": "ronald.brzezinski@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Bo Thisted",
+          "email_address": "bo.thisted@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Flemming Pedersen",
+          "email_address": "flemming.pedersen@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "John Nemila",
+          "email_address": "john.nemila@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Mark Perryman",
+          "email_address": "mark.perryman@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Joe Thorpe",
+          "email_address": "joe.thorpe@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Dave Sweet",
+          "email_address": "dave.sweet@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Phil Waddell",
+          "email_address": "phil.waddell@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Implementation of a new download tool for wind data, with ongoing training and support for site operators.",
+      "progress_status": "active",
+      "key_activities": [
+        "Resolve confusion regarding the new download tool",
+        "Provide training and documentation for site operators"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "18473691.1075840460388.JavaMail.evans@thyme",
+        "21367370.1075840458347.JavaMail.evans@thyme",
+        "27038913.1075840450070.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_tech_download_tool",
+      "project_name": "New Download Tool Implementation",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Ronald Brzezinski",
+          "email_address": "ronald.brzezinski@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Duff",
+          "email_address": "jeff.duff@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bo Thisted",
+          "email_address": "bo.thisted@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Flemming Pedersen",
+          "email_address": "flemming.pedersen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Nemila",
+          "email_address": "john.nemila@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Perryman",
+          "email_address": "mark.perryman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Thorpe",
+          "email_address": "joe.thorpe@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dave Sweet",
+          "email_address": "dave.sweet@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Phil Waddell",
+          "email_address": "phil.waddell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Maurer",
+          "email_address": "jeff.maurer@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark V Walker",
+          "email_address": "mark.walker@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kim Nguyen",
+          "email_address": "kim.nguyen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ronda Foster",
+          "email_address": "ronda.foster@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Terrie Smith",
+          "email_address": "terrie.smith@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kelly Chambers",
+          "email_address": "kelly.chambers@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Alaadin Suliman",
+          "email_address": "alaadin.suliman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joe Chapman",
+          "email_address": "joe.chapman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Implementation of a new download tool for wind data to improve data collection and ensure proper documentation for site operators.",
+      "progress_status": "active",
+      "key_activities": [
+        "Ensure new system is performing as expected",
+        "Provide sufficient documentation to site operators",
+        "Send clearer instructions for using the new tool"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "21864634.1075840458373.JavaMail.evans@thyme",
+        "15344466.1075840450115.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_energy_performance_analysis",
+      "project_name": "Energy Performance Analysis for WR613",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tom Nemila",
+          "email_address": "tom.nemila@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Hollis Kimbrough",
+          "email_address": "hollis.kimbrough@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of energy estimates for May 2002, including site totals and energy lost estimations.",
+      "progress_status": "active",
+      "key_activities": [
+        "Prepare energy estimates and graphs for May 2002",
+        "Analyze data recovery issues affecting Klondike and Fenner sites",
+        "Continue analysis for remaining months if needed"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "24320815.1075840458397.JavaMail.evans@thyme",
+        "6592478.1075840469291.JavaMail.evans@thyme",
+        "4567192.1075840470009.JavaMail.evans@thyme",
+        "28640766.1075840450139.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_software_installation_policy",
+      "project_name": "Software Installation Policy Compliance",
+      "project_domain": "HR",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Fisher",
+          "email_address": "mark.fisher@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Denise Williams",
+          "email_address": "denise.williams@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding compliance with software installation policies and requests for exceptions.",
+      "progress_status": "active",
+      "key_activities": [
+        "Clarify software installation policies",
+        "Request approval for specific software usage",
+        "Ensure compliance with GEPS management guidelines"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "697447.1075840458271.JavaMail.evans@thyme",
+        "3057777.1075840469314.JavaMail.evans@thyme",
+        "27034961.1075840450162.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "2002-W27",
+  "num_emails": 89
+}

@@ -1,0 +1,1067 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_compliance_restricted_list",
+      "project_name": "Restricted List Compliance",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Donna Lowry",
+          "email_address": "donna.lowry@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Updated the Restricted List and communicated trading prohibitions to employees.",
+      "progress_status": "active",
+      "key_activities": [
+        "Revised the Restricted List",
+        "Communicated compliance requirements to employees"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "1007779.1075844517026.JavaMail.evans@thyme",
+        "18935123.1075844311336.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_intra_company_transfer",
+      "project_name": "Intra-Company Transfer Process",
+      "project_domain": "HR",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sonia Herrera",
+          "email_address": "sherrera@tindallfoster.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jeff Harbert",
+          "email_address": "jeff.harbert@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kaye Ellis",
+          "email_address": "kaye.ellis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussed the status and execution of the intra-company transfer documentation for Canada.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewed transfer documentation",
+        "Coordinated with legal and HR for execution"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "7382019.1075844519383.JavaMail.evans@thyme",
+        "19046097.1075844311449.JavaMail.evans@thyme",
+        "22728653.1075844519452.JavaMail.evans@thyme",
+        "18863013.1075844519405.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_finance_rock_tenn_swaption",
+      "project_name": "Rock Tenn Swaption Deal",
+      "project_domain": "finance",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Dale Neuner",
+          "email_address": "dale.neuner@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Drafted confirmation for the Rock Tenn swaption deal involving two underlying swap transactions.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafted confirmation documents",
+        "Reviewed deal ticket"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "15885491.1075844453827.JavaMail.evans@thyme",
+        "28023558.1075844311538.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_deal_amoco",
+      "project_name": "Amoco Agreements",
+      "project_domain": "business_outreach",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Kay Young",
+          "email_address": "kay.young@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gerald Nemec",
+          "email_address": "gerald.nemec@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Executed agreements with Amoco Corp. and affiliates regarding potential purchases and financing.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review executed agreements",
+        "Evaluate potential purchases"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "26944812.1075842579117.JavaMail.evans@thyme",
+        "15748179.1075842633709.JavaMail.evans@thyme",
+        "9569678.1075842579161.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_litigation_report",
+      "project_name": "ECT Litigation Status Reporting",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Twanda Sweet",
+          "email_address": "twanda.sweet@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "James V Derrick",
+          "email_address": "James V Derrick@Enron",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Weekly report on the status of litigation for ECT.",
+      "progress_status": "active",
+      "key_activities": [
+        "Compile litigation status",
+        "Distribute report"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "12740130.1075860571468.JavaMail.evans@thyme",
+        "7431809.1075860507255.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_fuel_consumption_la_plata",
+      "project_name": "Fuel Consumption Analysis for La Plata",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Larry Campbell",
+          "email_address": "larry.campbell@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick Smith",
+          "email_address": "rick.smith@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rich Jolly",
+          "email_address": "rich.jolly@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Analysis of fuel consumption for turbines at La Plata to ensure compliance with permits.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review fuel use data",
+        "Contact Solar for fuel use values"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11924357.1075851894921.JavaMail.evans@thyme",
+        "14060631.1075851917978.JavaMail.evans@thyme",
+        "14817176.1075851909920.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_cargill_confirmation",
+      "project_name": "Cargill Confirmation Adjustments",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bernice Rodriguez",
+          "email_address": "bernice.rodriguez@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the deletion of Effective Date and Termination Date on Cargill confirmation.",
+      "progress_status": "active",
+      "key_activities": [
+        "Evaluate confirmation terms",
+        "Communicate with Cargill"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "687725.1075844453805.JavaMail.evans@thyme",
+        "23111258.1075844311583.JavaMail.evans@thyme",
+        "7236868.1075844519496.JavaMail.evans@thyme",
+        "31550593.1075844311628.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_deal_guaranty_tbs",
+      "project_name": "Guaranty Amount for TBS",
+      "project_domain": "finance",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Nasim Khan",
+          "email_address": "nasim.khan@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Patricia Cini",
+          "email_address": "patricia.cini@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tanya Rohauer",
+          "email_address": "tanya.rohauer@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the guaranty amount for TBS, with a request to review the document before execution.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review guaranty amount",
+        "Prepare documentation for execution"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11849423.1075844457784.JavaMail.evans@thyme",
+        "10128689.1075844311653.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_interfert",
+      "project_name": "Interfert Billing Review",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Richard Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Britt Davis",
+          "email_address": "britt.davis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Linda Guinn",
+          "email_address": "linda.r.guinn@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on the billing practices of Freshfield and the need for itemized bills.",
+      "progress_status": "active",
+      "key_activities": [
+        "Request itemized billing",
+        "Review Freshfield's billing practices"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "28836560.1075860571512.JavaMail.evans@thyme",
+        "3091750.1075860507300.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_doj_inquiry",
+      "project_name": "DOJ Royalty Inquiry",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Richard Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Britt Davis",
+          "email_address": "britt.davis@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Walt Zimmerman",
+          "email_address": "walt.zimmerman@eott.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the allocation of legal fees related to the DOJ inquiry and EOTT's participation.",
+      "progress_status": "active",
+      "key_activities": [
+        "Discuss cost allocation",
+        "Review legal fees"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "29415374.1075860571535.JavaMail.evans@thyme",
+        "20786790.1075860507323.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_tw_force_majeure",
+      "project_name": "TW Force Majeure Resolution",
+      "project_domain": "operations",
+      "project_nature": "risk_mitigation",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Gerald Nemec",
+          "email_address": "gerald.nemec@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Courtney",
+          "email_address": "mark.courtney@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Review of a letter regarding TW transport issues and resolution of transport agreement.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review transport agreement",
+        "Prepare letter for signature"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "25773657.1075842666529.JavaMail.evans@thyme",
+        "27663278.1075842579229.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_deal_enron_shell_meridian",
+      "project_name": "Enron/Shell/Meridian Negotiation",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Richard Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Nikhil Manne",
+          "email_address": "nmanne@susmangodfrey.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Smarter",
+          "email_address": "smarter@susmangodfrey.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Discussion on the negotiation strategy between Enron, Shell, and Meridian.",
+      "progress_status": "active",
+      "key_activities": [
+        "negotiation strategy planning",
+        "stakeholder engagement"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "14276808.1075860507375.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_docs_enron_compression_services",
+      "project_name": "Enron Compression Services Documentation",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Gerald Nemec",
+          "email_address": "gerald.nemec@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Dennis Lee",
+          "email_address": "dennis.lee@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Providing updated documentation for Enron Compression Services Company.",
+      "progress_status": "active",
+      "key_activities": [
+        "document preparation",
+        "information dissemination"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "10259773.1075842666574.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_trading_web_site",
+      "project_name": "Trading Web Site Development",
+      "project_domain": "technology",
+      "project_nature": "build",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        }
+      ],
+      "summary": "Discussion on the development and design of the trading web site.",
+      "progress_status": "active",
+      "key_activities": [
+        "website design review",
+        "competitor analysis"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "29480054.1075860055808.JavaMail.evans@thyme",
+        "6533300.1075860055829.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_noble_gas_marketing",
+      "project_name": "Noble Gas Marketing Collar Transaction",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "reviewer",
+          "confidence": 0.8
+        },
+        {
+          "name": "Bernice Rodriguez",
+          "email_address": "bernice.rodriguez@enron.com",
+          "role": "contributor",
+          "confidence": 0.7
+        }
+      ],
+      "summary": "Review of collar transaction for Noble Gas Marketing.",
+      "progress_status": "active",
+      "key_activities": [
+        "transaction review",
+        "premium payment assessment"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "29584084.1075844453759.JavaMail.evans@thyme",
+        "21125773.1075844311766.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_canadian_immigration",
+      "project_name": "Canadian Immigration Process for Gregory Saverance",
+      "project_domain": "HR",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "lead",
+          "confidence": 0.8
+        },
+        {
+          "name": "Gregory Saverance",
+          "email_address": "gregory.saverance@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Assisting Gregory Saverance with his entry to Canada through Calgary.",
+      "progress_status": "active",
+      "key_activities": [
+        "letter revision",
+        "immigration assistance"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "20013895.1075844519586.JavaMail.evans@thyme",
+        "21431175.1075844311788.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_deal_john_roberts_holdings",
+      "project_name": "John Roberts Holdings Limited",
+      "project_domain": "finance",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Dale Neuner",
+          "email_address": "dale.neuner@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Jeff Harbert",
+          "email_address": "jeff.harbert@enron.com",
+          "role": "reviewer",
+          "confidence": 0.8
+        },
+        {
+          "name": "Edmund Cooper",
+          "email_address": "edmund.cooper@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Reviewing the draft collar for the deal with John Roberts Holdings Limited.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing draft collar",
+        "Discussing necessity for fallback"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "9431285.1075844453712.JavaMail.evans@thyme",
+        "23114821.1075844311882.JavaMail.evans@thyme",
+        "30737765.1075863630207.JavaMail.evans@thyme",
+        "25417955.1075863628091.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_ecommerce",
+      "project_name": "E-Commerce Program",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "David Mally",
+          "email_address": "david.mally@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Louise Kitchen",
+          "email_address": "louise.kitchen@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "David Port",
+          "email_address": "david.port@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Coordinating the tax implications and agreements for the E-commerce program.",
+      "progress_status": "active",
+      "key_activities": [
+        "Compiling list of North American entities for E-commerce",
+        "Reviewing agreements for tax implications"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "15515972.1075860055916.JavaMail.evans@thyme",
+        "12116864.1075859886492.JavaMail.evans@thyme",
+        "6909410.1075860056009.JavaMail.evans@thyme",
+        "11381898.1075859886583.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_uk_internet_trading",
+      "project_name": "UK Internet Trading Compliance",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Justin Boyd",
+          "email_address": "justin.boyd@enron.com",
+          "role": "lead",
+          "confidence": 0.9
+        },
+        {
+          "name": "Mark Haedicke",
+          "email_address": "mark.haedicke@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Reviewing legal issues and compliance for the UK Executive Summary on internet trading.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing legal issues",
+        "Preparing executive summary"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "24532885.1075860039227.JavaMail.evans@thyme",
+        "11272356.1075859886448.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_compliance_confirms",
+      "project_name": "Confirmation Process for Internet-Generated Transactions",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Mally",
+          "email_address": "david.mally@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Louise Kitchen",
+          "email_address": "louise.kitchen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Port",
+          "email_address": "david.port@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on the confirmation templates needed for internet-generated transactions and how they differ from telephone-generated transactions.",
+      "progress_status": "active",
+      "key_activities": [
+        "Identifying necessary confirmation templates",
+        "Discussing GTC amendments in the confirmation process"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "1751609.1075859886606.JavaMail.evans@thyme",
+        "9962778.1075860056054.JavaMail.evans@thyme",
+        "12058764.1075859886628.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_advisory_services",
+      "project_name": "Advisory Services for Swedish Forestry Group",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "division",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Martin Rosell",
+          "email_address": "martin.rosell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding potential regulatory issues related to offering portfolio management and advisory services to a Swedish forestry group.",
+      "progress_status": "active",
+      "key_activities": [
+        "Evaluating compliance with US securities laws",
+        "Assessing risks associated with advisory services"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "9962778.1075860056054.JavaMail.evans@thyme",
+        "12058764.1075859886628.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_confirm_john_roberts",
+      "project_name": "John Roberts Holdings Limited Transaction Confirmation",
+      "project_domain": "finance",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Elliott",
+          "email_address": "mark.elliott@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Edmund Cooper",
+          "email_address": "edmund.cooper@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation and discussion of the ISDA confirmation for the transaction with John Roberts Holdings Limited.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing the deemed ISDA confirmation",
+        "Discussing architectural differences in confirmations"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "482906.1075844453737.JavaMail.evans@thyme",
+        "25252547.1075844311860.JavaMail.evans@thyme",
+        "3539300.1075844453647.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_px_investigation",
+      "project_name": "Market Monitoring Investigation",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Tim Belden",
+          "email_address": "tim.belden@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Elizabeth Sager",
+          "email_address": "elizabeth.sager@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Christian Yoder",
+          "email_address": "christian.yoder@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on the implications of the Silver Peak overscheduling event and its impact on the market monitoring investigation.",
+      "progress_status": "active",
+      "key_activities": [
+        "Analyzing comments from the Western Power Trading Forum",
+        "Preparing for the market monitoring investigation"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "6708824.1075863716537.JavaMail.evans@thyme",
+        "32576056.1075863716259.JavaMail.evans@thyme",
+        "28436768.1075859511271.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_federal_restructuring",
+      "project_name": "Federal Restructuring Legislation",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Paul Kaufman",
+          "email_address": "paul.kaufman@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Hain",
+          "email_address": "mary.hain@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on the approach to engage with PNW Senators regarding federal restructuring legislation.",
+      "progress_status": "active",
+      "key_activities": [
+        "Planning meetings with Congressional staff",
+        "Identifying key issues related to BPA"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "13811349.1075860381767.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_pg&e_rehearing",
+      "project_name": "PG&E Request for Rehearing",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Ronald Carroll",
+          "email_address": "carrrn@bracepatt.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Elizabeth Sager",
+          "email_address": "elizabeth.sager@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Forwarding PG&E pleading and affidavit for review.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing PG&E pleading",
+        "Preparing for rehearing"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "20999466.1075859511507.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_vinmar_attachment_issue",
+      "project_name": "Vinmar Documentation Review",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Richard Sanders",
+          "email_address": "richard.sanders@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shirley Davey",
+          "email_address": "shirley.davey@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "John Nowlan",
+          "email_address": "john.nowlan@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Bonnie White",
+          "email_address": "bonnie.white@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Identifying issues with the attachment related to Vinmar.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing Vinmar documentation",
+        "Correcting attachment errors"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "24813022.1075860571667.JavaMail.evans@thyme",
+        "8069341.1075860507465.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hr_vacation_approval",
+      "project_name": "Vacation Scheduling",
+      "project_domain": "HR",
+      "project_nature": "other",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "Susan Bailey",
+          "email_address": "susan.bailey@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Approval of vacation request for Susan Bailey.",
+      "progress_status": "completed",
+      "key_activities": [
+        "Reviewing vacation request",
+        "Providing approval"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "18300239.1075860056141.JavaMail.evans@thyme",
+        "1255864.1075859886739.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_trading_european_product_descriptions",
+      "project_name": "European Long Product Descriptions",
+      "project_domain": "trading",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Elena Kapralova",
+          "email_address": "elena.kapralova@enron.com",
+          "role": "lead",
+          "confidence": 1.0
+        },
+        {
+          "name": "Louise Kitchen",
+          "email_address": "louise.kitchen@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Justin Boyd",
+          "email_address": "justin.boyd@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "David Port",
+          "email_address": "david.port@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Dilworth",
+          "email_address": "mark.dilworth@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Janine Juggins",
+          "email_address": "janine.juggins@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Jay Webb",
+          "email_address": "jay.webb@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Marcello Romano",
+          "email_address": "marcello.romano@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Andrew Thomas",
+          "email_address": "andrew.thomas@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "David G Mally",
+          "email_address": "david.mally@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Distribution of the latest version of European Product Descriptions.",
+      "progress_status": "active",
+      "key_activities": [
+        "Updating product descriptions",
+        "Circulating to relevant stakeholders"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "7339546.1075860039249.JavaMail.evans@thyme",
+        "7462826.1075859886718.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1999-W25",
+  "num_emails": 166
+}

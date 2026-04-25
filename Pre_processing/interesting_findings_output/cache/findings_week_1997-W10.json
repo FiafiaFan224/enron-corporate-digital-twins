@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "High-Level Meetings with Key Executives",
+      "description": "Steven Kean's emails reveal a series of high-stakes meetings with top executives like Jeff Skilling and Cliff Baxter, indicating a culture of direct communication and collaboration at Enron's upper echelons.",
+      "why_interesting": "This highlights the intense and often personal nature of corporate decision-making, showcasing how executives were directly involved in critical discussions.",
+      "historical_context": "At this time, Enron was rapidly expanding and making significant moves in the energy sector, which would later lead to its infamous downfall.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "33217339.1075848069424.JavaMail.evans@thyme",
+          "date": "Thu, 6 Mar 1997 01:30:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Jeff Skilling testifying at Murkowski workshop -- Workshop will",
+          "relevant_excerpt": "Came back with Skilling on company plane.",
+          "relevance": "This excerpt shows the close working relationship between Kean and Skilling, emphasizing the high-level interactions within the company."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Frequent External Affairs Meetings",
+      "description": "The emails indicate a structured approach to external affairs, with scheduled meetings and conference calls, reflecting the importance of managing external relationships.",
+      "why_interesting": "This reveals how seriously Enron took its external communications and stakeholder management, which is crucial for any major corporation.",
+      "historical_context": "During this period, Enron was heavily involved in regulatory discussions and public relations, which would later be pivotal in its corporate strategy.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "5191660.1075848069446.JavaMail.evans@thyme",
+          "date": "Thu, 6 Mar 1997 23:30:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "External Affairs Meeting in 50M03, conference bridge 853-3233",
+          "relevant_excerpt": "Merger call 8004570183 506711",
+          "relevance": "This shows the organized nature of their external affairs strategy, emphasizing the importance of communication in corporate mergers."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "personal",
+      "title": "Casual References to Meetings",
+      "description": "Kean's emails casually mention meetings with colleagues, such as a scheduled meeting with Cliff Baxter, indicating a collegial atmosphere despite the high-pressure environment.",
+      "why_interesting": "This humanizes the executives, showing that even in a corporate setting, there are personal interactions and relationships.",
+      "historical_context": "At this time, Enron was known for its aggressive corporate culture, yet these emails reveal a more personal side to its executives.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "14714601.1075848069468.JavaMail.evans@thyme",
+          "date": "Fri, 7 Mar 1997 02:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Gary von Fischer",
+          "relevant_excerpt": "10:45 meet with Cliff Baxter",
+          "relevance": "This snippet shows the regularity of meetings among top executives, reflecting a culture of collaboration."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Energy Services Briefing",
+      "description": "Kean's emails about an Energy Services briefing highlight the company's focus on communication and presentation skills within the organization.",
+      "why_interesting": "This reflects a proactive approach to sharing information and ensuring that key personnel are prepared for public speaking engagements.",
+      "historical_context": "During this time, Enron was positioning itself as a leader in the energy sector, and such briefings were crucial for maintaining that image.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "13767538.1075848069402.JavaMail.evans@thyme",
+          "date": "Wed, 5 Mar 1997 00:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Energy Services briefing  8:30 at the Hyatt  contact: Tom Schoeve",
+          "relevant_excerpt": "You speak from 8:30 - 10:00 - Dogwood Room on the 3rd floor.",
+          "relevance": "This shows the importance placed on public speaking and presentations within the company."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W10",
+  "num_emails": 10
+}

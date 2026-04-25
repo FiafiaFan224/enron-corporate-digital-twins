@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Frequent Staff Meetings",
+      "description": "Steven Kean's emails reveal a culture of regular staff meetings, indicating a structured approach to management and communication within the company. The mention of specific locations and times suggests a high level of organization.",
+      "why_interesting": "This reflects a corporate culture that values communication and collaboration, which is essential for effective teamwork. It also highlights the importance of face-to-face interactions in a corporate environment.",
+      "historical_context": "In the late 1990s, many companies were still heavily reliant on in-person meetings before the rise of digital communication tools.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<1317813.1075848070116.JavaMail.evans@thyme>",
+          "date": "Mon, 9 Jun 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Ed Segner's Staff meeting, in 50M Dining Room",
+          "relevant_excerpt": "John Stauffacher?",
+          "relevance": "The email highlights the organization of a staff meeting, showcasing the company's structured approach to management."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Deregulation Discussions",
+      "description": "Kean's emails indicate that discussions around deregulation and specific issues related to OASIS were a priority, showing the company's proactive stance on regulatory changes.",
+      "why_interesting": "This is significant as it demonstrates Enron's engagement with regulatory issues that would later shape the energy market, reflecting their forward-thinking approach.",
+      "historical_context": "The late 1990s was a pivotal time for energy deregulation, which would have profound impacts on the industry.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<2562970.1075848070139.JavaMail.evans@thyme>",
+          "date": "Tue, 10 Jun 1997 04:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Speak to DFSC - Sharon Murphy, per Gary von Fischer, in 49C1",
+          "relevant_excerpt": "Please address issues in 889, OASIS, in addition to deregulation material",
+          "relevance": "This email underscores the importance placed on deregulation discussions within the company."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "personal",
+      "title": "Randy Rich's Visit",
+      "description": "The mention of Randy Rich being in town suggests the significance of personal relationships in the corporate environment, hinting at networking and collaboration.",
+      "why_interesting": "This highlights the importance of personal connections in business, which can often lead to better collaboration and opportunities.",
+      "historical_context": "In the 1990s, personal networking was a key component of business success, especially in industries like energy.",
+      "excitement_level": 4,
+      "references": [
+        {
+          "email_id": "<25515522.1075848070164.JavaMail.evans@thyme>",
+          "date": "Thu, 12 Jun 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Sandy Fain",
+          "relevant_excerpt": "Randy Rich in town",
+          "relevance": "This email indicates the importance of personal visits and relationships in the business context."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Tim Brown's Contact",
+      "description": "The reference to Tim Brown and his contact number suggests a reliance on direct communication for business matters, emphasizing the importance of personal connections.",
+      "why_interesting": "This reflects a more personal approach to business communication, which can foster better relationships and quicker resolutions.",
+      "historical_context": "During this period, direct phone communication was a primary means of business interaction, contrasting with today's reliance on email and messaging.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<13750624.1075848070187.JavaMail.evans@thyme>",
+          "date": "Thu, 12 Jun 1997 08:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Lynn Church - EPSA, in your office.",
+          "relevant_excerpt": "(per Tim Brown 202-789-7200)",
+          "relevance": "This email shows the reliance on personal contacts for business communications."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W24",
+  "num_emails": 8
+}

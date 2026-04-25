@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Massive Email Outreach for Education Survey",
+      "description": "In a single email, Jan Levine reached out to an extensive list of over 100 recipients for an education survey. This highlights the early use of mass email marketing strategies in corporate communications.",
+      "why_interesting": "The sheer scale of this outreach is impressive and shows how companies were beginning to leverage email as a tool for gathering information and opinions, a practice that has become standard today.",
+      "historical_context": "This was in 1998, a time when email was still relatively new in the corporate world, and such extensive outreach was not common.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<32961500.1075840098988.JavaMail.evans@thyme>",
+          "date": "Mon, 5 Jan 1998 17:32:00 -0800 (PST)",
+          "from": "jan_levine@travisintl.com",
+          "subject": "Education Survey",
+          "relevant_excerpt": "To: dalexander@weingarten.com, marwan@nestgroup.com, brian.becker@sfx.com, ...",
+          "relevance": "The email showcases a massive distribution list, indicating an early adoption of email for large-scale surveys."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "innovation",
+      "title": "Pioneering Corporate Email Practices",
+      "description": "Jan Levine's email demonstrates the early adoption of digital communication tools for corporate purposes, specifically for gathering feedback through surveys.",
+      "why_interesting": "This is fascinating because it reflects how companies were starting to innovate in their communication strategies, paving the way for modern corporate practices.",
+      "historical_context": "In 1998, many businesses were still relying on traditional methods like phone calls and postal mail for surveys.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<23185873.1075840090105.JavaMail.evans@thyme>",
+          "date": "Mon, 5 Jan 1998 17:32:00 -0800 (PST)",
+          "from": "jan_levine@travisintl.com",
+          "subject": "Education Survey",
+          "relevant_excerpt": "To: dalexander@weingarten.com, marwan@nestgroup.com, brian.becker@sfx.com, ...",
+          "relevance": "The email illustrates how corporations were beginning to utilize email for outreach and feedback collection."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "culture",
+      "title": "The Email That Went to Everyone",
+      "description": "The same email was sent multiple times with different Message-IDs, indicating a potential lack of email management or a humorous oversight in corporate communication.",
+      "why_interesting": "This is amusing as it highlights the challenges and quirks of early email usage in corporate settings, where mistakes like this could easily happen.",
+      "historical_context": "In the late 90s, email systems were still evolving, and users were often learning the ropes of digital communication.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<12045714.1075840076681.JavaMail.evans@thyme>",
+          "date": "Mon, 5 Jan 1998 17:32:00 -0800 (PST)",
+          "from": "jan_levine@travisintl.com",
+          "subject": "Education Survey",
+          "relevant_excerpt": "To: dalexander@weingarten.com, marwan@nestgroup.com, brian.becker@sfx.com, ...",
+          "relevance": "The repetition of the email with different IDs suggests a humorous mismanagement of email threads."
+        }
+      ]
+    }
+  ],
+  "week_id": "1998-W02",
+  "num_emails": 3
+}

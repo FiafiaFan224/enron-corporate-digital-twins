@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Tentative Meetings with High-Profile Individuals",
+      "description": "Steven Kean's email outlines a series of meetings with notable figures such as D'Amato and Sperling, showcasing the high-level networking that was part of Enron's operations.",
+      "why_interesting": "This highlights the importance of personal connections in business, especially in the energy sector, and how executives prioritized face-to-face interactions.",
+      "historical_context": "During the late 1990s, personal relationships were crucial for business success, especially in industries like energy and politics.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "9593653.1075848069560.JavaMail.evans@thyme",
+          "date": "Wed, 19 Mar 1997 23:30:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Washington DC",
+          "relevant_excerpt": "pena - 1:30; Spurling @11:15 and D'Amato @12:00",
+          "relevance": "The email lists high-profile meetings, indicating the strategic networking efforts of Enron's executives."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Company Plane for Business Travel",
+      "description": "Kean mentions flying up on a company plane, reflecting the luxurious travel arrangements that were common among top executives at Enron.",
+      "why_interesting": "This illustrates the corporate culture of Enron, where executives had access to private jets, emphasizing the wealth and status associated with their positions.",
+      "historical_context": "In the 1990s, corporate jets were a symbol of success and were often used by executives to maximize productivity during travel.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "9593653.1075848069560.JavaMail.evans@thyme",
+          "date": "Wed, 19 Mar 1997 23:30:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Washington DC",
+          "relevant_excerpt": "Flying up on company plane.",
+          "relevance": "This statement highlights the privilege and resources available to Enron's executives."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Meetings with Government Delegations",
+      "description": "Kean's email discusses meetings with the Northwest Delegation, indicating Enron's active involvement in political and regulatory discussions.",
+      "why_interesting": "This shows how energy companies like Enron were deeply engaged in lobbying and influencing policy, which is crucial for understanding their business strategies.",
+      "historical_context": "In the 1990s, energy companies were increasingly involved in political lobbying to shape regulations that would benefit their operations.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "11490002.1075848069583.JavaMail.evans@thyme",
+          "date": "Fri, 21 Mar 1997 00:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Washington DC to meet with Northwest Delegation.  Starts at 9:30,",
+          "relevant_excerpt": "Washington DC to meet with Northwest Delegation.  Starts at 9:30, should be over at 11:30.",
+          "relevance": "The email highlights Enron's proactive approach to engaging with government officials, showcasing their influence in policy-making."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Tight Scheduling with Multiple Meetings",
+      "description": "Kean's emails reflect a packed schedule with back-to-back meetings, illustrating the fast-paced environment executives operated in.",
+      "why_interesting": "This reveals the intense pressure and demands placed on executives, which is a common theme in high-stakes corporate environments.",
+      "historical_context": "The late 1990s were a time of rapid growth and competition in the energy sector, leading to busy schedules for top executives.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "11490002.1075848069583.JavaMail.evans@thyme",
+          "date": "Fri, 21 Mar 1997 00:00:00 -0800 (PST)",
+          "from": "steven.kean@enron.com",
+          "subject": "Washington DC to meet with Northwest Delegation.  Starts at 9:30,",
+          "relevant_excerpt": "2:30 - 3:30  Jim Ciconni - Enron",
+          "relevance": "The email shows a tightly packed schedule, indicating the high level of activity and engagement required from executives."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W12",
+  "num_emails": 4
+}

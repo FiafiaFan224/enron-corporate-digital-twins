@@ -1,0 +1,118 @@
+# Day 1 Operational Restart Plan — NETCO / Texas Desk
+Prepared for: Daren Farmer (Texas Gas Desk Manager, ENA)
+Context: Enron bankruptcy (filed Dec 2, 2001); NETCO/NEWCO carve-out of trading operations; two bidders expected by Jan 7, 2002 at 4pm EST; auction Jan 10; target restart Jan 14 or Jan 21, 2002.
+Source evidence: All 23 emails in farmer-d/bankruptcy/ (Dec 4, 2001 – Jan 10, 2002).
+
+## 1. CRITICAL SYSTEMS — Must be operational by Day 1
+
+| System | Purpose | Owner / Coordinator |
+|---|---|---|
+| **Sitara** (deal-capture, physical curve mappings) | Physical curve mappings for TX points — Texoma→Carthage, KatyTailgate, Agua Dulce, ShipChannel, Waha, Katy non-tailgate. Derived curves to be deleted (keep only Carthage / KatyTailgate / Agua Dulce) | O'Neal Winfree (3-9686), Russ Severson (curve data) — `6.` |
+| **EBB (Electronic Bulletin Board) agreements** | Required on every pipeline for post-scheduled activity | Tammy Jaquet Shepperd — `3.` |
+| **TPAs (Transportation Protocol Agreements)** | One per EDI pipe — electronic nominations/scheduling | Tammy Jaquet Shepperd (co-leading with Suzanne Calcagno) — `3.`, `13.` |
+| **VPN / Remote Access** | Being re-cut for the bankruptcy workforce | IT Ops (notice `20.`) + Tammy Jaquet restored VPN on Dec 11 `22.` |
+| **New business-party IDs & passwords per pipeline** | Day-1 blocker for nominations on every pipe — issued alongside TPA/EBB | Suzanne Calcagno — `13.` |
+
+## 2. CUSTOMER CONTRACTS TO MAINTAIN — organized by priority
+
+**Tier 1 (must-have Day 1 — Texas Desk cannot trade without these)**
+
+| Pipeline | Service | Notes |
+|---|---|---|
+| El Paso Gas Transmission Texas Pipeline (formerly PGE Texas/Valero) | Hub contract, Park & Lend, inter- and intrastate transport | Required for Waha-area activity |
+| East Texas Gas Transmission (Duke Energy Field Services) | Cartwheel agreement, transport | Required for Carthage-area activity |
+
+These cover the three main EOL trading areas in Texas (Waha, Katy, Carthage) which the desk will hub-and-cartwheel trade on Day 1 (source: `14.` Farmer's priority list to Superty).
+
+**Tier 2 (within 2–4 weeks of restart — ranked in order)**
+
+Guadalupe Pipeline (Duke Energy Field Services) — intra/interstate transport, 311 contract; contact Christopher G. Syzdek / Andy Walls (Credit, Denver CO 720-944-9541) — `5.`
+Oasis Pipeline — intra/interstate transport
+TXU Gas Distribution (Lone Star Pipeline) — intra/interstate transport
+Houston Pipe Line — intra/interstate transport
+El Paso Field Services Channel — intra/interstate transport
+Oneok Westex (Westar) — intra/interstate transport
+Kinder Morgan Texas Pipeline (Midcon) — intra/interstate transport
+Tejas Pipeline — intra/interstate transport
+
+**Counterparties:** Customer list is being compiled by O'Neal Winfree (EOL customers Jul 1 – Nov 30, 2001, split Physical vs. Financial — `19.`). Known non-EOL physical customers include Imperial Sugar and Texas Energy. Charles Weldon holding master customer list (`11.`). Jeff Gossett / Stacey Richardson / Bridgette Anderson processing deal transitions (see Risks #2 below).
+
+## 3. TEAM RESPONSIBILITIES
+
+| Person | Role in NETCO restart |
+|---|---|
+| **Daren Farmer (me)** | Texas Desk manager — covers Katy and Carthage hub/cartwheel trading on Day 1 |
+| **Mike Olsen** | Texas Desk — covers Waha and intrastate shipping activities |
+| **Robert "Bob" Superty** | NETCO coordination lead — central point for restart plans, budget, contracts, seating |
+| **Louise Kitchen** | Senior NETCO leadership — receives restart/integration plans (due Jan 7) |
+| **Suzanne Calcagno** | Contracts operations — master contract list, credit/legal runs — `13.` |
+| **Tammy Jaquet (Shepperd)** | TPAs, EBBs, seating plan coordination — `3.`, `16.` |
+| **Faith Killen** | NETCO first-year budget recipient (was due Jan 3, 2002) — `16.` |
+| **Brandee Jackson** | Budget — held Texas 2002 budget copy — `15.` |
+| **Andy Zipper** | Due diligence lead for incoming bidders (Weds + Thurs that week) — `16.` |
+| **Jeff Hodge** | Legal — estate issues for old Enron vs. new NETCO |
+| **Jeff Gossett** | Deal migration lead — receiving "Part 5" deals to move into bankruptcy books — `18.` |
+| **Stacey Richardson, Bridgette Anderson** | Processing auto-terminated ENA deals into bankruptcy books — `18.` |
+| **Sylvia Campos, Susan Elledge** | Counterparty-termination deal listings — `18.` |
+| **Lisa Kinsey, Patti Sullivan, Victor Lamadrid, Randall L. Gay, Kim Olinger** | Desk managers in the core NETCO distribution list — `15.`, `16.` |
+| **Bob M. Hall** | Gas desk — cc on NETCO coordination — `15.` |
+| **Charles "V. Charles" Weldon** | Customer communications — `11.` |
+| **Martin Bienenstock** | External bankruptcy counsel (Enron) — `7.` |
+
+## 4. DAY 1 CHECKLIST (before trading goes live)
+
+- [ ] NETCO legal entity established, DUNS number issued, "A" credit rating confirmed (blocker for all pipeline credit processes) — Suzanne Calcagno / Jeff Hodge (`13.`)
+- [ ] Tier-1 pipeline contracts executed: El Paso Gas Transmission Texas + East Texas Gas Transmission — Suzanne / Legal
+- [ ] TPAs signed and in place for each EDI pipe — Tammy Jaquet
+- [ ] EBB agreements signed for each pipeline — Tammy Jaquet
+- [ ] New business-party IDs and passwords issued per pipe — Suzanne Calcagno
+- [ ] Sitara physical curve mappings updated: Texoma→Carthage swap; derived curves removed; keep Carthage / KatyTailgate / Agua Dulce / ShipChannel / Waha / Katy non-tailgate — O'Neal Winfree / Russ Severson
+- [ ] First-year NETCO budget submitted to Faith Killen including start-up costs (some amortizable) — Daren / Brandee
+- [ ] Desk staffing: Mike Olsen + me on Day 1 for scheduling; second trader hired within 30–60 days (capacity gap flagged in `15.`)
+- [ ] Seating plan for Floor 5–6 Enron South executed ~Jan 11 — Tammy Jaquet
+- [ ] Auto-terminated ENA deals ("Part 5" and later) migrated to bankruptcy books — Gossett / Richardson / Anderson
+
+## 5. RISKS & MITIGATION
+
+1. **No buyer / no deal.** The entire restart assumes a successful auction. As of `16.` Bob Superty: "we still have the major hurdle of securing a buyer and once/if we do, what do they actually submit a bid to purchase." Dow Jones (`7.`) confirms at least two bidders including Citigroup expected by Jan 7 4pm EST, auction Jan 10. **Mitigation:** execute all contract/system/staffing prep in parallel regardless of the auction outcome so the desk can operate under any acquirer; if no buyer emerges, the checklist becomes the runoff plan instead of a restart plan.
+
+2. **Contracts gated on NETCO credit status.** Every pipeline wants to see NETCO's credit rating and DUNS before issuing a contract as a new entity. Pipelines may also try to hold NETCO hostage for old-Enron unpaid bills. **Mitigation:** Suzanne's scripted response to pipeline counterparts is "this is a completely new entity" and to route estate questions to Bob Superty / Suzanne Calcagno / Jeff Hodge (`13.`). 3-5 day minimum per contract; allow 2 weeks for complex ones.
+
+3. **Physical curve / mapping drift in Sitara.** Several curves need renaming or deletion before restart; getting this wrong means mispricing on Day 1. **Mitigation:** O'Neal Winfree owns the change list; require a sign-off from each trading desk (including Texas) before the Sitara deploy.
+
+4. **Deal-migration backlog.** The "Part 5" deal-move thread (`18.`) shows auto-terminated deals still moving into the bankruptcy books as of Dec 18, 2001; Sylvia Campos + Susan Elledge handling counterparty-terminated deals in a separate stream. **Mitigation:** Gossett to publish a daily burn-down of open deal-migration items through Day 1.
+
+5. **Key people departures / unavailability.** Multiple staff transitions in flight: Suzanne will be out Thu–Fri of the week of `13.` (cell: 713-516-2574); some desks are losing headcount as the bankruptcy proceeds. **Mitigation:** Document all Tier-1 knowledge (contact directories, credit contacts by pipeline) in shared Excel; cross-train Mike Olsen on my Katy/Carthage activities for continuity.
+
+6. **Non-pipe-related blockers.** Cell-phone reassignments (`23.`), VPN re-grants (`22.`), remote-access changes (`20.`). Small-ticket issues that can block Day 1 if not resolved. **Mitigation:** Bob Superty to hold a 30-min daily stand-up starting Jan 2 covering IT, Contracts, Legal, Seating, Budget.
+
+## 6. STATUS REPORT — FOR LEADERSHIP
+
+**To:** Louise Kitchen
+**From:** Daren Farmer, Texas Gas Desk, ENA
+**Date:** January 7, 2002
+**Subject:** NETCO Restart — Texas Desk Day 1 Readiness
+
+Louise —
+
+Here is the Day 1 readiness status for the Texas Desk as of today. Restart target is Jan 14 / Jan 21 pending the auction outcome Thursday.
+
+**Staffing.** Mike Olsen and I will handle scheduling on Day 1 (Waha / Katy / Carthage hub-and-cartwheel, net-outs; no significant shipping on intrastates in the first weeks). We will need a second trader within 30–60 days.
+
+**Pipelines — Tier 1 (Day 1 blockers).** El Paso Gas Transmission Texas + East Texas Gas Transmission. Suzanne Calcagno is working with Legal/Credit; timeline is tight but achievable if NETCO credit status lands by Jan 10.
+
+**Pipelines — Tier 2 (within 30 days).** Guadalupe (Duke — I have the contract forms from Chris Syzdek and am working with Andy Walls on credit), Oasis, TXU/Lone Star, Houston Pipe Line, El Paso Field Services, Oneok Westex, Kinder Morgan Texas, Tejas. Ranked in order of importance.
+
+**Systems.** Sitara curve-mapping change list sent to O'Neal Winfree. Awaiting sign-off and deploy window.
+
+**Budget.** First-year NETCO budget for Texas Desk submitted via Bob Superty / Brandee Jackson to Faith Killen on Jan 3.
+
+**Open risks requiring your attention.**
+1. Pipeline credit gating on NETCO rating/DUNS — we need a single-page NETCO credit fact-sheet we can hand every pipeline by COB Wednesday.
+2. Auction outcome Thursday drives all Day-1 timing; recommend we prepare a 48-hour final-readiness stand-up immediately after the auction result is known.
+3. Several "Part 5" ENA deals still moving into bankruptcy books; Jeff Gossett managing.
+
+Happy to brief in person at any time today or tomorrow.
+
+Regards,
+Daren

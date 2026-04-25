@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_event_rw_beck_meeting",
+      "project_name": "Meeting with RW Beck",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dan Leff",
+          "email_address": "unknown",
+          "role": "contributor",
+          "confidence": 0.5
+        },
+        {
+          "name": "Rebecca",
+          "email_address": "unknown",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Organizing a meeting with RW Beck to discuss rates and involve various departments.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Setting up meeting logistics",
+        "Coordinating with various departments"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "6755134.1075848071810.JavaMail.evans@thyme",
+        "31773249.1075846142321.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W42",
+  "num_emails": 2
+}

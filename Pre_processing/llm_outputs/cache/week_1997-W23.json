@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_event_ect_strategy_meeting",
+      "project_name": "ECT Strategy Meeting",
+      "project_domain": "strategy",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "unknown",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning for the ECT Strategy Meeting at the Four Seasons Hotel.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Organizing meeting logistics",
+        "Setting agenda for strategy discussion"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4671784.1075848070093.JavaMail.evans@thyme",
+        "16447855.1075846140594.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W23",
+  "num_emails": 2
+}

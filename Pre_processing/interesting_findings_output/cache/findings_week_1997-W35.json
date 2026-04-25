@@ -1,0 +1,101 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Frequent Conference Calls",
+      "description": "The emails reveal a heavy reliance on conference calls for meetings, indicating a culture of remote collaboration even in the late 1990s. This was a precursor to the modern work-from-home trend.",
+      "why_interesting": "It's fascinating to see how companies were already adopting remote communication practices long before the internet made it mainstream. This reflects a forward-thinking approach to business operations.",
+      "historical_context": "This was during a time when teleconferencing technology was still evolving, and the internet was not yet a dominant force in business communication.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<16948331.1075848071225.JavaMail.evans@thyme>",
+          "date": "Wed, 27 Aug 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Conference call with Rick, Mark, Dan Clearfield, Steven Shackman.",
+          "relevant_excerpt": "Conference call with Rick, Mark, Dan Clearfield, Steven Shackman. 800-283-1805, in EB0653",
+          "relevance": "This email highlights the use of conference calls for important discussions, showcasing an early adoption of remote meeting practices."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "culture",
+      "title": "Casual Communication Style",
+      "description": "The emails exhibit a casual and informal tone, with personal notes and reminders included, which reflects a relaxed corporate culture.",
+      "why_interesting": "This casual style contrasts sharply with the formal communication often associated with corporate environments, making it relatable and humanizing the executives.",
+      "historical_context": "In the late 1990s, corporate communication was typically more formal, making this informal approach noteworthy.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "<22055694.1075848071269.JavaMail.evans@thyme>",
+          "date": "Fri, 29 Aug 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Department meeting conference call. 800-283-1805, in Rick's name.",
+          "relevant_excerpt": "Page Montovano Diane -- pay for part of an admin Ken Rice Steve Shackman -- MayaMora Weber 609 279 4094",
+          "relevance": "The inclusion of personal reminders and informal notes illustrates a casual communication style within the corporate environment."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Meeting Logistics",
+      "description": "The emails frequently mention setting up meetings and conference calls, showcasing the importance of organization and communication in business operations.",
+      "why_interesting": "This highlights the logistical challenges of coordinating meetings, which is a common issue in today's corporate world. It's a reminder that even back then, effective communication was key to success.",
+      "historical_context": "The emphasis on meeting logistics reflects the growing complexity of corporate structures as companies expanded and required more coordination.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "<7032829.1075848071247.JavaMail.evans@thyme>",
+          "date": "Thu, 28 Aug 1997 00:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Penn. conference call",
+          "relevant_excerpt": "Set up meeting re Mt. St. Helens for next week",
+          "relevance": "This email shows the ongoing effort to coordinate meetings, highlighting the importance of planning in business."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "technology",
+      "title": "Early Use of Conference Call Technology",
+      "description": "The emails indicate a reliance on conference call technology, which was relatively new at the time, demonstrating an early adoption of this technology in corporate settings.",
+      "why_interesting": "This is intriguing as it shows how companies were leveraging technology to enhance communication long before it became ubiquitous.",
+      "historical_context": "In the late 1990s, conference call technology was still developing, making this early adoption noteworthy.",
+      "excitement_level": 8,
+      "references": [
+        {
+          "email_id": "<11546512.1075848071203.JavaMail.evans@thyme>",
+          "date": "Tue, 26 Aug 1997 03:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Project Power Play meeting, in Causey's office, EB 5015.  With",
+          "relevant_excerpt": "Per Bobbie Moody, x35955",
+          "relevance": "This email reflects the use of conference calls for important meetings, indicating an early embrace of this technology."
+        }
+      ]
+    },
+    {
+      "finding_id": "5",
+      "category": "personal",
+      "title": "Personal Touch in Professional Emails",
+      "description": "The emails contain personal notes and reminders, which adds a human element to the otherwise formal business communication.",
+      "why_interesting": "This personal touch makes the communication feel more relatable and less robotic, which is often lacking in today's corporate emails.",
+      "historical_context": "In an era where emails were becoming the norm, this blend of personal and professional communication was a refreshing approach.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "<124091.1075846141737.JavaMail.evans@thyme>",
+          "date": "Thu, 28 Aug 1997 00:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Penn. conference call",
+          "relevant_excerpt": "Set up meeting re Mt. St. Helens for next week",
+          "relevance": "The mention of setting up a meeting with a specific topic adds a personal touch to the otherwise business-focused email."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W35",
+  "num_emails": 10
+}

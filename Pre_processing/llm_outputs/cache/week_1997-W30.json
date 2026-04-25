@@ -1,0 +1,158 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_senate_briefing",
+      "project_name": "Senate Staff Briefing",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Cynthia Murphy",
+          "email_address": "cynthia.murphy@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Preparation for a Senate staff briefing similar to a previous House staff briefing, with a focus on regulatory matters.",
+      "progress_status": "active",
+      "key_activities": [
+        "Coordinate briefing details",
+        "Identify replacement for Ricardo Byrd"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "14012524.1075848070659.JavaMail.evans@thyme",
+        "15447574.1075846141158.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_ceo_luncheon",
+      "project_name": "CEO Luncheon with Secretary Rubin",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Ken Lay",
+          "email_address": "ken.lay@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Desiree",
+          "email_address": "desiree@enron.com",
+          "role": "contributor",
+          "confidence": 0.7
+        }
+      ],
+      "summary": "Scheduling and planning for a CEO luncheon with Secretary Rubin, along with other appointments.",
+      "progress_status": "active",
+      "key_activities": [
+        "Schedule appointments",
+        "Coordinate attendance"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "23488252.1075848070681.JavaMail.evans@thyme",
+        "16738843.1075846141181.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_general_staff_meeting",
+      "project_name": "General Staff Meeting",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Rick",
+          "email_address": "rick@enron.com",
+          "role": "contributor",
+          "confidence": 0.6
+        },
+        {
+          "name": "Malcolm",
+          "email_address": "malcolm@enron.com",
+          "role": "contributor",
+          "confidence": 0.6
+        },
+        {
+          "name": "Mark",
+          "email_address": "mark@enron.com",
+          "role": "contributor",
+          "confidence": 0.6
+        },
+        {
+          "name": "Lyndon",
+          "email_address": "lyndon@enron.com",
+          "role": "contributor",
+          "confidence": 0.6
+        },
+        {
+          "name": "Dan",
+          "email_address": "dan@enron.com",
+          "role": "contributor",
+          "confidence": 0.6
+        }
+      ],
+      "summary": "Conducting a general staff meeting involving multiple team members.",
+      "progress_status": "active",
+      "key_activities": [
+        "Conduct meeting",
+        "Discuss team updates"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "32715075.1075848070704.JavaMail.evans@thyme",
+        "9386523.1075846141203.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_meeting_with_commissioner",
+      "project_name": "Meeting with Commissioner Ebert",
+      "project_domain": "operations",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Meeting scheduled with Commissioner Ebert in Biloxi.",
+      "progress_status": "active",
+      "key_activities": [
+        "Confirm meeting details",
+        "Prepare for discussion"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "19350907.1075848070726.JavaMail.evans@thyme",
+        "19909928.1075846141225.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W30",
+  "num_emails": 8
+}

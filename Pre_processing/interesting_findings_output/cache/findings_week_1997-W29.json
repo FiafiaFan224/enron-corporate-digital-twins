@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Frequent Meetings with High-Level Executives",
+      "description": "Steven Kean's schedule included multiple meetings with high-profile individuals, indicating a culture of direct engagement and networking at Enron.",
+      "why_interesting": "It's fascinating to see how executives prioritized face-to-face meetings, which contrasts with today's reliance on digital communication.",
+      "historical_context": "In the late 1990s, personal interactions were vital for business, especially in the energy sector, before the rise of virtual meetings.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "12668681.1075848070591.JavaMail.evans@thyme",
+          "date": "Wed, 16 Jul 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "In Washington DC - Breakfast with Jim Bayless at 8:00 in Willard",
+          "relevant_excerpt": "Breakfast with Jim Bayless at 8:00 in Willard Coffee Shop, then 3 interviews set up by Carolyn, approx. one hour each.",
+          "relevance": "This email highlights Kean's busy schedule filled with important meetings, showcasing the networking culture at Enron."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "personal",
+      "title": "Detailed Daily Itinerary of an Executive",
+      "description": "Kean's emails provide a glimpse into the meticulous planning of his daily activities, including meals and meetings.",
+      "why_interesting": "The level of detail in scheduling reflects a disciplined approach to time management that many professionals strive for today.",
+      "historical_context": "In the 1990s, executives often had packed schedules, emphasizing the importance of every minute in a competitive business environment.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "12668681.1075848070591.JavaMail.evans@thyme",
+          "date": "Wed, 16 Jul 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "In Washington DC - Breakfast with Jim Bayless at 8:00 in Willard",
+          "relevant_excerpt": "Lunch with Joe Hartsoe at 12:00 Return to Houston on 5:20 flight.",
+          "relevance": "This snippet shows how Kean meticulously planned his meals and travel, reflecting the busy life of an executive."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Confirmation of Important Meetings",
+      "description": "Kean's emails confirm meetings with significant figures in the energy sector, showcasing the importance of collaboration.",
+      "why_interesting": "The emphasis on confirming meetings with industry leaders highlights the collaborative nature of the energy business during this period.",
+      "historical_context": "During the late 1990s, partnerships and collaborations were crucial for success in the rapidly changing energy market.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "19659292.1075848070613.JavaMail.evans@thyme",
+          "date": "Thu, 17 Jul 1997 02:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Bob Iveson and Karl Stahlkopf (EPRI), in your office. - Confirmed",
+          "relevant_excerpt": "Tim Vail is confirmed, Bruce will be here until 10:00.",
+          "relevance": "This email confirms important meetings with key industry players, emphasizing the collaborative efforts at Enron."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W29",
+  "num_emails": 6
+}

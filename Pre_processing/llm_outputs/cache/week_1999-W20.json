@@ -1,0 +1,913 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_utilicorp",
+      "project_name": "Utilicorp Regulatory Compliance",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Lee Munden",
+          "email_address": "lee.munden@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Discussion regarding the need to consult Utilicorp's lawyers about regulatory compliance issues related to ISDA Master Agreement.",
+      "progress_status": "active",
+      "key_activities": [
+        "Consulting with Utilicorp's lawyers",
+        "Assessing compliance policies"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "23632018.1075847153019.JavaMail.evans@thyme",
+        "3771135.1075846911585.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_hiring_junior_lawyer",
+      "project_name": "Junior Lawyer Recruitment",
+      "project_domain": "HR",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Scott Sefton",
+          "email_address": "scott.sefton@enron.com",
+          "role": "reviewer",
+          "confidence": 0.8
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Review of a resume for a junior lawyer position, with feedback indicating a preference for more senior candidates.",
+      "progress_status": "active",
+      "key_activities": [
+        "Resume review",
+        "Feedback on candidate qualifications"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "33076912.1075847153042.JavaMail.evans@thyme",
+        "27385298.1075847153064.JavaMail.evans@thyme",
+        "30701247.1075847153064.JavaMail.evans@thyme",
+        "29361119.1075846911632.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_nymex_hedge_exemption",
+      "project_name": "NYMEX Hedge Exemption Applications",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Joe Casas",
+          "email_address": "joe.casas@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Discussion regarding the trading policy and compliance with NYMEX hedge exemption applications.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing trading policy",
+        "Assessing compliance with NYMEX regulations"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "32128831.1075847153085.JavaMail.evans@thyme",
+        "20853422.1075846911654.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_central_vermont_service",
+      "project_name": "Central Vermont Public Service Corporation Trading",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Rod Nelson",
+          "email_address": "rod.nelson@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Tanya Rohauer",
+          "email_address": "tanya.rohauer@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Preparation for potential trading with Central Vermont Public Service Corporation, including credit approvals.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Contacting credit for approvals",
+        "Preparing for potential bids"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "31357042.1075847153107.JavaMail.evans@thyme",
+        "7423052.1075846911676.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_planergy_amendment",
+      "project_name": "Planergy Amendment Review",
+      "project_domain": "operations",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Gerald Nemec",
+          "email_address": "gerald.nemec@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Trevor Woods",
+          "email_address": "trevor.woods@enron.com",
+          "role": "reviewer",
+          "confidence": 0.8
+        },
+        {
+          "name": "Mark Courtney",
+          "email_address": "mark.courtney@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Creation and review of an amendment to the Energy Services Agreement based on previous correspondence.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing amendment and schedules",
+        "Preparing documents for approval"
+      ],
+      "confidence": 0.8,
+      "evidence_email_ids": [
+        "11207200.1075842665248.JavaMail.evans@thyme",
+        "6489393.1075842577890.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_aa_letter",
+      "project_name": "AA Letter Drafting",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Daniel Castagnola",
+          "email_address": "daniel.castagnola@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Drafting and reviewing an AA letter, with a request for a signed agreement related to the deal.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting letter",
+        "Requesting signed agreement"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "21705024.1075844518088.JavaMail.evans@thyme",
+        "25609467.1075844309648.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_smartportfolio_update",
+      "project_name": "SmartPortfolio.com Market Update",
+      "project_domain": "business_outreach",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "contributor",
+          "confidence": 0.9
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        },
+        {
+          "name": "Yao Apasu",
+          "email_address": "yao.apasu@enron.com",
+          "role": "unknown",
+          "confidence": 0.5
+        }
+      ],
+      "summary": "Forwarding a market update from SmartPortfolio.com, including investment tips and market news.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing market update",
+        "Distributing information"
+      ],
+      "confidence": 0.7,
+      "evidence_email_ids": [
+        "26910662.1075844518163.JavaMail.evans@thyme",
+        "21477831.1075844309720.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_deal_duke_energy_argentina",
+      "project_name": "Duke Energy International Deal in Argentina",
+      "project_domain": "finance",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "owner",
+          "confidence": 0.9
+        },
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Tracking down the dealmaker for a deal with Duke Energy International in Argentina, focusing on a waiver request related to confidentiality provisions.",
+      "progress_status": "active",
+      "key_activities": [
+        "Identifying dealmaker",
+        "Assessing confidentiality waiver"
+      ],
+      "confidence": 0.85,
+      "evidence_email_ids": [
+        "27359863.1075847153151.JavaMail.evans@thyme",
+        "2720847.1075846911720.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_compliance_aa_letter",
+      "project_name": "AA Letter Approval Process",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 0.9
+        },
+        {
+          "name": "Daniel R Castagnola",
+          "email_address": "dan.castagnola@enron.com",
+          "role": "reviewer",
+          "confidence": 0.8
+        },
+        {
+          "name": "Matthew Radford",
+          "email_address": "matthew.radford@enron.com",
+          "role": "contributor",
+          "confidence": 0.7
+        }
+      ],
+      "summary": "Approval process for the AA letter, which has been reviewed and is ready for execution.",
+      "progress_status": "active",
+      "key_activities": [
+        "Drafting letter",
+        "Obtaining approvals"
+      ],
+      "confidence": 0.85,
+      "evidence_email_ids": [
+        "7313556.1075844518186.JavaMail.evans@thyme",
+        "32892315.1075844309744.JavaMail.evans@thyme",
+        "32292355.1075844518230.JavaMail.evans@thyme",
+        "22353440.1075844309792.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ops_nicaragua_contracts",
+      "project_name": "Nicaragua Contracts Management",
+      "project_domain": "operations",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Dan J Hyvl",
+          "email_address": "dan.hyvl@enron.com",
+          "role": "owner",
+          "confidence": 0.9
+        },
+        {
+          "name": "Doug Leach",
+          "email_address": "doug.leach@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        },
+        {
+          "name": "Alan B Aronowitz",
+          "email_address": "alan.aronowitz@enron.com",
+          "role": "contributor",
+          "confidence": 0.7
+        }
+      ],
+      "summary": "Management of fuel agreements for Nicaragua, with contracts signed and awaiting further actions from Glencore.",
+      "progress_status": "active",
+      "key_activities": [
+        "Signing contracts",
+        "Coordinating with Glencore"
+      ],
+      "confidence": 0.85,
+      "evidence_email_ids": [
+        "12379582.1075842211996.JavaMail.evans@thyme",
+        "26172915.1075842212018.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_outreach_westlb_wire_chase",
+      "project_name": "WestLB Wire Chase",
+      "project_domain": "business_outreach",
+      "project_nature": "process_improvement",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 0.9
+        },
+        {
+          "name": "Mary Perkins",
+          "email_address": "mary.perkins@enron.com",
+          "role": "contributor",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Chasing a wire transfer issue with WestLB, involving multiple inquiries and communications.",
+      "progress_status": "active",
+      "key_activities": [
+        "Communicating with WestLB",
+        "Tracking wire transfer status"
+      ],
+      "confidence": 0.85,
+      "evidence_email_ids": [
+        "28238861.1075844518253.JavaMail.evans@thyme",
+        "18847421.1075844309814.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_deal_nicaragua",
+      "project_name": "Nicaragua Fuel Agreements",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Alan B Aronowitz",
+          "email_address": "alan.aronowitz@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Dan J Hyvl",
+          "email_address": "dan.hyvl@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Doug Leach",
+          "email_address": "doug.leach@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Finalizing the structure of fuel agreements for Nicaragua, including indemnification and put options.",
+      "progress_status": "active",
+      "key_activities": [
+        "Signing fuel agreements",
+        "Waiting for Glencore to sign contracts",
+        "Discussing final structure details"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "23137986.1075842212043.JavaMail.evans@thyme",
+        "30540736.1075860054682.JavaMail.evans@thyme",
+        "16537966.1075842665360.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_guam",
+      "project_name": "Financial Risk Management Opportunity in Guam",
+      "project_domain": "business_outreach",
+      "project_nature": "event",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Janice Moore",
+          "email_address": "janice.moore@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark E Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Elizabeth Sager",
+          "email_address": "elizabeth.sager@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparing to send a letter to the client regarding financial risk management products for Guam.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing draft letter for client",
+        "Coordinating with EI team for participation"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "16009664.1075860054705.JavaMail.evans@thyme",
+        "22640147.1075859884631.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_palo_alto",
+      "project_name": "ISDA Agreement with City of Palo Alto",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Stewart Rosman",
+          "email_address": "stewart.rosman@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Initiating an ISDA agreement for future trading with the City of Palo Alto.",
+      "progress_status": "active",
+      "key_activities": [
+        "Contacting City of Palo Alto for ISDA",
+        "Gathering information on existing ISDAs with other cities"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "16666333.1075844518275.JavaMail.evans@thyme",
+        "7541266.1075844309862.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_legal_duke_energy",
+      "project_name": "Duke Energy International Confidentiality Waiver",
+      "project_domain": "legal",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Patricia Cini",
+          "email_address": "patricia.cini@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark E Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussing the need for a waiver of confidentiality provisions in the master swap agreement for Duke Energy's Argentina deal.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing confidentiality provisions",
+        "Coordinating with Duke Energy on waiver"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "12026618.1075847153195.JavaMail.evans@thyme",
+        "2903572.1075846911765.JavaMail.evans@thyme",
+        "588211.1075847153240.JavaMail.evans@thyme",
+        "10273893.1075846911810.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_trading_electronic_agreements",
+      "project_name": "Electronic Trading Agreements Development",
+      "project_domain": "technology",
+      "project_nature": "build",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "David Gilberg",
+          "email_address": "gilbergd@sullcrom.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark E Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lkitchen",
+          "email_address": "lkitchen@enron.co.uk",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Drafting preliminary agreements for electronic trading access and procedures.",
+      "progress_status": "active",
+      "key_activities": [
+        "Creating Internet Trading Access Agreement",
+        "Developing Electronic Trading Agreement"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "2566270.1075860038734.JavaMail.evans@thyme",
+        "5702167.1075859884654.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_dapsa_sempra",
+      "project_name": "London Originated Financial Transactions: DAPSA and Sempra",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Gosnell",
+          "email_address": "mary.gosnell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding compliance and regulatory issues related to financial transactions in London.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review of compliance requirements",
+        "Communication with legal and regulatory teams"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "32230976.1075844518297.JavaMail.evans@thyme",
+        "10968844.1075844309884.JavaMail.evans@thyme",
+        "3273655.1075844518321.JavaMail.evans@thyme",
+        "5325966.1075844309906.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_contract_standardization",
+      "project_name": "June Meeting of Contract Standardization Group",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Elizabeth Sager",
+          "email_address": "elizabeth.sager@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Preparation for the upcoming meeting of the Contract Standardization Group.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Confirming attendance",
+        "Preparing agenda and materials"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "10756604.1075859546306.JavaMail.evans@thyme",
+        "22103624.1075859510651.JavaMail.evans@thyme",
+        "25003412.1075860054793.JavaMail.evans@thyme",
+        "12510050.1075859884749.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_finance_perez_companc",
+      "project_name": "Comments on Perez Companc Master Agreement",
+      "project_domain": "finance",
+      "project_nature": "compliance",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Sara Shackleton",
+          "email_address": "sara.shackleton@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.enron@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion on the status of comments regarding the master agreement with Perez Companc.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing comments on the master agreement",
+        "Addressing issues related to Duke Energy"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "22537934.1075844518389.JavaMail.evans@thyme",
+        "20688393.1075844309973.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_compliance_brent_hendry",
+      "project_name": "Brent Hendry Expense Payments",
+      "project_domain": "finance",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Becky Tlucek",
+          "email_address": "becky.tlucek@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the payment of Brent Hendry's IOLTA Statement and Attorney Occupation Tax from the appropriate budget.",
+      "progress_status": "active",
+      "key_activities": [
+        "Determine budget source for payments",
+        "Confirm payment process for legal expenses"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "4341374.1075859884771.JavaMail.evans@thyme",
+        "6066259.1075860054857.JavaMail.evans@thyme",
+        "13035886.1075859884814.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_access_master_swap_db",
+      "project_name": "Master Swap Agreement Database Access",
+      "project_domain": "technology",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Susan Bailey",
+          "email_address": "susan.bailey@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Michael Neves",
+          "email_address": "michael.neves@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Efforts to grant Susan Bailey access to edit the Master Swap Agreement Database.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review access requests",
+        "Grant editing privileges to users"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "427912.1075847153286.JavaMail.evans@thyme",
+        "12462222.1075846911855.JavaMail.evans@thyme",
+        "17261411.1075860054879.JavaMail.evans@thyme",
+        "17252464.1075859884836.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_ca_conflict_check",
+      "project_name": "California Conflict Check",
+      "project_domain": "legal",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Gerald Nemec",
+          "email_address": "gerald.nemec@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Kay Young",
+          "email_address": "kay.young@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Review of potential conflicts related to California operations.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review attached data sheet for conflicts",
+        "Confirm no issues with La Western"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "22249141.1075842665382.JavaMail.evans@thyme",
+        "563918.1075842578027.JavaMail.evans@thyme",
+        "2286273.1075842633731.JavaMail.evans@thyme",
+        "15426309.1075842578049.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_vitro_contract",
+      "project_name": "Vitro Contract Review",
+      "project_domain": "business_outreach",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Tana Jones",
+          "email_address": "tana.jones@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Lucy Ortiz",
+          "email_address": "lucy.ortiz@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Review and completion of Annex B for the Vitro contract.",
+      "progress_status": "active",
+      "key_activities": [
+        "Attach necessary documents",
+        "Ensure completion of contract details"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11276417.1075847153308.JavaMail.evans@thyme",
+        "5816726.1075846911876.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_contract_standardization",
+      "project_name": "Contract Standardization Group Meeting",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Elizabeth Sager",
+          "email_address": "elizabeth.sager@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Elizabeth Sager confirmed attendance at the June meeting of the Contract Standardization Group.",
+      "progress_status": "active",
+      "key_activities": [
+        "Confirm attendance",
+        "Prepare for meeting"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "28533296.1075859546328.JavaMail.evans@thyme",
+        "14498896.1075859510672.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_trading_limits_policy",
+      "project_name": "Trading Limits Policy Review",
+      "project_domain": "trading",
+      "project_nature": "process_improvement",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Christian Yoder",
+          "email_address": "christian.yoder@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        },
+        {
+          "name": "Elizabeth Sager",
+          "email_address": "elizabeth.sager@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Christian Yoder is seeking to review the trading policies that set limits and responsibilities for the Portland desk.",
+      "progress_status": "active",
+      "key_activities": [
+        "Request trading policy document",
+        "Review trading limits"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "26327981.1075860086701.JavaMail.evans@thyme",
+        "18327751.1075859884858.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1999-W20",
+  "num_emails": 131
+}

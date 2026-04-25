@@ -1,0 +1,43 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_lexis_setup",
+      "project_name": "Lexis Password Setup for Government Affairs",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Christopher Behney",
+          "email_address": "christopher.behney@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Toni P Schulenburg",
+          "email_address": "toni.schulenburg@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mary Hain",
+          "email_address": "mary.hain@enron.com",
+          "role": "unknown",
+          "confidence": 0.8
+        }
+      ],
+      "summary": "Setting up a Lexis password for the Government Affairs department, requiring information from Christopher Behney.",
+      "progress_status": "active",
+      "key_activities": [
+        "Gathering account information",
+        "Setting up password"
+      ],
+      "confidence": 0.9,
+      "evidence_email_ids": [
+        "25379822.1075860382182.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1998-W22",
+  "num_emails": 1
+}

@@ -1,0 +1,86 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_indemnification",
+      "project_name": "Indemnification Agreement Review",
+      "project_domain": "regulatory",
+      "project_nature": "compliance",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Brent Hendry",
+          "email_address": "brent.hendry@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Michelle Cash",
+          "email_address": "michelle.cash@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Reviewing an indemnification agreement for Argentine directors and officers, assessing its compliance with local laws.",
+      "progress_status": "active",
+      "key_activities": [
+        "Review indemnification agreement",
+        "Consult with legal experts"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "12510385.1075860046431.JavaMail.evans@thyme",
+        "15971544.1075859875270.JavaMail.evans@thyme",
+        "26457012.1075859875324.JavaMail.evans@thyme",
+        "33231387.1075860046495.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_trading_lng_china",
+      "project_name": "LNG Hedging for China",
+      "project_domain": "trading",
+      "project_nature": "deal",
+      "org_level": "department",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Anita Fam",
+          "email_address": "anita.fam@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Heather Mitchell",
+          "email_address": "heather.mitchell@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Investigating the feasibility of entering into LNG hedging contracts with Chinese government-owned entities.",
+      "progress_status": "active",
+      "key_activities": [
+        "Assess legal capacity of Chinese entities",
+        "Review past trading experiences"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "19849594.1075860046550.JavaMail.evans@thyme",
+        "16542506.1075860046593.JavaMail.evans@thyme",
+        "21621081.1075860085068.JavaMail.evans@thyme",
+        "28181184.1075859875411.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1998-W47",
+  "num_emails": 22
+}

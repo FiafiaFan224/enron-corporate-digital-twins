@@ -1,0 +1,88 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_deal_pet_swap",
+      "project_name": "Petrobras Swap Transaction",
+      "project_domain": "finance",
+      "project_nature": "deal",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Joyce Dorsey",
+          "email_address": "joyce.dorsey@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Shari Stack",
+          "email_address": "shari.stack@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        },
+        {
+          "name": "Janet Dobernecker",
+          "email_address": "janet.dobernecker@enron.com",
+          "role": "reviewer",
+          "confidence": 1.0
+        },
+        {
+          "name": "Maria Ines Granado",
+          "email_address": "maria.ines.granado@enron.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Discussion regarding the Petrobras swap confirmation and its structuring.",
+      "progress_status": "active",
+      "key_activities": [
+        "Reviewing swap confirmation documents",
+        "Discussing transaction structuring"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "31084453.1075860046166.JavaMail.evans@thyme",
+        "6272797.1075859874922.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_event_sailing_trip",
+      "project_name": "Caribbean Sailing Trip Planning",
+      "project_domain": "other",
+      "project_nature": "event",
+      "org_level": "team",
+      "people_involved": [
+        {
+          "name": "Mark Taylor",
+          "email_address": "mark.taylor@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        },
+        {
+          "name": "Marc Cutler",
+          "email_address": "marc.r.cutler@bankamerica.com",
+          "role": "contributor",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Planning a sailing vacation in the Caribbean for early next year.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Discussing potential sailing destinations",
+        "Inviting Marc Cutler to join the trip"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "10938434.1075860046143.JavaMail.evans@thyme",
+        "27461561.1075860046187.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1998-W44",
+  "num_emails": 8
+}

@@ -1,0 +1,82 @@
+{
+  "findings": [
+    {
+      "finding_id": "1",
+      "category": "business_practice",
+      "title": "Recurring Meetings with a Twist",
+      "description": "Steven Kean repeatedly mentions meetings with Ralph Reed, indicating a significant relationship or ongoing project. The consistent follow-up suggests a strategic partnership or important agenda.",
+      "why_interesting": "This highlights the importance of networking and maintaining relationships in business, showing how executives prioritize communication with key stakeholders.",
+      "historical_context": "In the late 90s, strategic partnerships were critical for companies navigating the evolving energy market.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "18270621.1075848071539.JavaMail.evans@thyme",
+          "date": "Mon, 22 Sep 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Ed Segner's Staff meeting, in 50M Dining Room",
+          "relevant_excerpt": "Ralph Reed--get back to him (second week of Oct)",
+          "relevance": "This email shows the importance placed on following up with Ralph Reed, indicating a significant business relationship."
+        }
+      ]
+    },
+    {
+      "finding_id": "2",
+      "category": "business_practice",
+      "title": "Not Attending Important Meetings",
+      "description": "Kean indicates he will not attend the DOE Task Force Meeting in Plymouth, MA, which could suggest a strategic choice to prioritize other engagements.",
+      "why_interesting": "This reflects the decision-making process of executives and how they prioritize their time, which can be crucial for business success.",
+      "historical_context": "In the late 90s, energy policy discussions were pivotal, and missing such meetings could have significant implications.",
+      "excitement_level": 5,
+      "references": [
+        {
+          "email_id": "1554848.1075848071584.JavaMail.evans@thyme",
+          "date": "Wed, 24 Sep 1997 01:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "DOE Task Force Meeting - Plymouth MA- Not going",
+          "relevant_excerpt": "DOE Task Force Meeting - Plymouth MA- Not going",
+          "relevance": "This email indicates a conscious decision to skip a significant meeting, highlighting strategic prioritization."
+        }
+      ]
+    },
+    {
+      "finding_id": "3",
+      "category": "business_practice",
+      "title": "Conference Calls in a Digital Age",
+      "description": "Kean organizes a department meeting via conference call, showcasing early adoption of remote communication technology.",
+      "why_interesting": "This reflects how companies were beginning to embrace technology for communication, which is now commonplace in business.",
+      "historical_context": "In the late 90s, conference calls were becoming more prevalent as companies expanded and needed to communicate across distances.",
+      "excitement_level": 7,
+      "references": [
+        {
+          "email_id": "10487345.1075848071630.JavaMail.evans@thyme",
+          "date": "Fri, 26 Sep 1997 01:00:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "Department meeting conference call.  800-283-1805, in Rick's name.",
+          "relevant_excerpt": "Department meeting conference call.  800-283-1805, in Rick's name.",
+          "relevance": "This email shows the early use of conference calls for meetings, highlighting a shift in business communication practices."
+        }
+      ]
+    },
+    {
+      "finding_id": "4",
+      "category": "business_practice",
+      "title": "Planning for Future Events",
+      "description": "Kean mentions a CEO panel at an upcoming meeting, indicating strategic planning and high-level engagement with industry leaders.",
+      "why_interesting": "This shows the importance of networking and positioning within the industry, as well as the value placed on leadership visibility.",
+      "historical_context": "In the late 90s, such panels were crucial for establishing thought leadership in the energy sector.",
+      "excitement_level": 6,
+      "references": [
+        {
+          "email_id": "1554848.1075848071584.JavaMail.evans@thyme",
+          "date": "Wed, 24 Sep 1997 01:30:00 -0700 (PDT)",
+          "from": "steven.kean@enron.com",
+          "subject": "DOE Task Force Meeting - Plymouth MA- Not going",
+          "relevant_excerpt": "CEO panel including Skilling and Hydro Qubecs Kayee? Panel runs 10:45 - 12:15.",
+          "relevance": "This email highlights the planning for a significant panel discussion, showcasing the importance of leadership engagement."
+        }
+      ]
+    }
+  ],
+  "week_id": "1997-W39",
+  "num_emails": 10
+}

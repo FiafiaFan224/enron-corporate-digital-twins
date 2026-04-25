@@ -1,0 +1,58 @@
+{
+  "projects": [
+    {
+      "project_id": "proj_regulatory_northwest_delegation",
+      "project_name": "Meeting with Northwest Delegation",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Meeting scheduled with the Northwest Delegation to discuss regulatory matters.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Prepare for meeting with Northwest Delegation",
+        "Coordinate travel logistics"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "11490002.1075848069583.JavaMail.evans@thyme",
+        "30195428.1075846140086.JavaMail.evans@thyme"
+      ]
+    },
+    {
+      "project_id": "proj_regulatory_meetings_dc",
+      "project_name": "Meetings in Washington DC",
+      "project_domain": "regulatory",
+      "project_nature": "event",
+      "org_level": "firm",
+      "people_involved": [
+        {
+          "name": "Steven J Kean",
+          "email_address": "steven.kean@enron.com",
+          "role": "owner",
+          "confidence": 1.0
+        }
+      ],
+      "summary": "Series of meetings scheduled in Washington DC with various stakeholders.",
+      "progress_status": "planning",
+      "key_activities": [
+        "Attend meetings with D'Amato, Sperling, and Pena",
+        "Fly to Washington DC for meetings"
+      ],
+      "confidence": 1.0,
+      "evidence_email_ids": [
+        "9593653.1075848069560.JavaMail.evans@thyme",
+        "3571459.1075846140064.JavaMail.evans@thyme"
+      ]
+    }
+  ],
+  "week_id": "1997-W12",
+  "num_emails": 4
+}
